@@ -34,7 +34,19 @@ const check = async (url) => {
   } catch (e) { return 'ERR ' + e.message; }
 };
 const jobs = [];
-for (const x of p) { jobs.push([x.id, 'link', x.url], [x.id, 'img', x.image]); }
+for (const x of p) {
+  jobs.push([x.id, 'link', x.url]);
+  if (/^https?:/.test(x.image)) jobs.push([x.id, 'img', x.image]);
+  else {
+    const st = await fs.stat(x.image).catch(() => null);
+    if (!st || st.size < 800) fail.push(`${x.id}: local image missing/small ${x.image}`);
+  }
+  for (const g of x.gallery || []) {
+    if (/^https?:/.test(g)) continue;
+    const st = await fs.stat(g).catch(() => null);
+    if (!st || st.size < 800) fail.push(`${x.id}: local gallery missing ${g}`);
+  }
+}
 const results = await Promise.all(jobs.map(async ([id, kind, url]) => ({ id, kind, url, status: await check(url) })));
 for (const r of results) if (r.status !== 200 && r.status !== 206) fail.push(`${r.id} ${r.kind} ${r.status} ${r.url}`);
 
