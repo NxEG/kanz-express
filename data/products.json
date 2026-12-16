@@ -1,0 +1,1970 @@
+{
+ "meta": {
+  "site": "كنز إكسبريس",
+  "updatedAt": "2026-12-16T22:08:41.216Z",
+  "day": "2026-12-17",
+  "currency": "EGP",
+  "source": "AliExpress",
+  "poolSize": 519,
+  "methodVersion": "1.0"
+ },
+ "categories": [
+  {
+   "id": "viral",
+   "name": "فيروسي وكوميدي",
+   "emoji": "🎯",
+   "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
+   "count": 3
+  },
+  {
+   "id": "innovative",
+   "name": "حلول مبتكرة",
+   "emoji": "💡",
+   "desc": "مشكلة يومية صغيرة وحل خارج الصندوق. أقوى نوع للفيديو التوضيحي قبل/بعد.",
+   "count": 3
+  },
+  {
+   "id": "home",
+   "name": "تنظيم المنزل",
+   "emoji": "🏠",
+   "desc": "منتجات بتوفر مساحة ووقت. جمهورها نساء البيت والعروسة الجديدة، وتكرار الشراء عالي.",
+   "count": 3
+  },
+  {
+   "id": "auto",
+   "name": "مستلزمات السيارة",
+   "emoji": "🚗",
+   "desc": "سوق ضخم في مصر والخليج، وقرار شراء سريع لأن المشكلة يومية وواضحة.",
+   "count": 3
+  },
+  {
+   "id": "fitness",
+   "name": "رياضة ولياقة",
+   "emoji": "🏋️",
+   "desc": "طلب مستمر طول السنة، وذروته في يناير ورمضان. فيديو التمرين بيبيع نفسه.",
+   "count": 3
+  },
+  {
+   "id": "decor",
+   "name": "إضاءة وديكور",
+   "emoji": "✨",
+   "desc": "أعلى منتجات فيروالية بصريًا. صورة واحدة حلوة توقف السكرول.",
+   "count": 3
+  },
+  {
+   "id": "tech",
+   "name": "تقنية يومية",
+   "emoji": "🔌",
+   "desc": "أدوات صغيرة بتُستخدم كل يوم. العميل بيدفع مقابل حل مشكلة متكررة.",
+   "count": 3
+  },
+  {
+   "id": "pets",
+   "name": "مستلزمات الحيوانات",
+   "emoji": "🐾",
+   "desc": "أصحاب الحيوانات بيصرفوا بسرعة وبحب. منافسة أقل من الموضة.",
+   "count": 3
+  },
+  {
+   "id": "kids",
+   "name": "أطفال وتعليم",
+   "emoji": "🧩",
+   "desc": "قرار الشراء من الأم، والدافع تعليمي أو تهدئة. موسمي قوي قبل الدراسة والأعياد.",
+   "count": 3
+  }
+ ],
+ "days": [
+  "2026-12-17"
+ ],
+ "products": [
+  {
+   "id": "1005009278061695",
+   "cat": "viral",
+   "type": "viral",
+   "titleAr": "مكعب نجوم ثلاثي الأبعاد لتفريغ التوتر",
+   "titleEn": "Multifunctional 1-in-1 2-in-1 3D Starry Sky Magic Cube Puzzle Toy Stress Relief Educational Toy for Boys Girls",
+   "hook": "بتلفّه في إيدك ومش عارف تسيبه",
+   "desc": "لعبة مكعب مجسم بتصميم نجوم ثلاثي الأبعاد، بتتحرك في الإيد لتفريغ التوتر وتقوية التركيز. مناسبة للأطفال والكبار كأداة «فيدجت» على المكتب.",
+   "why": [
+    "‏5,584 مبيعة و4.9★ من 431 تقييم — طلب حقيقي مش رقم مبالغ فيه.",
+    "منتجات الـfidget بتتباع بالتكرار (العميل بيشتري أكتر من واحد) وسعرها في نطاق بيسمح بهامش مريح.",
+    "شكلها بصري جدًا: مقطع فيديو قصير للإيد وهي بتلف كفاية إنه ينتشر من غير كلام."
+   ],
+   "sellIdea": "يتباع كهدية صغيرة أو «أداة مكتب» بسعر 700–900 جنيه، ويصلح كـupsell مع أي منتج تاني.",
+   "videoIdea": "فيديو ASMR قصير: صوت التكات وحركة المكعب في الإيد، بدون موسيقى.",
+   "risks": [
+    "منتج سهل التقليد؛ الميزة في سرعة التوريد والسعر مش في الحصرية.",
+    "تأكد من جودة المفصلات — أرخص النسخ بتفك بسرعة."
+   ],
+   "tags": [
+    "فيدجت",
+    "هدايا صغيرة",
+    "تفريغ توتر"
+   ],
+   "price": 421,
+   "listPrice": 842,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 5584,
+   "rating": 4.9,
+   "reviews": 431,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S13705b0e931349cfaa708877a79aebbfu.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S13705b0e931349cfaa708877a79aebbfu.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S17695052f7a34ceda1736e24226def8cs.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc6cd965ca09e43818762fe93834c08fcP.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005009278061695.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.208Z",
+   "scores": {
+    "demand": 57,
+    "value": 50,
+    "margin": 83,
+    "viral": 100,
+    "innovation": 100,
+    "total": 73
+   },
+   "comparables": [
+    {
+     "title": "Silicone Magnetic Sensory Balls Fidget Toy Worry Balls Autism Calming Fidgeting Toy Anxiet",
+     "price": 485,
+     "sold": 14224,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005008660285500.html"
+    },
+    {
+     "title": "40cm Mother and Son Seal Five-Piece Plush Toy Seal Zipper Toy for Boys and Girls Christmas",
+     "price": 1187,
+     "sold": 9551,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005006861992023.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 650,
+    "high": 850
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005007540128142",
+   "cat": "viral",
+   "type": "viral",
+   "titleAr": "كاميرا أطفال بطابعة حرارية فورية",
+   "titleEn": "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
+   "hook": "الصورة تطلع ورق في ثانيتين، والطفل مش هيبطل تصوير",
+   "desc": "كاميرا رقمية 2.8 بوصة للأطفال فيها طابعة حرارية مدمجة تطبع الصورة فورًا بدون حبر. الهدف: هدية عيد ميلاد أو عيد تُشغل الطفل عن الموبايل وتخلي التصوير لعبة.",
+   "why": [
+    "‏16,663 نسخة مبيعة و4.9★ — الرقم ده مش منتج جديد بيجرب، ده منتج استقر وبيتباع كل يوم.",
+    "الطابعة الحرارية هي اللي بتخليها تبيع: نفس الكاميرا بدون طباعة سعرها أقل، لكن الطباعة الفورية هي «اللحظة» اللي بتصورها في الفيديو.",
+    "منتج هدية: الجمهور بيدور عليه في مواسم محددة (أعياد، عيد ميلاد، بداية الدراسة)، والهامش فيه أعلى من الألعاب العادية."
+   ],
+   "sellIdea": "يتباع كهدية جاهزة بسعر 2,300–2,900 جنيه مع ورق طباعة إضافي كإضافة مربحة. الجمهور: أمهات أطفال 5–12 سنة.",
+   "videoIdea": "فيديو 15 ثانية: الطفل بيصور والدته، الصورة تطلع من الكاميرا، ويلزقها على الحيطة. اللحظة اللي بتوقف السكرول هي خروج الورقة.",
+   "risks": [
+    "ورق الطباعة الحراري مستهلك لازم يتوفر مع كل عملية بيع، وإلا العميل يرجعها.",
+    "لازم تتأكد من عدد الورق المرفق ومن وجود ضمان على البطارية قبل البيع بكميات."
+   ],
+   "tags": [
+    "هدايا أطفال",
+    "كاميرا فورية",
+    "طابعة حرارية"
+   ],
+   "price": 1228,
+   "listPrice": 2923,
+   "disc": 58,
+   "currency": "EGP",
+   "sold": 16663,
+   "rating": 4.9,
+   "reviews": 1,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa6ba8d1780e74583a345e1a1d2bf33c1G.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sa6ba8d1780e74583a345e1a1d2bf33c1G.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S541202d059814a98a8bd9276671ff25fw.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sba58a4a34b0f4943825b939cdd4eb154c.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005007540128142.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.207Z",
+   "scores": {
+    "demand": 60,
+    "value": 58,
+    "margin": 83,
+    "viral": 67,
+    "innovation": 100,
+    "total": 71
+   },
+   "comparables": [],
+   "retail": {
+    "label": "نون مصر — نفس النوع",
+    "price": 1375,
+    "url": "https://www.noon.com/egypt-en/kids-mini-digital-camera-with-instant-inkless-thermal-printing-montessori-educational-camera/Z79240B54EFECF4D68305Z/p/"
+   },
+   "sellEstimate": {
+    "low": 1900,
+    "high": 2500
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005008660420186",
+   "cat": "auto",
+   "type": "value",
+   "titleAr": "سدد فراغ الكرسي ومنظّم بين المقعدين",
+   "titleEn": "Creative and Practical Automotive Interior Products: Car Seat Gap Plug, Anti-leak Strip, Multi-functional Storage Box",
+   "hook": "الموبايل والمفاتيح ما يقعوش تحت الكرسي تاني",
+   "desc": "قطعة تُركّب بين كرسي السيارة والكونسول تسدّ الفراغ وتمنع سقوط الموبايل والمفاتيح، وبها جيب تخزين صغير.",
+   "why": [
+    "‏84,690 مبيعة و4.9★ من 9,000 تقييم — أعلى رقم طلب في كل القائمة.",
+    "مشكلة يومية لكل سواق، والمنتج رخيص جدًا (184 جنيه) فبيتباع كـ«أضف للسلة» بسهولة.",
+    "يصلح كمنتج تكميلي: أي منتج سيارة تاني بيبيع معاه."
+   ],
+   "sellIdea": "يتباع بسعر 400–550 جنيه، أو باقة مع منظّم تاني. الجمهور: أي حد عنده عربية.",
+   "videoIdea": "لقطة واحدة: الموبايل بيقع في الفراغ ← القطعة بتمنعه. 7 ثواني كفاية.",
+   "risks": [
+    "المقاسات بتختلف بين الموديلات — لازم توضّح العربية المناسبة أو تبيع نسخة universal.",
+    "جودة الجلد الصناعي بتفرق في الشكل بعد شهر."
+   ],
+   "tags": [
+    "سيارة",
+    "تنظيم",
+    "رخيص"
+   ],
+   "price": 184,
+   "listPrice": 877,
+   "disc": 79,
+   "currency": "EGP",
+   "sold": 84690,
+   "rating": 4.9,
+   "reviews": 9000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd4c4cf2d7ce4e4692176f923a3ec836d.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sdd4c4cf2d7ce4e4692176f923a3ec836d.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S365a4111972242bb8d0db9e4fc02b245X.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S5a9b6a524bbe40e5ac8f506542f137c9c.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005008660420186.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 93,
+    "value": 84,
+    "margin": 49,
+    "viral": 0,
+    "innovation": 100,
+    "total": 70
+   },
+   "comparables": [
+    {
+     "title": "Car Under Seat Storage Box ABS Drawer Organizer Anti-Slip Universal Auto Front Seat Tray I",
+     "price": 373,
+     "sold": 25767,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005012698650176.html"
+    },
+    {
+     "title": "2Pcs Car Seat Gap Filler Strips, Car Seat Side Gap Storage Box, Auto Interior Organizer De",
+     "price": 214,
+     "sold": 75497,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005013380967387.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 400,
+    "high": 550
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006966484153",
+   "cat": "fitness",
+   "type": "innovative",
+   "titleAr": "لوح تمارين ضغط قابل للطي",
+   "titleEn": "Push-up Board Set Portable Multifunctional Push-up Bar Foldable Fitness Equipment For Chest Abdomen Arms/Back Training",
+   "hook": "36 تمرين في لوح واحد بحجم شنطة لابتوب",
+   "desc": "لوح تمارين ضغط متعدد المواضع (Push-up board) قابل للطي، بيحدد وضع الإيد ويستهدف عضلات مختلفة، مع إمكانية حمله في السفر.",
+   "why": [
+    "‏18,370 مبيعة و4.9★ — منتج لياقة بيتباع طول السنة وبيقفز في يناير.",
+    "بيحل مشكلة المساحة: تمرين صدر وكتف في البيت بدون جيم.",
+    "سعر 1,445 جنيه: قيمة مُدركة عالية (بديل جيم) وهامش بيع ممتاز."
+   ],
+   "sellIdea": "يتباع بسعر 2,800–3,500 جنيه، ويصلح كباقة مع حبل مقاومة.",
+   "videoIdea": "فيديو تمرين 30 ثانية: نفس اللوح 3 أوضاع = 3 تمارين مختلفة.",
+   "risks": [
+    "تحمّل الوزن: بعض النسخ بتتكسر مع الأوزان العالية — اختبر قبل البيع.",
+    "منتج كبير نسبيًا في الشحن، احسب تكلفة التوصيل."
+   ],
+   "tags": [
+    "لياقة",
+    "تمرين منزلي",
+    "قابل للطي"
+   ],
+   "price": 1445,
+   "listPrice": 3360,
+   "disc": 57,
+   "currency": "EGP",
+   "sold": 18370,
+   "rating": 4.9,
+   "reviews": 1000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se38e40e496364d599a52aca9f8cdeafbQ.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Se38e40e496364d599a52aca9f8cdeafbQ.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sdcab6c4845564d7caea7ee216025eacel.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8553d20e572143c2afca479a0d754eafH.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006966484153.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 73,
+    "value": 57,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 100,
+    "total": 66
+   },
+   "comparables": [
+    {
+     "title": "Portable Multifunctional Push Up Board Fitness and Muscle Training Device Home Workout Set",
+     "price": 2088,
+     "sold": 14565,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005006966169919.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 2800,
+    "high": 3500
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005007540150217",
+   "cat": "auto",
+   "type": "value",
+   "titleAr": "سلة قمامة للسيارة بغطاء + 3 لفات أكياس",
+   "titleEn": "Car Trash Can (with Lid) Contains 3Rolls of Black Garbage Bags Small Car Trash Can Leak-proof Mini Car Accessories",
+   "hook": "عربية نضيفة من غير أكياس معلّقة على الفتيس",
+   "desc": "سلة قمامة صغيرة بغطاء تُثبّت في السيارة، ومعاها 3 لفات أكياس سوداء بمقاس مناسب.",
+   "why": [
+    "‏51,170 مبيعة و4.9★ من 4,000 تقييم — طلب ثابت ومنتج بيتكرر شراؤه.",
+    "المشكلة عالمية ومزعجة (مناديل وأكياس على الفتيس)، والحل واضح في صورة واحدة.",
+    "سعر 432 جنيه بيدي هامش مريح، والأكياس المرفقة بتخلي العرض أقوى."
+   ],
+   "sellIdea": "يتباع بسعر 850–1,150 جنيه مع لفات أكياس إضافية كإضافة مربحة.",
+   "videoIdea": "فيديو POV من داخل العربية: فوضى الأكياس ← السلة بغطاها. صوت القفل عند الغلق.",
+   "risks": [
+    "ثبات السلة على أرضيات مختلفة — تأكد من طريقة التثبيت.",
+    "الأكياس مستهلك: وفّرها كمنتج إضافي."
+   ],
+   "tags": [
+    "سيارة",
+    "نظافة",
+    "تنظيم"
+   ],
+   "price": 432,
+   "listPrice": 1395,
+   "disc": 69,
+   "currency": "EGP",
+   "sold": 51170,
+   "rating": 4.9,
+   "reviews": 4000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8a80543b6c740ca91dc7596bbad9ddbK.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sf8a80543b6c740ca91dc7596bbad9ddbK.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd7a28bbca33546ac892bdd86ec24e28aB.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4a9b5f726b2440c8ac17232599c28426b.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005007540150217.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 87,
+    "value": 62,
+    "margin": 84,
+    "viral": 0,
+    "innovation": 50,
+    "total": 65
+   },
+   "comparables": [],
+   "retail": null,
+   "sellEstimate": {
+    "low": 850,
+    "high": 1150
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006904551476",
+   "cat": "decor",
+   "type": "value",
+   "titleAr": "إضاءة لمس صغيرة لداخل السيارة",
+   "titleEn": "LED Touch Light Mini Wireless Car Interior Lighting Auto Roof Ceiling Reading Lamp for Door Foot Trunk Storage Box USB Charging",
+   "hook": "نور في العربية من غير ما تدوّر على لمبة السقف",
+   "desc": "لمبة LED صغيرة بلمسة واحدة، تُلزق أو تُثبّت مغناطيسيًا داخل السيارة أو الدولاب أو تحت السرير. تشحن بالـUSB.",
+   "why": [
+    "‏37,482 مبيعة و4.9★ و5,000 تقييم — منتج بسيط وطلب ضخم.",
+    "الاستخدامات متعددة (عربية، دولاب، درج، خيمة) فبيكسب من أكتر من جمهور.",
+    "خصم 85% وسعر 112 جنيه: بيرفع متوسط السلة لما يتحط كإضافة."
+   ],
+   "sellIdea": "يتباع كباقة 2–4 قطع بسعر 400–700 جنيه. الربح في العدد مش في القطعة.",
+   "videoIdea": "فيديو ليلي داخل العربية: الضلمة ← لمسة واحدة ← نور. 5 ثواني.",
+   "risks": [
+    "قوة اللزق بتضعف مع الحرارة — بيّن طريقة التثبيت الصح.",
+    "سعر منخفض = هامش صغير لكل قطعة."
+   ],
+   "tags": [
+    "إضاءة",
+    "سيارة",
+    "باقة"
+   ],
+   "price": 112,
+   "listPrice": 745,
+   "disc": 85,
+   "currency": "EGP",
+   "sold": 37482,
+   "rating": 4.9,
+   "reviews": 5000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a29c7224d064065b53cfe3f9320985dD.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4a29c7224d064065b53cfe3f9320985dD.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S880f5ad4a69a4933822936039407a39as.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S11626fb1f48d43828cbd45860343736aJ.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006904551476.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "scores": {
+    "demand": 84,
+    "value": 76,
+    "margin": 46,
+    "viral": 0,
+    "innovation": 100,
+    "total": 65
+   },
+   "comparables": [
+    {
+     "title": "Neon 36 48 72 LED Car Interior Ambient Foot Light Wireless Remote Music APP Control Auto R",
+     "price": 393,
+     "sold": 12195,
+     "rating": 4.7,
+     "url": "https://www.aliexpress.com/item/1005007430042470.html"
+    },
+    {
+     "title": "Portable USB Touch Night Light Plug and Play LED Incandescent Filament Lighting Decorative",
+     "price": 312,
+     "sold": 16121,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007987891264.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 400,
+    "high": 700
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005008932750769",
+   "cat": "innovative",
+   "type": "innovative",
+   "titleAr": "بخّاخة وموزّع زيت 2 في 1",
+   "titleEn": "2-in-1 Oil Sprayer Dispenser Olive Oil Dispenser Oil Spray Bottle Plastic Spray Bottle for Cooking Air Fryer BBQ Baking Salad",
+   "hook": "زيت بالقطرة أو بالرذاذة، من نفس الزجاجة",
+   "desc": "زجاجة زيت بغطاء مزدوج: رشّاش ناعم للسلطات والتشويح الخفيف، وفتحة صبّ للاستخدام العادي. تحل مشكلة الزيت الزايد في الأكل.",
+   "why": [
+    "‏20,444 مبيعة و4.9★ — من أكثر منتجات المطبخ دورانًا في النتائج.",
+    "بتخدم اتجاه واضح: الطبخ الصحي وتقليل الزيت (دايت وأير فراير)، والجمهور بيدور عليها بكلمات محددة.",
+    "سعرها 204 جنيه فقط، فهامشها في البيع 3 أضعاف سهل جدًا وهي مناسبة كمنتج تجربة أولى."
+   ],
+   "sellIdea": "يتباع بسعر 450–650 جنيه، ويوصلح كـ«باقة مطبخ» مع منتجين تانيين من نفس الصفحة.",
+   "videoIdea": "قبل/بعد: زيت كتير في الطاسة ← رشّة واحدة. التصوير من أعلى بيكشف الفرق فورًا.",
+   "risks": [
+    "زجاج أو بلاستيك حسب النسخة — اختر النسخة الزجاجية لو متاحة لتفادي شكاوى التسرّيب.",
+    "تأكد من إحكام الغطاء قبل الشحن بكميات."
+   ],
+   "tags": [
+    "مطبخ",
+    "طبخ صحي",
+    "أير فراير"
+   ],
+   "price": 204,
+   "listPrice": 927,
+   "disc": 78,
+   "currency": "EGP",
+   "sold": 20444,
+   "rating": 4.9,
+   "reviews": 2000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2f58af872ca94c7a8a17f2986ec398dep.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S2f58af872ca94c7a8a17f2986ec398dep.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sfed9814a572b493db504cbf87a6d7955B.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S6f4ce757aafe401faa6d33eb04f0265dA.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005008932750769.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.210Z",
+   "scores": {
+    "demand": 75,
+    "value": 85,
+    "margin": 77,
+    "viral": 0,
+    "innovation": 50,
+    "total": 64
+   },
+   "comparables": [
+    {
+     "title": "16oz/470ml Leakproof 2-in-1 Glass Oil Dispenser & Sprayer for Cooking Air Fryer BBQ Baking",
+     "price": 586,
+     "sold": 22619,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009460551219.html"
+    },
+    {
+     "title": "2-in-1 Glass Oil Dispenser & Sprayer - 16oz/470ml Leakproof Olive Oil Sprayer Bottle for C",
+     "price": 563,
+     "sold": 17571,
+     "rating": 4.8,
+     "url": "https://www.aliexpress.com/item/1005009030983170.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 450,
+    "high": 650
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005009874284192",
+   "cat": "innovative",
+   "type": "innovative",
+   "titleAr": "خلاط عصير محمول بالشحن",
+   "titleEn": "Portable USB Personal Mini Juicer Cup Handheld Travel Blender Single Double Cups for Water Bottles",
+   "hook": "سموذي في الشنطة، بدون كهرباء ولا كوباية زيادة",
+   "desc": "خلاط شخصي صغير يشحن بالـUSB ويعمل ككوباية عصير محمولة. للجيم، السفر، الشغل، أو تحضير وجبة سريعة.",
+   "why": [
+    "‏21,428 مبيعة و4.9★ — منتج استقر في الطلب وموسميته بتطول (صيف + جيم + رمضان).",
+    "قيمته المُدركة عالية مقارنة بسعره: العميل بيقارنه بخلاط كهربائي كامل، فمستعد يدفع 3 أضعاف.",
+    "فيديو التحضير بيبيع نفسه: فواكه ← ثانيتين ← عصير. مفيش حاجة محتاجة شرح."
+   ],
+   "sellIdea": "يتباع بسعر 1,200–1,600 جنيه، مع التركيز على «معاك في الجيم والسفر». الجمهور: شباب ورياضيين وموظفين.",
+   "videoIdea": "فيديو تحضير سريع في الجيم أو العربية: ماء + فواكه + زرار واحد، وتصوير الصوت.",
+   "risks": [
+    "جودة الموتور تختلف جدًا بين النسخ — اختبر نسخة قبل الشراء بكميات.",
+    "قوة الكسر ضعيفة في الموديلات الرخيصة: متوعدش بكسر تلج."
+   ],
+   "tags": [
+    "مطبخ",
+    "رياضة",
+    "سفر"
+   ],
+   "price": 554,
+   "listPrice": 1630,
+   "disc": 66,
+   "currency": "EGP",
+   "sold": 21428,
+   "rating": 4.9,
+   "reviews": 1,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S39eefbb6acac415fa1e792cb15c9addeV.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S39eefbb6acac415fa1e792cb15c9addeV.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7fd1a915d34a47029d1e71541da3dc9eJ.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S34fd4a8e6eeb408c9356a9eda09f1507J.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005009874284192.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.211Z",
+   "scores": {
+    "demand": 63,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 100,
+    "total": 63
+   },
+   "comparables": [
+    {
+     "title": "Portable Electric Juicer Blender Usb Mini Fruit Mixers Juicers Fruit Extractors Food Milks",
+     "price": 1312,
+     "sold": 869,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005003181898768.html"
+    },
+    {
+     "title": "Travel Electric Kettle Tea Coffee 0.8L Stainless Steel Portable Water Boiler Pot For Hotel",
+     "price": 1228,
+     "sold": 1272,
+     "rating": 4.5,
+     "url": "https://www.aliexpress.com/item/1005006460867711.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1200,
+    "high": 1600
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006904663351",
+   "cat": "innovative",
+   "type": "innovative",
+   "titleAr": "سلّاقة بيض كهربائية بـ7 بيضات",
+   "titleEn": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled Egg Machine Breakfast Artifact",
+   "hook": "بيض مسلوق مثالي من غير ما تقف على النار",
+   "desc": "جهاز سلّق بيض كهربائي لـ7 بيضات بفصل تلقائي عند الجاهزية، مع إمكانية عمل بيض مخلل (custard) وأومليت. يوفّر وقت الفطار ويقلل الأواني.",
+   "why": [
+    "‏6,020 مبيعة و4.9★ و817 تقييم — منتج مطبخ «وظيفي» مش لعبة، فمعدل الرجوع أقل.",
+    "يخاطب جمهور بيطبخ كل يوم: الفطار. سعر 717 جنيه يسمح بهامش جيد في البيع.",
+    "الفصل التلقائي هو نقطة الأمان اللي بتفرق عن الأجهزة الرخيصة، وهي الميزة اللي تبيع."
+   ],
+   "sellIdea": "يتباع بسعر 1,500–1,900 جنيه، مع صورة الفطار كاملة (بيض + خضار) لتوضيح الاستخدام.",
+   "videoIdea": "فيديو «فطار 5 دقايق»: بيض في الجهاز، شاي، وبعد 5 دقايق الفطار جاهز — بدون مونتاج كتير.",
+   "risks": [
+    "أجهزة كهربائية رخيصة: تأكد من فيشة 220 فولت ومن وجود فصل تلقائي فعلي.",
+    "ضمان الاستبدال مهم — الشكاوى بتبقى على مفتاح التشغيل."
+   ],
+   "tags": [
+    "مطبخ",
+    "فطار",
+    "أجهزة كهربائية"
+   ],
+   "price": 717,
+   "listPrice": 1937,
+   "disc": 63,
+   "currency": "EGP",
+   "sold": 6020,
+   "rating": 4.9,
+   "reviews": 817,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf3429d566eb844349b2e76c303ce3c7eM.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sf3429d566eb844349b2e76c303ce3c7eM.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Se1a0f6a77477436680b61750fab7bf821.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sdd8fdb11d5ea43f882a002fe507dbcc5J.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006904663351.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "scores": {
+    "demand": 59,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 100,
+    "total": 62
+   },
+   "comparables": [
+    {
+     "title": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for Steam",
+     "price": 769,
+     "sold": 7769,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005006860686853.html"
+    },
+    {
+     "title": "360W Electric Egg Boiler Breakfast Machine Multicooker Steamer Automatic Egg Cookers Home ",
+     "price": 2528,
+     "sold": 1238,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009120852980.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1500,
+    "high": 1900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005012986576941",
+   "cat": "fitness",
+   "type": "innovative",
+   "titleAr": "كرة جيروسكوب لتقوية الرسغ",
+   "titleEn": "Self-starting Gyro Ball Gyroscopic Power Wrist Ball Forearm Exerciser Arm Hand Muscle Force Trainer Gyroball Home Gym",
+   "hook": "بتلفّ في إيدك وتقاومك، وتسمع صوت الدوران",
+   "desc": "كرة جيروسكوبية تبدأ تلقائيًا وتقاوم حركة الإيد لتقوية الرسغ والساعد والأصابع، بنظام إضاءة LED في بعض النسخ.",
+   "why": [
+    "‏28,668 مبيعة و4.9★ — طلب مستمر من لاعبين ورياضيين وعلاج طبيعي.",
+    "صوت الدوران + الإضاءة = محتوى ASMR طبيعي بيكسب مشاهدة بدون تصوير معقد.",
+    "سعر 648 جنيه في نطاق مربح، والمنتج خفيف في الشحن."
+   ],
+   "sellIdea": "يتباع بسعر 1,300–1,700 جنيه. جمهور: جيم، تنس، ملاك، وعلاج طبيعي.",
+   "videoIdea": "فيديو ASMR: صوت الكرة وهي بتسرّع + لقطة قريبة للإضاءة.",
+   "risks": [
+    "البداية التلقائية بتفشل في النسخ الرخيصة؛ اختبر كل نسخة.",
+    "تنبيه سلامة للأطفال الصغار (سرعة الدوران)."
+   ],
+   "tags": [
+    "رياضة",
+    "علاج طبيعي",
+    "ASMR"
+   ],
+   "price": 648,
+   "listPrice": 1801,
+   "disc": 64,
+   "currency": "EGP",
+   "sold": 28668,
+   "rating": 4.9,
+   "reviews": 2000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scb743cad54e5498992d2bed4f79333ae9.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Scb743cad54e5498992d2bed4f79333ae9.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S20d3b00c3a044c4d8b59604102832b587.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S84e54403564043a386b5cca55664d265z.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005012986576941.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 79,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 50,
+    "total": 62
+   },
+   "comparables": [
+    {
+     "title": "Portable Multifunctional Push Up Board Fitness and Muscle Training Device Home Workout Set",
+     "price": 2088,
+     "sold": 14565,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005006966169919.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1300,
+    "high": 1700
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005007822623351",
+   "cat": "tech",
+   "type": "innovative",
+   "titleAr": "حامل موبايل وكوباية 2 في 1",
+   "titleEn": "Universal Auto Cell Phone Stand with Drink Expand Cup Holder 2 in 1 Multifunctional Car Cup Holder Expander 360° Rotation Mount",
+   "hook": "موبايلك وكوبايتك في حاجة واحدة",
+   "desc": "حامل موبايل متعدد الاستخدامات مع قاعدة كوباية قابلة للفتح، يُثبّت في فتحة التكييف أو على التابلوه.",
+   "why": [
+    "‏4,206 مبيعة و4.9★ و767 تقييم — منتج «فكرة» بجمهور واضح.",
+    "الفكرة بصرية ومفيدة: توفير مساحة في العربية وحل لتعارض الحامل مع الكوباية.",
+    "سعر 1,191 جنيه عالي نسبيًا لكنه مقبول لأنه يُعرض كحل فاخر مش إكسسوار رخيص."
+   ],
+   "sellIdea": "يتباع بسعر 2,300–2,900 جنيه، مع تصوير فخم (عربية نضيفة، إضاءة نهارية).",
+   "videoIdea": "فيديو استخدام: كوباية قهوة + موبايل في نفس الوقت، ولقطة للفتح والقفل.",
+   "risks": [
+    "ثبات الحامل مع مطبات — اختبر قبل الترويج.",
+    "سعر بيع مرتفع يحتاج ثقة في المتجر (تقييمات، صور حقيقية)."
+   ],
+   "tags": [
+    "سيارة",
+    "حامل موبايل",
+    "2 في 1"
+   ],
+   "price": 1191,
+   "listPrice": 2904,
+   "disc": 59,
+   "currency": "EGP",
+   "sold": 4206,
+   "rating": 4.9,
+   "reviews": 767,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8bc3e8e57b5b43bc84596395c0e68a260.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8bc3e8e57b5b43bc84596395c0e68a260.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7a2b8ac499e446f3b9b2d73c3f4ff7d7j.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sb41e0747b2bc40b980d59b859eebc274a.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005007822623351.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "scores": {
+    "demand": 55,
+    "value": 59,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 100,
+    "total": 61
+   },
+   "comparables": [],
+   "retail": null,
+   "sellEstimate": {
+    "low": 2300,
+    "high": 2900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005010228874323",
+   "cat": "home",
+   "type": "value",
+   "titleAr": "علاقة بناطيل متعددة الطبقات",
+   "titleEn": "Multi-Layer Pants Hanger Space Saving Closet Organizer Foldable Trousers Clothes Rack Wardrobe Storage with Non Slip Clips",
+   "hook": "5 بناطيل في مكان بنطلون واحد",
+   "desc": "علاقة معدنية متعددة الطبقات تعلّق 5 بناطيل في مساحة علاقة واحدة، وتُطوى لتوفير مساحة الدولاب.",
+   "why": [
+    "‏46,686 مبيعة و4.9★ من أكثر من 3,000 تقييم — طلب ضخم ومستمر.",
+    "مشكلة المساحة مش موسمية، والمنتج بيتكرر شراؤه (العميل بيشتري 3–5 قطع للدولاب).",
+    "الربح في الكمية: تكلفة منخفضة وسعر بيع مقبول، فبيتباع كباقة 3 قطع بسهولة."
+   ],
+   "sellIdea": "باقة 3–5 علاقات بسعر 700–1,000 جنيه. الجمهور: عرايس، طلبة سكن، وأي بيت صغير.",
+   "videoIdea": "قبل/بعد للدولاب: فوضى ← صف واحد مرتب في 10 ثواني. تصوير من نفس الزاوية.",
+   "risks": [
+    "قوة التحمل تختلف: علاقة رخيصة بتلتوي مع البنطلون الجينز الثقيل.",
+    "ذكر أقصى وزن في الوصف."
+   ],
+   "tags": [
+    "تنظيم",
+    "دولاب",
+    "باقة"
+   ],
+   "price": 263,
+   "listPrice": 1051,
+   "disc": 75,
+   "currency": "EGP",
+   "sold": 46686,
+   "rating": 4.9,
+   "reviews": 3000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9b63bfcc518d40d3a382452b647fad29l.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S9b63bfcc518d40d3a382452b647fad29l.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S140ba4c1a9a742e1bc2c9d6b3353652e3.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sb5763a9848fd4f73a7163dd191e1b5c3K.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005010228874323.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "scores": {
+    "demand": 85,
+    "value": 60,
+    "margin": 64,
+    "viral": 0,
+    "innovation": 50,
+    "total": 60
+   },
+   "comparables": [
+    {
+     "title": "Foldable Women's Handbag Storage Box-Organizer with Open Compartments Space-Saving Design ",
+     "price": 712,
+     "sold": 1077,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005011743876213.html"
+    },
+    {
+     "title": "Foldable Women'S Handbag Storage Box-Organizer with Open Compartments,Space-Saving Design ",
+     "price": 680,
+     "sold": 747,
+     "rating": 4.6,
+     "url": "https://www.aliexpress.com/item/1005011642202213.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 600,
+    "high": 900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006863735741",
+   "cat": "fitness",
+   "type": "value",
+   "titleAr": "حبل مقاومة بدوّاسة 4 أنابيب",
+   "titleEn": "4-Tube Elastic Yoga Pedal Pull Resistance Band, Multifunctional Fitness Pull Rope for Abdomen Waist Arm Muscle Training Equipmen",
+   "hook": "جيم كامل في مساحة متر",
+   "desc": "حبل مقاومة بأربع أنابيب مع دوّاسة للأرجل، لتمارين الذراعين والصدر والبطن في البيت. قابل للطي والتخزين.",
+   "why": [
+    "‏16,179 مبيعة و4.9★ — من أكثر أجهزة اللياقة المنزلية دورانًا.",
+    "سعر 302 جنيه: أقل من اشتراك جيم شهر، فالقرار سهل جدًا.",
+    "الفيديو التوضيحي بيبيع: تمرين واحد يوضّح كل حاجة."
+   ],
+   "sellIdea": "يتباع بسعر 700–950 جنيه، ويصلح كباقة «جيم منزلي» مع لوح الضغط.",
+   "videoIdea": "فيديو 20 ثانية: 3 تمارين مختلفة بنفس الحبل، مكتوب على الشاشة اسم العضلة.",
+   "risks": [
+    "الأستيك بيتقطع مع الوقت — وضّح عمر افتراضي وحد أقصى للشد.",
+    "قوة الأستيك تختلف: اختبر نسخة قبل الشراء بكميات."
+   ],
+   "tags": [
+    "لياقة",
+    "تمرين منزلي",
+    "رخيص"
+   ],
+   "price": 302,
+   "listPrice": 1120,
+   "disc": 73,
+   "currency": "EGP",
+   "sold": 16179,
+   "rating": 4.9,
+   "reviews": 1000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4493dc2e5dd14e31abdcac880f3c1564K.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4493dc2e5dd14e31abdcac880f3c1564K.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sa39c039f324c478a9f6a6d4f58ebdc739.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S9c2d0b37bb464299a243adba7b51a14c7.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006863735741.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 71,
+    "value": 75,
+    "margin": 72,
+    "viral": 0,
+    "innovation": 50,
+    "total": 60
+   },
+   "comparables": [
+    {
+     "title": "Portable Multifunctional Push Up Board Fitness and Muscle Training Device Home Workout Set",
+     "price": 2088,
+     "sold": 14565,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005006966169919.html"
+    },
+    {
+     "title": "1PCS Auto-Start Gyro Ball Wrist And Forearm Exerciser Hand Arm Finger Grip Strengthener fo",
+     "price": 610,
+     "sold": 48760,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005013369844764.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 700,
+    "high": 950
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006783113365",
+   "cat": "tech",
+   "type": "innovative",
+   "titleAr": "حامل تصوير بذراع شفط للسيارة",
+   "titleEn": "New Car Phone Mount Video Recording Universal Magic Arm Suction Car Phone Holder Mount Windshield Window Glass Vlog Shooting",
+   "hook": "صوّر من جوه العربية وكأنك مصوّر سينما",
+   "desc": "حامل موبايل بذراع مرن وشفط قوي يُثبّت على الزجاج أو التابلوه، بيسمح بتصوير فيديو من زوايا متعددة داخل السيارة.",
+   "why": [
+    "‏6,698 مبيعة و4.9★ و840 تقييم — منتج مرتبط بمحتوى صنّاع الفيديو.",
+    "الطلب جاي من نمو محتوى السفر والقيادة، والجمهور بيدفع مقابل «ثبات» و«زاوية».",
+    "منتج صغير وخفيف في الشحن بهامش جيد عند سعر 764 جنيه."
+   ],
+   "sellIdea": "يتباع بسعر 1,500–1,900 جنيه لصنّاع المحتوى وأصحاب السفر. جمهور عنده استعداد يدفع.",
+   "videoIdea": "فيديو مقارنة: تصوير بالإيد (مهزوز) ← تصوير بالحامل (ثابت). الفرق هو الإعلان.",
+   "risks": [
+    "قوة الشفط بتضعف مع الحرارة — وضّح إنه للاستخدام على زجاج نضيف.",
+    "مش منتج جماهيري: المبيعات مرتبطة بالمحتوى."
+   ],
+   "tags": [
+    "تصوير",
+    "سيارة",
+    "صناع محتوى"
+   ],
+   "price": 764,
+   "listPrice": 2066,
+   "disc": 63,
+   "currency": "EGP",
+   "sold": 6698,
+   "rating": 4.9,
+   "reviews": 840,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc6f411c481e54fdf9d369fe7538f4e15K.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc6f411c481e54fdf9d369fe7538f4e15K.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3b7761614c0c49b2b6fdd30be5eb2d9bM.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sec08861c6482499dad488af223413d48H.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006783113365.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "scores": {
+    "demand": 61,
+    "value": 60,
+    "margin": 83,
+    "viral": 33,
+    "innovation": 50,
+    "total": 60
+   },
+   "comparables": [
+    {
+     "title": "Joyroom Universal Car Mount Phone Holder with Suction Cup Base Dashboard Car Cell Phone St",
+     "price": 867,
+     "sold": 5788,
+     "rating": 4.7,
+     "url": "https://www.aliexpress.com/item/1005006960395677.html"
+    },
+    {
+     "title": "Universal Auto Cell Phone Stand with Drink Expand Cup Holder 2 in 1 Multifunctional Car Cu",
+     "price": 1191,
+     "sold": 4206,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007822623351.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1500,
+    "high": 1900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005009582635020",
+   "cat": "home",
+   "type": "value",
+   "titleAr": "منظّم بيض دوّار 3 أدوار للثلاجة",
+   "titleEn": "3-Tier Rolling Egg Storage Container for Refrigerator Holds 24 Eggs Organizer Rack Large Capacity Kitchen & Fridge Storage Box",
+   "hook": "24 بيضة مرتبة وبتشوفهم كلهم من غير ما تفتح حاجة",
+   "desc": "رف تخزين بيض بثلاث طبقات دوّارة يسع 24 بيضة داخل الثلاجة. يحمي البيض من الكسر ويوفر مساحة.",
+   "why": [
+    "‏46,933 مبيعة و4.9★ و4,000 تقييم — من أقوى منتجات تنظيم المطبخ طلبًا.",
+    "مشكلة حقيقية: البيض بيتكسر وبياخد مساحة كبيرة في الثلاجة، والحل بصري وواضح في ثانية.",
+    "سعره 662 جنيه بيدي مساحة هامش جيدة، والمنتج شكله «غالي» في الصور."
+   ],
+   "sellIdea": "يتباع بسعر 1,400–1,800 جنيه. جمهور: عرايس ومهتمين بتنظيم المطبخ.",
+   "videoIdea": "فيديو تنظيم الثلاجة: بيض مبعثر في الأكياس ← الرف الدوّار جاهز. أضف صوت الدوران.",
+   "risks": [
+    "الحجم: تأكد من أبعاد الرف إنه يدخل ثلاجات 14 قدم الشائعة في مصر.",
+    "بلاستيك رخيص ممكن يتشرخ في الشحن — تغليف قوي."
+   ],
+   "tags": [
+    "تنظيم مطبخ",
+    "ثلاجة",
+    "عرايس"
+   ],
+   "price": 662,
+   "listPrice": 1838,
+   "disc": 64,
+   "currency": "EGP",
+   "sold": 46933,
+   "rating": 4.9,
+   "reviews": 4000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S883c3b68d89c4bfa91681192107f5a788.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S883c3b68d89c4bfa91681192107f5a788.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S86e5add49931498b8532433f3441cba2e.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8dc33b7873784606b1ef24d1314cd29e2.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005009582635020.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "scores": {
+    "demand": 86,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 0,
+    "total": 58
+   },
+   "comparables": [
+    {
+     "title": "Clothes Storage Box with Zipper Large Capacity Folding Clothes Quilts Organizer Bag Wardro",
+     "price": 985,
+     "sold": 977,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005013410739487.html"
+    },
+    {
+     "title": "Pixel Style Storage Chest Box Large Capacity Foldable Clothes Blanket Organizer Dustproof ",
+     "price": 1794,
+     "sold": 871,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005010266003812.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1400,
+    "high": 1800
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006995202252",
+   "cat": "home",
+   "type": "value",
+   "titleAr": "فرشاة حمام على شكل كرزة",
+   "titleEn": "1pc Red Toilet Brush Creative Lovely Cherry Shape Lavatory Toilet Brush Holder Set Toilet Holder Bathroom Accessories",
+   "hook": "أداة حمام تخلّي الحمام يبان لطيف مش مقرف",
+   "desc": "فرشاة تواليت بتصميم كرزة حمراء مع قاعدة، تُخفي الفرشاة وتبدو كديكور صغير في الحمام.",
+   "why": [
+    "‏30,567 مبيعة و4.9★ — رقم كبير لمنتج «ديكور وظيفي».",
+    "الفكرة بصرية بالكامل: شكلها بيضحك وبيتحول لفيديو/ريل سهل الانتشار.",
+    "سعرها 343 جنيه وقرار الشراء عاطفي وسريع، فمعدل التحويل عالي."
+   ],
+   "sellIdea": "يتباع بسعر 650–850 جنيه، ويصلح كهدية «بيت جديد» مع منتجات تنظيم تانية.",
+   "videoIdea": "ريل كوميدي: «حمامي قبل وبعد الفرشاة دي» مع لقطة قريبة للشكل.",
+   "risks": [
+    "المنتج بيتقيّم بالشكل أكتر من الجودة — تأكد إن الفرشاة نفسها مش شعر بلاستيك خشن.",
+    "لون واحد قد لا يناسب كل الأذواق: اعرض بدائل لو متاحة."
+   ],
+   "tags": [
+    "حمام",
+    "ديكور",
+    "هدية"
+   ],
+   "price": 343,
+   "listPrice": 1184,
+   "disc": 71,
+   "currency": "EGP",
+   "sold": 30567,
+   "rating": 4.9,
+   "reviews": 3000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a65ead1d0e64ac786ce773e6f43b5a01.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4a65ead1d0e64ac786ce773e6f43b5a01.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S67951ef2c12946c0b2e22e4f37eac233z.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd50616ecf7e2426a98b7dc2c73f97403L.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006995202252.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "scores": {
+    "demand": 80,
+    "value": 60,
+    "margin": 64,
+    "viral": 0,
+    "innovation": 50,
+    "total": 58
+   },
+   "comparables": [
+    {
+     "title": "Plastic Kitchen Sink Drain Rack Sponge Storage Faucet Holder Soap Drainer Towel Rack Shelf",
+     "price": 365,
+     "sold": 39782,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009719153353.html"
+    },
+    {
+     "title": "Car Wash Brush Car Cleaning Brush Telescoping Long Handle Mop Soft Hair Chenille Broom Uni",
+     "price": 1094,
+     "sold": 18608,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009054828267.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 650,
+    "high": 850
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005012939870038",
+   "cat": "viral",
+   "type": "viral",
+   "titleAr": "لعبة التمساح اللي بيعضّ الصوابع",
+   "titleEn": "Crocodile Teeth Biting Finger Dentist Toy Alligator Prank Game Family Party Kids Decompression Lucky Game",
+   "hook": "لعبة تجمع الكل حوالين الترابيزة وتخليهم يصرخوا",
+   "desc": "لعبة تمساح بأسنان بتضغط عليها صباع صباع لحد ما يقفل بقّه على حد. لعبة تجمّع (party game) رخيصة للعيلة والأصحاب والأطفال.",
+   "why": [
+    "‏7,041 مبيعة و4.8★ — من أشهر ألعاب الجمع في العالم، وطلبها ثابت لأنها تُشترى للمناسبات.",
+    "سعرها منخفض جدًا (تحت 300 جنيه) فقرار الشراء لحظي، وسهل تبيعها كـ«لعبة الحفلة» مع عروض كمية.",
+    "الفيديو بيشتغل لوحده: ردّ فعل حقيقي على العضّة = محتوى كوميدي مجاني."
+   ],
+   "sellIdea": "يتباع كـ«لعبة تجميعات» بسعر 550–750 جنيه، أو باقة 3 ألعاب بسعر أعلى. الجمهور: أمهات وأصحاب بيدوروا على نشاط حفلة.",
+   "videoIdea": "ردود فعل حقيقية: صوّر مجموعة أصدقاء بيلعبوا، واقطع عند لحظة العضّة.",
+   "risks": [
+    "لعبة أطفال فيها أجزاء صغيرة — لازم تنبيه عمري في الوصف.",
+    "هامش الوحدة صغير، الربح في العروض المتعددة."
+   ],
+   "tags": [
+    "لعبة حفلات",
+    "كوميدي",
+    "أطفال"
+   ],
+   "price": 299,
+   "listPrice": 1197,
+   "disc": 75,
+   "currency": "EGP",
+   "sold": 7041,
+   "rating": 4.8,
+   "reviews": 570,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1958412b76e0415585150a90afd5ad0a7.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1958412b76e0415585150a90afd5ad0a7.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sa7b3f9fd09ff4b319c2fa1df446afb6bI.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S5d7aa5011ae3491ea3e02261b22352abS.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005012939870038.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.208Z",
+   "scores": {
+    "demand": 56,
+    "value": 60,
+    "margin": 64,
+    "viral": 100,
+    "innovation": 0,
+    "total": 57
+   },
+   "comparables": [
+    {
+     "title": "5PCS Water Spraying Clam Toy Flower Armor Prank Shell Decompression Funny Simulation Toy f",
+     "price": 403,
+     "sold": 505,
+     "rating": 4.6,
+     "url": "https://www.aliexpress.com/item/1005009989524542.html"
+    },
+    {
+     "title": "Hot Game Hollow Knight Plush Toys Figure Ghost Plush Stuffed Animals Doll Brinquedos Kids ",
+     "price": 388,
+     "sold": 11944,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007010453412.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 550,
+    "high": 750
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005008529747643",
+   "cat": "auto",
+   "type": "value",
+   "titleAr": "حامل موبايل مغناطيسي لسيارات تيسلا",
+   "titleEn": "YZ For Tesla Model 3 Y/YL Highland Juniper Magnetic Car Phone Holder 360 Degree Rotation Metal Car Mount for All  Phones",
+   "hook": "حامل مثبت على الشاشة بدون لزق ولا كسر",
+   "desc": "حامل موبايل مغناطيسي مصمم خصيصًا لـ Tesla Model 3 / Y (Highland / Juniper)، بزاوية دوران 360 درجة وتثبيت على الشاشة.",
+   "why": [
+    "‏20,933 مبيعة و4.8★ — طلب مركّز على جمهور عنده قدرة شرائية عالية.",
+    "المنتج «متخصص»: كلمة تيسلا في العنوان بتقلل المنافسة وتزيد السعر المقبول.",
+    "الجمهور بيدور على حل أنيق مش رخيص، فهامش السعر أعلى من منتجات السيارة العادية."
+   ],
+   "sellIdea": "يتباع بسعر 1,600–2,200 جنيه على مجموعات مالكي تيسلا ومتاجر الإكسسوارات.",
+   "videoIdea": "تركيب في 20 ثانية + لقطة استخدام أثناء القيادة. الجمهور مستهدف جدًا.",
+   "risks": [
+    "مقاسات الموديلات بتختلف — لازم تحدد الموديل والسنة بدقة.",
+    "مغناطيس ضعيف بيسبب شكاوى؛ اختبر وزن موبايل ثقيل."
+   ],
+   "tags": [
+    "تيسلا",
+    "إكسسوارات سيارة",
+    "نيش"
+   ],
+   "price": 703,
+   "listPrice": 1465,
+   "disc": 52,
+   "currency": "EGP",
+   "sold": 20933,
+   "rating": 4.8,
+   "reviews": 1000,
+   "freeShip": false,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sabc1e46d7339496995463666f1516d4dr.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sabc1e46d7339496995463666f1516d4dr.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005008529747643.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "scores": {
+    "demand": 69,
+    "value": 52,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 50,
+    "total": 57
+   },
+   "comparables": [
+    {
+     "title": "Thicken 7.5cm Car Armrest Box Cushion with Pocket Tissue Cup Holder Memory Cotton Elbow Su",
+     "price": 786,
+     "sold": 16117,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009116644054.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1600,
+    "high": 2200
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005008248153317",
+   "cat": "tech",
+   "type": "value",
+   "titleAr": "محطة شحن USB بستة مخارج",
+   "titleEn": "6 USB Fast Charger Power Strip Desktop Charging Station Phone Charger Extension Cord USB HUB Adapter Electric Socket EU/US Plug",
+   "hook": "6 أجهزة بتتشحن من مخرج واحد",
+   "desc": "مشترك/محطة شحن مكتبية بستة مخارج USB، لشحن الموبايلات والسماعات والساعات في مكان واحد.",
+   "why": [
+    "‏50,470 مبيعة و4.9★ من 9,000 تقييم — طلب ضخم ومؤكد.",
+    "بيحل مشكلة حقيقية في كل بيت: مخارج قليلة وأجهزة كتير.",
+    "سعر 150 جنيه: منتج «أضف للسلة» بامتياز، بيرفع متوسط الطلب في أي متجر."
+   ],
+   "sellIdea": "يتباع بسعر 400–550 جنيه، ويُعرض دائمًا كإضافة مع أي منتج تاني.",
+   "videoIdea": "فيديو «فوضى الشواحن» ← محطة واحدة مرتبة. تصوير من أعلى.",
+   "risks": [
+    "جودة الشاحن مسألة أمان: تأكد من وجود حماية من التيار الزائد قبل البيع.",
+    "منتج رخيص = هامش صغير لكل قطعة."
+   ],
+   "tags": [
+    "شحن",
+    "مكتب",
+    "رخيص"
+   ],
+   "price": 150,
+   "listPrice": 834,
+   "disc": 82,
+   "currency": "EGP",
+   "sold": 50470,
+   "rating": 4.9,
+   "reviews": 9000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sce4e389cdcd9491a89282ea987d6295a0.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sce4e389cdcd9491a89282ea987d6295a0.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S6cd9567b9c804c6d9e0dc6b9ebdf79c4G.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S49b4e5ca8ebb4fc9bc17faa6fa351cd5R.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005008248153317.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 87,
+    "value": 61,
+    "margin": 42,
+    "viral": 0,
+    "innovation": 50,
+    "total": 56
+   },
+   "comparables": [
+    {
+     "title": "240W 5 Ports USB C PD Charger Quick Charge 3.0 Type C USB Phone Charger Fast Charging Wall",
+     "price": 305,
+     "sold": 267611,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005009916007365.html"
+    },
+    {
+     "title": "Car Sucker Phone Holder Mount Stand Portable Phone Stand Extension Arm Cell Phone Support ",
+     "price": 180,
+     "sold": 4278,
+     "rating": 4.5,
+     "url": "https://www.aliexpress.com/item/1005006838250823.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 400,
+    "high": 550
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005010228591376",
+   "cat": "kids",
+   "type": "value",
+   "titleAr": "دفتر تدريب قابل للمسح 34 صفحة",
+   "titleEn": "34-Page Reusable Children's Practice Book Set with Erasable Pen - Early Learning of Writing and Drawing Skills, Educational Books for Pen Control Training, Innovative Learning - Perfect Choice for Christmas and Birthday ",
+   "hook": "الطفل يكتب ويمسح ويكتب تاني — مرة واحدة بس",
+   "desc": "طقم تدريب للأطفال قابل للمسح: 34 صفحة تدريبات كتابة ورسم مع قلم قابل للمسح، لتعليم مسك القلم والتحكم في الخط قبل المدرسة.",
+   "why": [
+    "‏21,269 مبيعة و4.9★ من 3,000 تقييم — طلب تعليمي قوي ومتكرر.",
+    "قابلية المسح هي الميزة الاقتصادية: الأم بتشتري مرة، والطفل يستخدمها كل يوم.",
+    "الطلب موسمي لكن قوي جدًا قبل الدراسة وفي رمضان/العيد كهدية تعليمية."
+   ],
+   "sellIdea": "يتباع بسعر 1,000–1,400 جنيه كـ«طقم تعليم قبل المدرسة». جمهور: أمهات 3–6 سنين.",
+   "videoIdea": "فيديو 20 ثانية: الطفل بيكتب ← الأم بتمسح ← صفحة جديدة. أظهر الأدوات المرفقة.",
+   "risks": [
+    "قلم المسح مش سهل التوفير — وفّر أقلام بديلة كإضافة.",
+    "جودة الطباعة بتفرق: اختبر نسخة للتأكد من وضوح الحروف."
+   ],
+   "tags": [
+    "أطفال",
+    "تعليم",
+    "قبل المدرسة"
+   ],
+   "price": 495,
+   "listPrice": 990,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 21269,
+   "rating": 4.9,
+   "reviews": 3000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd50f1e128df44b9ab9126e53ab1648a2i.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd50f1e128df44b9ab9126e53ab1648a2i.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S77b4fe9f19374b26bbd5e3c116d39a68o.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S6b1efb14ec3a488cad07a6b53900ef26K.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005010228591376.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 76,
+    "value": 50,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 0,
+    "total": 53
+   },
+   "comparables": [
+    {
+     "title": "Children's Fun Beverages Color Match Toys Early Childhood Guessing Memory Training Interac",
+     "price": 538,
+     "sold": 5138,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005010653211878.html"
+    },
+    {
+     "title": "Montessori Busy Board Toys for Toddlers Gifts for 3 Year Old Baby Boys Girls Educational L",
+     "price": 686,
+     "sold": 7380,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007791166691.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1000,
+    "high": 1400
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005012049635616",
+   "cat": "decor",
+   "type": "innovative",
+   "titleAr": "بروجيكتور غروب ذكي Tuya",
+   "titleEn": "Tuya Smart Led Sunset Projector Lamp Smart Life App IR Remote Control RGB Atmosphere Spotlight Night Light for Party Photography",
+   "hook": "نفس الغروب، بس بيتحكم فيه من الموبايل",
+   "desc": "مصباح إسقاط غروب شمس ذكي يعمل بتطبيق Tuya Smart Life وريموت بالأشعة تحت الحمراء، بألوان RGB وتحكم كامل في السطوع.",
+   "why": [
+    "‏4,458 مبيعة و4.9★ — رقم أقل لكن بسعر أعلى (823 جنيه) وجمهور مختلف.",
+    "النسخة الذكية بتفتح سوق «سمارت هوم» بسعر بيع أعلى بكتير من النسخة العادية.",
+    "391 تقييم يعني منتج مُختبر من السوق، مش جديد."
+   ],
+   "sellIdea": "يتباع بسعر 1,800–2,400 جنيه لمن يبحث عن إضاءة ذكية، أو كترقية (upsell) لمنتج الغروب العادي.",
+   "videoIdea": "فيديو شاشة الموبايل وهي بتغيّر اللون والجو في الأوضة — يوضح «الذكاء» في 15 ثانية.",
+   "risks": [
+    "التطبيق ممكن يحتاج ضبط شبكة 2.4GHz — وضّح ده في الوصف.",
+    "الطلب أقل من النسخة العادية، فمتبنيش عليه مخزون كبير."
+   ],
+   "tags": [
+    "سمارت هوم",
+    "ديكور",
+    "Tuya"
+   ],
+   "price": 823,
+   "listPrice": 1645,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 4458,
+   "rating": 4.9,
+   "reviews": 391,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sccda27945a0045c39e1a8129c30886a9N.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sccda27945a0045c39e1a8129c30886a9N.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S14d3b4dbdeff4897992603bccab525e0O.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sfbafdc811b5d4679bc9176b46b546771m.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005012049635616.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "scores": {
+    "demand": 55,
+    "value": 50,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 50,
+    "total": 52
+   },
+   "comparables": [
+    {
+     "title": "18IN1 Full Color Streamer Car Ambient Lights RGB 64 Color Universal LED Interior Hidden Ac",
+     "price": 3511,
+     "sold": 15951,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005010439303641.html"
+    },
+    {
+     "title": "18 in 1 Led Car Ambient Lights 213 64 Color RGB Symphony Streamer Bluetooth Rainbow Interi",
+     "price": 2304,
+     "sold": 12255,
+     "rating": 4.6,
+     "url": "https://www.aliexpress.com/item/1005010184546110.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1800,
+    "high": 2400
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005007791672610",
+   "cat": "pets",
+   "type": "innovative",
+   "titleAr": "فرشاة بخار كهربائية 3 في 1 للكلاب",
+   "titleEn": "Electric Dog Steamer Brush Grooming 3 in 1 Dog Steam Brush Pet Remove Tangles and Loose Hair for Massage Steamy Cat Supplies",
+   "hook": "بخار + تمشيط + شفط: الشعر ما يطيرش في البيت",
+   "desc": "فرشاة تمشيط كهربائية ببخار ماء لطيف لفك التشابك وإزالة الشعر الميت من الكلاب، مع رأس قابل للتغيير.",
+   "why": [
+    "‏9,527 مبيعة و4.9★ — منتج «عناية» وليس إكسسوار رخيص.",
+    "الفرق واضح في الفيديو: شعر متشابك ← فرشاة ببخار ← كلب مرتب. محتوى بيبيع نفسه.",
+    "سعر 448 جنيه يسمح بهامش قوي في سوق مستلزمات الحيوانات (منافسة أقل من مستلزمات البشر)."
+   ],
+   "sellIdea": "يتباع بسعر 1,000–1,400 جنيه. الجمهور: أصحاب كلاب الشعر الطويل.",
+   "videoIdea": "قبل/بعد على كلب حقيقي، مع صوت البخار. أهم لقطة: كمية الشعر اللي بتطلع.",
+   "risks": [
+    "البخار مع حيوانات خائفة يحتاج تعامل هادي — ضيف نصيحة استخدام.",
+    "النسخة الرخيصة ممكن تسخن؛ اختبر قبل الترويج."
+   ],
+   "tags": [
+    "حيوانات",
+    "عناية",
+    "كلاب"
+   ],
+   "price": 448,
+   "listPrice": 897,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 9527,
+   "rating": 4.9,
+   "reviews": 1,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S53dabc50fd014b08a1492baf0fd5e5baU.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S53dabc50fd014b08a1492baf0fd5e5baU.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sea48b240a2664038b5731b548be67bc4V.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S612903aadf844a52a91205571a8d122aC.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005007791672610.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 54,
+    "value": 50,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 50,
+    "total": 52
+   },
+   "comparables": [
+    {
+     "title": "Long Hair Cat Brush Pets Deshedding Tool for Dogs Cats , Short Cat Comb Dog Hair Removal B",
+     "price": 530,
+     "sold": 3524,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005011942812673.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1000,
+    "high": 1400
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005007344735747",
+   "cat": "kids",
+   "type": "value",
+   "titleAr": "لوح رسم بإضاءة 3 درجات",
+   "titleEn": "LED Drawing Copy Pad 3 Level Dimmable Tracing Light Board Adjustable Brightness Eye Protection Animation Painting Educational",
+   "hook": "الطفل يرسم فوق الخطوط ويطلع فنان",
+   "desc": "لوح إضاءة شفاف بثلاث درجات سطوع لتعليم الرسم والتتبع (tracing)، ببطارية قابلة للشحن وحجم يناسب طفل صغير.",
+   "why": [
+    "‏11,742 مبيعة و4.9★ — منتج تعليمي بقيمة واضحة.",
+    "الاستخدام بصري جدًا: ورقة فوق اللوح ← الرسم يظهر. مناسب لريل قصير.",
+    "سعر 473 جنيه بيدي هامش جيد في سوق الأدوات التعليمية."
+   ],
+   "sellIdea": "يتباع بسعر 1,000–1,300 جنيه مع أوراق تتبع مطبوعة كإضافة.",
+   "videoIdea": "تايم-لابس: طفل بيرسم من صفر لصورة كاملة على اللوح.",
+   "risks": [
+    "جودة الإضاءة تختلف؛ النسخة الضعيفة مش هتوضّح الخطوط.",
+    "الاستخدام المستمر بيستهلك البطارية — وضّح عمر الشحن."
+   ],
+   "tags": [
+    "أطفال",
+    "رسم",
+    "تعليم"
+   ],
+   "price": 473,
+   "listPrice": 1480,
+   "disc": 68,
+   "currency": "EGP",
+   "sold": 11742,
+   "rating": 4.9,
+   "reviews": 1000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7310f5d6783470e86552694f825c953e.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd7310f5d6783470e86552694f825c953e.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7bdbb7e8b9034e24b8109199ae05b4a4c.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3472385b9f1b460785ecdca709488cceY.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005007344735747.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 67,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 0,
+    "total": 52
+   },
+   "comparables": [
+    {
+     "title": "Montessori Busy Board Toys for Toddlers Gifts for 3 Year Old Baby Boys Girls Educational L",
+     "price": 686,
+     "sold": 7380,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007791166691.html"
+    },
+    {
+     "title": "Toddler Busy Board - Montessori Toys , Educational Learning Sensory Busy Book, Airplane Ca",
+     "price": 800,
+     "sold": 5164,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007016228593.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1000,
+    "high": 1300
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005010089228157",
+   "cat": "decor",
+   "type": "viral",
+   "titleAr": "لمبة غروب الشمس للإضاءة الجوية",
+   "titleEn": "HOMEFISH LED Sunset Projection Lamp USB Mood Light for Bedroom Living Room Photography Wall Decor Birthday Party",
+   "hook": "غروب شمس على حيطة أوضتك في ثانية",
+   "desc": "مصباح إسقاط يعمل بالـUSB ويرسم دائرة غروب شمس على الحيطة، بزاوية قابلة للتعديل. يُستخدم للتصوير، الديكور، وغرف النوم.",
+   "why": [
+    "‏86,717 مبيعة و4.9★ — من أعلى المنتجات الفيروسية بصريًا في السوق.",
+    "الصورة نفسها هي الإعلان: لقطة واحدة على الحيطة بتوقف السكرول.",
+    "سعر 271 جنيه مقابل سعر بيع 900 جنيه في السوق المصري (مثال منافس حقيقي في الأسفل) = هامش ممتاز."
+   ],
+   "sellIdea": "يتباع بسعر 700–900 جنيه، مع التركيز على «جلسة تصوير في البيت». الجمهور: بنات 18–30 وديكور غرف.",
+   "videoIdea": "فيديو 10 ثواني: الأوضة مظلمة ← تشغيل اللمبة ← الغروب على الحيطة. بدون كلام.",
+   "risks": [
+    "جودة العدسة بتفرق جدًا بين النسخ — النسخة الرخيصة بتطلع بقعة مش غروب.",
+    "موسمي جزئيًا: بيقفز قبل رمضان والأعياد."
+   ],
+   "tags": [
+    "ديكور",
+    "تصوير",
+    "غرف نوم"
+   ],
+   "price": 271,
+   "listPrice": 541,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 86717,
+   "rating": 4.9,
+   "reviews": 6,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbceb47806f384fd087bee4d250ccb25bs.png",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sbceb47806f384fd087bee4d250ccb25bs.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8351cc558da846f2b0b1902e089a7dbbb.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S494cec427da34fd4b8cab948c1d220174.png"
+   ],
+   "url": "https://www.aliexpress.com/item/1005010089228157.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "scores": {
+    "demand": 82,
+    "value": 50,
+    "margin": 64,
+    "viral": 0,
+    "innovation": 0,
+    "total": 51
+   },
+   "comparables": [
+    {
+     "title": "USB Sunset Light LED Rainbow Neon Night Lamp Sunset Projector Self Photography Light Wall ",
+     "price": 302,
+     "sold": 1916,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005008406621001.html"
+    },
+    {
+     "title": "USB Sunset Lighting Ambient Projection Night Light for Home Décor, Relaxing Lighting in Be",
+     "price": 654,
+     "sold": 4069,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005010285365986.html"
+    }
+   ],
+   "retail": {
+    "label": "أمازون مصر — نفس النوع",
+    "price": 899,
+    "url": "https://www.amazon.eg/%D8%A8%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A/dp/B09MY73GNS"
+   },
+   "sellEstimate": {
+    "low": 700,
+    "high": 900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005006995323368",
+   "cat": "kids",
+   "type": "value",
+   "titleAr": "لعبة رمي الكرات اللاصقة",
+   "titleEn": "Educational Games Dart Board Baby Toy Stickey Ball Dart Indoor Sports Child Montessori Games for Children 3 to 7 Years",
+   "hook": "لعبة داخل البيت بتطلع طاقة الأطفال",
+   "desc": "لوح هدف للرمي بكرات لاصقة (sticky ball dart board)، لعبة حركة داخل البيت للطفل من غير أي خطر.",
+   "why": [
+    "‏37,816 مبيعة و4.9★ من 4,000 تقييم — من أقوى ألعاب الأطفال طلبًا.",
+    "بتضرب مشكلة كل أم: الطفل مليان طاقة والأوضة صغيرة. والبديل ممنوع/خطير.",
+    "سعر 293 جنيه: قرار شراء سهل، وهامش جيد عند 700–900."
+   ],
+   "sellIdea": "يتباع بسعر 700–900 جنيه. جمهور: أمهات أطفال 4–10 سنين.",
+   "videoIdea": "فيديو عائلي: تحدي بين طفلين، والكرة بتلزق في اللوح. الحماس هو الإعلان.",
+   "risks": [
+    "الكرات بتضيع — وفّر كرات إضافية كإضافة.",
+    "اللاصق بيضعف مع الوقت؛ وضّح طريقة التنظيف."
+   ],
+   "tags": [
+    "أطفال",
+    "لعبة حركة",
+    "داخل البيت"
+   ],
+   "price": 293,
+   "listPrice": 585,
+   "disc": 50,
+   "currency": "EGP",
+   "sold": 37816,
+   "rating": 4.9,
+   "reviews": 4000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd8081b556a664a55832d75575373fa1da.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd8081b556a664a55832d75575373fa1da.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0c50be668bf84c8baaa832e996883b7ea.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Scd49394e9f714909b19f665939f13b4eo.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005006995323368.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 83,
+    "value": 50,
+    "margin": 64,
+    "viral": 0,
+    "innovation": 0,
+    "total": 51
+   },
+   "comparables": [
+    {
+     "title": "Montessori Busy Board Toys for Toddlers Gifts for 3 Year Old Baby Boys Girls Educational L",
+     "price": 686,
+     "sold": 7380,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007791166691.html"
+    },
+    {
+     "title": "Kids Montessori Wooden Clock Toys Time Learning Teaching Aids Educational Toys For Childre",
+     "price": 309,
+     "sold": 5664,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007010469448.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 700,
+    "high": 900
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005013266218211",
+   "cat": "pets",
+   "type": "value",
+   "titleAr": "لعبة تغذية تفاعلية للقطط 2 في 1",
+   "titleEn": "لعبة تغذية القطط التفاعلية 2O، لعبة تفاعلية للقطط - لا تحتاج إلى بطارية، موزع طعام يدوي للقطط من جميع الأنواع، تصميم على شكل بطة.",
+   "hook": "القطة تلعب عشان تاكل، مش تاكل وتنام",
+   "desc": "لعبة تغذية تفاعلية للقطط تعمل بدون بطارية: القطة تدفع الكرات لتخرج الحبيبات، فتصطاد وتلعب أثناء الأكل.",
+   "why": [
+    "‏7,577 مبيعة و4.9★ و612 تقييم — منتج متخصص بطلب ثابت.",
+    "بيحل مشكلة سلوكية حقيقية (القطة بتاكل بسرعة أو بتمل)، فالجمهور بيدور عليه بكلمات محددة.",
+    "منتج خفيف الشحن وسعره 654 جنيه بيدي هامش جيد."
+   ],
+   "sellIdea": "يتباع بسعر 1,300–1,700 جنيه على مجموعات القطط ومتاجر الحيوانات.",
+   "videoIdea": "فيديو قطة حقيقية بتحاول تطلع الأكل. المحتوى بيتكسب لوحده.",
+   "risks": [
+    "ممكن تناسب قطط معينة دون غيرها — وضّح الحجم.",
+    "الطلب أقل من منتجات القطط العامة، فمتبنيش مخزون كبير."
+   ],
+   "tags": [
+    "قطط",
+    "تفاعلي",
+    "تغذية"
+   ],
+   "price": 654,
+   "listPrice": 1817,
+   "disc": 64,
+   "currency": "EGP",
+   "sold": 7577,
+   "rating": 4.9,
+   "reviews": 612,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se97acfc8404940daba865c45ad2f42caq.jpg",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Se97acfc8404940daba865c45ad2f42caq.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S19d4d6041adc4380bb7c03a81e02d01a7.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S53363eb29b784529b2bda6cf834b53e8K.jpg"
+   ],
+   "url": "https://www.aliexpress.com/item/1005013266218211.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 62,
+    "value": 60,
+    "margin": 83,
+    "viral": 0,
+    "innovation": 0,
+    "total": 50
+   },
+   "comparables": [],
+   "retail": null,
+   "sellEstimate": {
+    "low": 1300,
+    "high": 1700
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  },
+  {
+   "id": "1005009003140824",
+   "cat": "pets",
+   "type": "value",
+   "titleAr": "بطة بلاستيكية مخملية للكلاب",
+   "titleEn": "Dog sleeping with a dog hug duck toys to relieve boredom of little yellow duck pet interactive plush doll pet supplies",
+   "hook": "كلبك مش هيسيبها من إيده",
+   "desc": "لعبة بطة ناعمة بحجم متوسط للكلاب، بتصميم يسهل حملها ومضغها، لتفريغ الملل والطاقة.",
+   "why": [
+    "‏20,987 مبيعة و4.8★ — رقم كبير جدًا لمنتج بسيط.",
+    "لعبة الكلب منتج بيتكرر شراؤه (بتتقطع)، فالطلب مستمر ومش موسمي.",
+    "سعر 117 جنيه: منتج «أضف للسلة» بيتباع بكميات بسهولة."
+   ],
+   "sellIdea": "يتباع بسعر 300–450 جنيه، أو باقة 3 ألعاب. الربح في العدد.",
+   "videoIdea": "فيديو كلب بيلعب بالبطة: صوت الصرصور اللي فيها بيشد الكلب — والجمهور بيحب رد الفعل.",
+   "risks": [
+    "الحشو ممكن يتفتح مع الكلاب الكبيرة — وضّح الحجم المناسب.",
+    "هامش منخفض لكل قطعة."
+   ],
+   "tags": [
+    "كلاب",
+    "ألعاب",
+    "رخيص"
+   ],
+   "price": 117,
+   "listPrice": 779,
+   "disc": 85,
+   "currency": "EGP",
+   "sold": 20987,
+   "rating": 4.8,
+   "reviews": 2000,
+   "freeShip": true,
+   "choice": false,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74541855e13c4f7a956be63c4d50da216.png",
+   "gallery": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S74541855e13c4f7a956be63c4d50da216.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S18c72e6c4268442dbdd1f45334e0b3e6X.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S32f70426cf7049469fc8dab51a00d8c2X.png"
+   ],
+   "url": "https://www.aliexpress.com/item/1005009003140824.html",
+   "addedAt": "2026-12-17",
+   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "scores": {
+    "demand": 71,
+    "value": 60,
+    "margin": 41,
+    "viral": 33,
+    "innovation": 0,
+    "total": 48
+   },
+   "comparables": [
+    {
+     "title": "Electric Dog Steamer Brush Grooming 3 in 1 Dog Steam Brush Pet Remove Tangles and Loose Ha",
+     "price": 448,
+     "sold": 9527,
+     "rating": 4.9,
+     "url": "https://www.aliexpress.com/item/1005007791672610.html"
+    },
+    {
+     "title": "Silicone Pet Grooming Gloves Cats Hair Brush and Comb Gloves to Bathe Dogs Cleaning Hair R",
+     "price": 138,
+     "sold": 4229,
+     "rating": 4.7,
+     "url": "https://www.aliexpress.com/item/1005007121772895.html"
+    }
+   ],
+   "retail": null,
+   "sellEstimate": {
+    "low": 300,
+    "high": 450
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+  }
+ ]
+}

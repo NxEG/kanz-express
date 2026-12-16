@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كنز إكسبريس — اقتناصات علي إكسبريس اليومية</title>
+<meta name="description" content="صفحة يومية تقتنص أفضل منتجات وعروض علي إكسبريس بمعايير بيع وربح صارمة: طلب مُثبت، هامش محسوب، سعر بيع مقترح، وفكرة فيديو لكل منتج.">
+<meta name="theme-color" content="#101828">
+<meta property="og:title" content="كنز إكسبريس — اقتناصات علي إكسبريس اليومية">
+<meta property="og:description" content="27 منتج مُختار بمعايير صارمة: طلب مُثبت بالأرقام، هامش محسوب، وسعر بيع مقترح لكل منتج.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#" aria-label="كنز إكسبريس — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z"/><path d="M12 11.5v8.5"/><path d="M3 8.5 12 13l9-4.5"/>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>كنز إكسبريس</b><span>اقتناصات يومية</span></span>
+    </a>
+
+    <div class="search">
+      <span class="ico" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      </span>
+      <input id="q" type="search" placeholder="ابحث بالعربي أو الإنجليزي… (مطبخ، سيارة، فيروسي)" autocomplete="off" aria-label="بحث في المنتجات">
+      <kbd>/</kbd>
+    </div>
+
+    <nav class="topnav" aria-label="تنقل">
+      <a href="#" class="on" data-nav="today">اقتناص اليوم</a>
+      <a href="#method" data-nav="method">المنهجية</a>
+      <button class="icon-btn" id="favBtn" title="المفضلة" aria-label="المفضلة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-8a5.2 5.2 0 0 0 0-7.4z"/></svg>
+        <span class="dot" id="favCount" hidden>0</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-card">
+        <span class="kicker">اقتناصة اليوم <span id="heroDate">—</span></span>
+        <h1>منتجات علي إكسبريس <em>اللي تستاهل تبيعها</em></h1>
+        <p class="hero-sub" id="heroSub">فلترة يومية من آلاف المنتجات على معايير الطلب المُثبت والهامش المحسوب والقابلية للانتشار. كل منتج هنا معاه أرقامه ومصدره وسبب اختياره وسعر البيع المقترح.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#grid" id="ctaExplore">
+            شوف الاقتناصات
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m5 12 7 7 7-7"/></svg>
+          </a>
+          <button class="btn btn-ghost" data-open-method>إزاي بنختار؟</button>
+        </div>
+      </div>
+      <div class="stats" id="stats">
+        <div class="stat hot"><b id="stProducts">—</b><span>منتج في الاقتناصة</span></div>
+        <div class="stat"><b id="stPool">—</b><span>منتج اتراجع</span></div>
+        <div class="stat cool"><b id="stScore">—</b><span>متوسط السكور</span></div>
+        <div class="stat"><b id="stCats">—</b><span>فئة مختلفة</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell" id="grid">
+    <aside class="rail" aria-label="فلاتر">
+      <div class="panel">
+        <div class="panel-h"><h3>الفئات</h3><button id="clearCats" type="button">الكل</button></div>
+        <div class="panel-b"><div class="cat-list" id="catList"></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-h"><h3>السعر (جنيه)</h3><button id="resetPrice" type="button">إعادة</button></div>
+        <div class="panel-b">
+          <div class="dual" id="priceDual">
+            <div class="dual-track"></div><div class="dual-fill" id="priceFill"></div>
+            <input type="range" id="priceMin" min="0" max="100" step="10" value="0" aria-label="أقل سعر">
+            <input type="range" id="priceMax" min="0" max="100" step="10" value="100" aria-label="أعلى سعر">
+          </div>
+          <div class="field" style="margin-top:6px">
+            <label>النطاق <output id="priceOut">—</output></label>
+          </div>
+          <div class="field">
+            <label for="scoreMin">أقل سكور <output id="scoreOut">0</output></label>
+            <input type="range" id="scoreMin" min="0" max="100" step="5" value="0">
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-h"><h3>تصفية سريعة</h3></div>
+        <div class="panel-b">
+          <label class="toggle">شحن مجاني <button class="switch" id="swFree" type="button" aria-pressed="false" aria-label="شحن مجاني"></button></label>
+          <label class="toggle">علي إكسبريس Choice <button class="switch" id="swChoice" type="button" aria-pressed="false" aria-label="Choice"></button></label>
+          <label class="toggle">المفضلة فقط <button class="switch" id="swFav" type="button" aria-pressed="false" aria-label="المفضلة"></button></label>
+          <div class="chips" style="margin-top:10px" id="typeChips">
+            <button class="chip on" data-type="all">الكل</button>
+            <button class="chip" data-type="viral">فيروسي</button>
+            <button class="chip" data-type="value">قيمة</button>
+            <button class="chip" data-type="innovative">مبتكر</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <section>
+      <div class="results-head">
+        <h2>الاقتناصة</h2>
+        <span class="count-pill" id="countPill">—</span>
+        <div class="spacer"></div>
+        <select class="select" id="sort" aria-label="ترتيب">
+          <option value="score">الأعلى سكور</option>
+          <option value="sold">الأكثر مبيعًا</option>
+          <option value="priceAsc">الأرخص أولًا</option>
+          <option value="priceDesc">الأغلى أولًا</option>
+          <option value="new">الأحدث</option>
+        </select>
+      </div>
+      <div class="active-filters" id="activeFilters"></div>
+      <div class="grid" id="cards" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>إيه هي الصفحة دي؟</h4>
+        <p>اقتناصة يومية من منتجات علي إكسبريس، بتتفلتر على معايير بيع صارمة وبتتراجع يدويًا قبل النشر. الأرقام (السعر، عدد المبيعات، التقييم) متسجلة وقت الرصد من علي إكسبريس، وكل حاجة تانية (سعر البيع المقترح، درجة الفيروسية، فرصة الربح) تقدير خبير ومكتوب إنه تقدير.</p>
+      </div>
+      <div>
+        <h4>الروابط</h4>
+        <ul>
+          <li><button class="link-btn" data-open-method>منهجية الاختيار الكاملة</button></li>
+          <li><a href="#grid">كل الاقتناصات</a></li>
+          <li><a href="https://www.aliexpress.com" target="_blank" rel="noopener nofollow">علي إكسبريس</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ملاحظات مهمة</h4>
+        <ul>
+          <li>الأسعار بتتغير كل يوم — السعر المعروض هو اللي اتسجل وقت الرصد.</li>
+          <li>الصفحة مش متجر ولا فيها روابط عمولة حاليًا؛ الروابط بتفتح المنتج على علي إكسبريس مباشرة.</li>
+          <li>كل منتج بيتراجع يدويًا ضد فلتر الحلال (لا كحول، لا تبغ، لا قمار، لا محتوى غير لائق).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>آخر تحديث: <span id="footUpdated">—</span></span>
+      <span>كنز إكسبريس — بيانات من علي إكسبريس، اختيار ومراجعة يدوية.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="تفاصيل المنتج"></aside>
+
+<div class="cmpbar" id="cmpbar">
+  <div class="wrap">
+    <div class="cmp-items" id="cmpItems"></div>
+    <button class="btn btn-primary" id="cmpOpen">قارن</button>
+    <button class="btn btn-ghost" id="cmpClear">مسح</button>
+  </div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <div class="modal-h"><h3 id="modalTitle">مقارنة</h3><div class="spacer"></div><button class="icon-btn" id="modalClose" aria-label="إغلاق">✕</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="modal" id="methodModal" role="dialog" aria-modal="true" aria-labelledby="methodTitle">
+  <div class="modal-card">
+    <div class="modal-h"><h3 id="methodTitle">منهجية الاختيار</h3><div class="spacer"></div><button class="icon-btn" id="methodClose" aria-label="إغلاق">✕</button></div>
+    <div id="methodBody" class="drawer-b"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

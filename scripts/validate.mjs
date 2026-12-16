@@ -1,0 +1,45 @@
+// Quality gate: schema, counts, live links/images, page integrity. Exits 1 on any failure.
+import fs from 'node:fs/promises';
+
+const fail = [];
+const d = JSON.parse(await fs.readFile('data/products.json', 'utf8'));
+const p = d.products || [];
+if (p.length < 20) fail.push(`products ${p.length} < 20`);
+const ids = new Set();
+for (const x of p) {
+  for (const k of ['id', 'titleAr', 'titleEn', 'hook', 'desc', 'image', 'url', 'cat', 'price', 'sellEstimate', 'scores', 'why'])
+    if (x[k] == null || x[k] === '') fail.push(`${x.id}: missing ${k}`);
+  if (ids.has(x.id)) fail.push(`dup ${x.id}`);
+  ids.add(x.id);
+  if (!(x.price > 0)) fail.push(`${x.id}: bad price`);
+  if (!Array.isArray(x.why) || x.why.length < 2) fail.push(`${x.id}: why < 2`);
+  if (!x.gallery || x.gallery.length < 1) fail.push(`${x.id}: no gallery`);
+  if (!/^https:\/\/www\.aliexpress\.com\/item\/\d+\.html$/.test(x.url)) fail.push(`${x.id}: bad url`);
+  if (!x.sellEstimate || !(x.sellEstimate.low > x.price)) fail.push(`${x.id}: sell estimate below cost`);
+}
+
+const html = await fs.readFile('index.html', 'utf8');
+for (const need of ['assets/app.js', 'assets/style.css', 'dir="rtl"', 'id="cards"', 'id="q"'])
+  if (!html.includes(need)) fail.push(`index.html missing ${need}`);
+const app = await fs.readFile('assets/app.js', 'utf8');
+for (const need of ['data/products.json', 'render()', 'openProduct'])
+  if (!app.includes(need)) fail.push(`app.js missing ${need}`);
+
+// live checks: every product link + primary image must answer 200
+const UA = 'Mozilla/5.0 (compatible; KanzExpress/1.0)';
+const check = async (url) => {
+  try {
+    const r = await fetch(url, { method: 'GET', headers: { 'user-agent': UA, range: 'bytes=0-2048' }, signal: AbortSignal.timeout(20000) });
+    return r.status;
+  } catch (e) { return 'ERR ' + e.message; }
+};
+const jobs = [];
+for (const x of p) { jobs.push([x.id, 'link', x.url], [x.id, 'img', x.image]); }
+const results = await Promise.all(jobs.map(async ([id, kind, url]) => ({ id, kind, url, status: await check(url) })));
+for (const r of results) if (r.status !== 200 && r.status !== 206) fail.push(`${r.id} ${r.kind} ${r.status} ${r.url}`);
+
+if (fail.length) {
+  console.error('QUALITY GATE FAILED:\n' + fail.join('\n'));
+  process.exit(1);
+}
+console.log(`PASS — ${p.length} products, links+images 200, page integrity ok`);

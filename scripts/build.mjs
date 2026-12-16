@@ -1,0 +1,106 @@
+// Kanz Express — build data/products.json from the scored pool + hand-written curation
+import fs from 'node:fs/promises';
+
+const DAY = process.argv[2] || new Date().toISOString().slice(0, 10);
+const STOP = new Set(['for', 'with', 'and', 'the', 'set', 'pcs', 'pc', 'new', 'practical', 'creative', 'multifunctional', 'multi', 'functional']);
+
+const tokens = s => new Set(String(s).toLowerCase().replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 3 && !STOP.has(w)));
+
+function overlap(a, b) {
+  const A = tokens(a), B = tokens(b);
+  let n = 0;
+  for (const t of A) if (B.has(t)) n++;
+  return n;
+}
+
+const round = (n, step = 10) => Math.round(n / step) * step;
+
+async function main() {
+  const curation = JSON.parse(await fs.readFile('data/curation.json', 'utf8'));
+  const scored = JSON.parse(await fs.readFile(process.argv[3] || '/tmp/scored2.json', 'utf8'));
+  const pool = Array.isArray(scored) ? scored : Object.values(scored);
+  const byId = new Map(pool.map(p => [p.id, p]));
+  const raw = JSON.parse(await fs.readFile('data/raw/all.json', 'utf8'));
+  const rawById = new Map(raw.items.map(p => [p.id, p]));
+
+  const products = [];
+  for (const [id, c] of Object.entries(curation.products)) {
+    const p = byId.get(id) || rawById.get(id);
+    if (!p) { console.error('missing raw for', id); continue; }
+    const titleEn = p.titleEn && /[a-z]/i.test(p.titleEn) ? p.titleEn : (rawById.get(id)?.titleEn || p.title || '');
+    // comparables: same category, different product, token overlap, higher price
+    const comps = pool
+      .filter(q => q.id !== id && q.cat === p.cat && q.price > p.price * 1.05)
+      .map(q => ({ q, ov: overlap(titleEn, q.titleEn || q.title) }))
+      .filter(x => x.ov >= 1)
+      .sort((a, b) => b.ov - a.ov || b.q.sold - a.q.sold)
+      .slice(0, 2)
+      .map(x => ({
+        title: (x.q.titleEn || x.q.title || '').slice(0, 90),
+        price: Math.round(x.q.price),
+        sold: x.q.sold,
+        rating: x.q.rating,
+        url: `https://www.aliexpress.com/item/${x.q.id}.html`,
+      }));
+
+    const gallery = [p.img, ...(p.gallery || []).filter(u => u && u !== p.img)].filter(Boolean).slice(0, 4);
+    products.push({
+      id,
+      cat: p.cat,
+      type: c.type || 'value',
+      titleAr: c.titleAr,
+      titleEn: titleEn.slice(0, 220),
+      hook: c.hook,
+      desc: c.desc,
+      why: c.why,
+      sellIdea: c.sellIdea,
+      videoIdea: c.videoIdea,
+      risks: c.risks || [],
+      tags: c.tags || [],
+      price: Math.round(p.price),
+      listPrice: p.price > 0 && p.disc > 0 ? Math.round(p.price / (1 - p.disc / 100)) : null,
+      disc: p.disc || 0,
+      currency: 'EGP',
+      sold: p.sold,
+      rating: p.rating,
+      reviews: p.reviews,
+      freeShip: !!p.freeShip,
+      choice: !!p.isChoice,
+      image: gallery[0],
+      gallery,
+      url: `https://www.aliexpress.com/item/${id}.html`,
+      addedAt: DAY,
+      verifiedAt: new Date().toISOString(),
+      scores: p.scores,
+      comparables: comps,
+      retail: c.retail || null,
+      sellEstimate: c.sellEstimate || { low: round(p.price * 1.8), high: round(p.price * 2.4) },
+      halal: 'لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.',
+    });
+  }
+
+  products.sort((a, b) => b.scores.total - a.scores.total);
+  const cats = curation.categories.map(c => ({ ...c, count: products.filter(p => p.cat === c.id).length }));
+  const days = [...new Set(products.map(p => p.addedAt))].sort().reverse();
+
+  const out = {
+    meta: {
+      site: 'كنز إكسبريس',
+      updatedAt: new Date().toISOString(),
+      day: DAY,
+      currency: 'EGP',
+      source: 'AliExpress',
+      poolSize: pool.length,
+      methodVersion: '1.0',
+    },
+    categories: cats,
+    days,
+    products,
+  };
+  await fs.mkdir('data', { recursive: true });
+  await fs.writeFile('data/products.json', JSON.stringify(out, null, 1));
+  console.log(`built ${products.length} products, ${cats.filter(c => c.count).length} categories, ${(JSON.stringify(out).length / 1024).toFixed(1)} KB`);
+  for (const p of products.slice(0, 3)) console.log(p.scores.total, p.price, p.comparables.length, p.titleAr);
+}
+
+main();

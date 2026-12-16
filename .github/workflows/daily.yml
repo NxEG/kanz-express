@@ -1,0 +1,32 @@
+name: daily-refresh
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Harvest AliExpress (best effort)
+        continue-on-error: true
+        run: node scripts/harvest.mjs "$(date -u +%F)" 1
+      - name: Refresh catalog + queue candidates
+        run: node scripts/daily.mjs "$(date -u +%F)"
+      - name: Quality gate
+        run: node scripts/validate.mjs
+      - name: Commit
+        run: |
+          git config user.name "kanz-bot"
+          git config user.email "bot@kanz.local"
+          git add -A
+          git diff --staged --quiet || git commit -m "daily refresh $(date -u +%FT%TZ)"
+          git push
