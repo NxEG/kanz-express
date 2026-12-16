@@ -113,7 +113,7 @@
         <div class="metrics">
           <span>مبيعات <b>${fmt(p.sold)}</b></span>
           <span>تقييم <b>${p.rating || '—'}</b></span>
-          <span>بيع مقترح <b>${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</b></span>
+          <span>بيع مقترح <b dir="ltr">${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</b></span>
         </div>
         <div class="card-actions">
           <button class="btn btn-line" data-open="${p.id}">التفاصيل والسبب</button>
@@ -222,7 +222,7 @@
               ${p.listPrice ? `<tr><td>السعر قبل الخصم</td><td class="num">${money(p.listPrice)} ج</td><td>خصم ${fmt(p.disc)}%</td></tr>` : ''}
               ${(p.comparables || []).map(c => `<tr><td>${ESC(c.title).slice(0, 52)}…</td><td class="num">${money(c.price)} ج</td><td>${fmt(c.sold)} مبيعة • <a href="${ESC(c.url)}" target="_blank" rel="noopener nofollow">رابط</a></td></tr>`).join('')}
               ${p.retail ? `<tr><td>${ESC(p.retail.label)}</td><td class="num">${money(p.retail.price)} ج</td><td><a href="${ESC(p.retail.url)}" target="_blank" rel="noopener nofollow">مثال منافس</a></td></tr>` : ''}
-              <tr><td><b>سعر بيع مقترح (تقدير)</b></td><td class="num"><b>${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)} ج</b></td><td>هامش ${Math.round((p.sellEstimate.low / p.price - 1) * 100)}%–${Math.round((p.sellEstimate.high / p.price - 1) * 100)}%</td></tr>
+              <tr><td><b>سعر بيع مقترح (تقدير)</b></td><td class="num" dir="ltr"><b>${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</b> ج</td><td>هامش ${Math.round((p.sellEstimate.low / p.price - 1) * 100)}%–${Math.round((p.sellEstimate.high / p.price - 1) * 100)}%</td></tr>
             </tbody>
           </table>
           <p class="note">سعر البيع المقترح تقدير خبير مش سعر مؤكد؛ بيتحسب من سعر التوريد ومتوسط السوق المصري ووجود مثال منافس. مش شامل الشحن أو رسوم الدفع.</p>
@@ -274,7 +274,7 @@
     const rows = [
       ['الصورة', p => `<img src="${ESC(p.image)}" alt="">`],
       ['السعر على علي إكسبريس', p => `<b>${money(p.price)} ج</b>`],
-      ['سعر بيع مقترح', p => `${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)} ج`],
+      ['سعر بيع مقترح', p => `<span dir="ltr">${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</span> ج`],
       ['السكور', p => `${fmt(p.scores.total)}/100`],
       ['المبيعات', p => fmt(p.sold)],
       ['التقييم', p => `${p.rating} (${fmt(p.reviews)} مراجعة)`],
@@ -318,7 +318,7 @@
       const min = state.bounds.min, max = state.bounds.max;
       state.priceMin = Math.round(min + (max - min) * a / 100);
       state.priceMax = Math.round(min + (max - min) * b / 100);
-      $('#priceOut').textContent = `${money(state.priceMin)} – ${money(state.priceMax)}`;
+      $('#priceOut').innerHTML = `<span dir="ltr">${money(state.priceMin)} – ${money(state.priceMax)}</span>`;
       const fill = $('#priceFill');
       fill.style.insetInlineStart = a + '%';
       fill.style.width = (b - a) + '%';
@@ -431,7 +431,7 @@
     state.bounds = { min: Math.floor(Math.min(...prices) / 10) * 10, max: Math.ceil(Math.max(...prices) / 10) * 10 };
     state.priceMin = state.bounds.min;
     state.priceMax = state.bounds.max;
-    $('#priceOut').textContent = `${money(state.priceMin)} – ${money(state.priceMax)}`;
+    $('#priceOut').innerHTML = `<span dir="ltr">${money(state.priceMin)} – ${money(state.priceMax)}</span>`;
     $('#priceFill').style.insetInlineStart = '0%';
     $('#priceFill').style.width = '100%';
 
