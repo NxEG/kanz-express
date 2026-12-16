@@ -4,8 +4,8 @@
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const fmt = n => new Intl.NumberFormat('ar-EG').format(n);
-  const money = n => new Intl.NumberFormat('ar-EG', { maximumFractionDigits: 0 }).format(n);
+  const fmt = n => new Intl.NumberFormat('en-US').format(n);
+  const money = n => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(n);
   const ESC = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   const norm = s => String(s || '')
@@ -158,8 +158,8 @@
     $('#stScore').textContent = fmt(Math.round(ps.reduce((s, p) => s + p.scores.total, 0) / ps.length));
     $('#stCats').textContent = fmt(state.data.categories.filter(c => c.count).length);
     const d = new Date(state.data.meta.updatedAt);
-    $('#footUpdated').textContent = new Intl.DateTimeFormat('ar-EG', { dateStyle: 'full', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(d);
-    $('#heroDate').textContent = new Intl.DateTimeFormat('ar-EG', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Africa/Cairo' }).format(d);
+    $('#footUpdated').textContent = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { dateStyle: 'full', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(d);
+    $('#heroDate').textContent = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Africa/Cairo' }).format(d);
   }
 
   /* ---------------- drawer ---------------- */
@@ -191,7 +191,7 @@
         <div class="d-price">
           <span class="big">${money(p.price)} <small style="font-size:13px;font-weight:600;color:var(--muted)">جنيه</small></span>
           ${p.listPrice ? `<span class="price-old">${money(p.listPrice)} جنيه</span><span class="badge deal">خصم ${fmt(p.disc)}%</span>` : ''}
-          <span style="font-size:12px;color:var(--muted)">وقت الرصد: ${new Intl.DateTimeFormat('ar-EG', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(new Date(p.verifiedAt))}</span>
+          <span style="font-size:12px;color:var(--muted)">وقت الرصد: ${new Intl.DateTimeFormat('ar-EG-u-nu-latn', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(new Date(p.verifiedAt))}</span>
         </div>
 
         <div class="section"><h4>المنتج في سطر</h4><p>${ESC(p.desc)}</p></div>
