@@ -97,6 +97,7 @@ async function fetchQuery(q, cat, page) {
           'user-agent': UA,
           accept: 'text/html,application/xhtml+xml',
           'accept-language': 'en-US,en;q=0.9',
+          cookie: 'aep_usuc_f=site=glo&c_tp=EGP&region=EG&b_locale=en_US',
         },
       });
       const html = await res.text();

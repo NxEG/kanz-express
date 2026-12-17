@@ -14,7 +14,15 @@ if (!raw || !raw.items || !raw.items.length) {
   process.exit(0);
 }
 
-const byId = new Map(raw.items.map(i => [i.id, i]));
+const CUR = catalog.meta.currency || 'EGP';
+const sameCur = raw.items.filter(i => (i.currency || i.cur || '') === CUR);
+const offCur = raw.items.length - sameCur.length;
+if (offCur > 0) console.log(`skipped ${offCur} rows whose currency is not ${CUR} (runner geo shows another currency)`);
+if (!sameCur.length) {
+  console.log(`no ${CUR}-priced rows in this harvest — catalog kept as is, no price refresh, no candidates`);
+  process.exit(0);
+}
+const byId = new Map(sameCur.map(i => [i.id, i]));
 let refreshed = 0, missing = [];
 const now = new Date().toISOString();
 for (const p of catalog.products) {
@@ -37,12 +45,12 @@ await fs.writeFile('data/products.json', JSON.stringify(catalog, null, 1));
 // candidate queue for the human/agent editor: qualified products not yet curated
 const curated = new Set(catalog.products.map(p => p.id));
 const en = await read(`data/raw/${day}-en.json`, {});
-const items = raw.items.map(i => ({ ...i, titleEn: en[i.id]?.en || i.titleEn || '' }));
+const items = sameCur.map(i => ({ ...i, titleEn: en[i.id]?.en || i.titleEn || '' }));
 const scored = scoreAll({ items }).filter(p => !curated.has(p.id));
 const cands = scored.slice(0, 60).map(p => ({
   id: p.id, cat: p.cat, price: Math.round(p.price), sold: p.sold, rating: p.rating,
   reviews: p.reviews, discount: p.disc, score: p.scores.total, title: p.titleEn || p.title,
   url: `https://www.aliexpress.com/item/${p.id}.html`,
 }));
-await fs.writeFile('data/candidates.json', JSON.stringify({ day, generatedAt: now, count: cands.length, candidates: cands }, null, 1));
+await fs.writeFile('data/candidates.json', JSON.stringify({ day, generatedAt: now, currency: CUR, count: cands.length, candidates: cands }, null, 1));
 console.log(`refreshed ${catalog.products.length - missing.length}/${catalog.products.length} products (${refreshed} price changes), ${missing.length} not seen today; ${cands.length} new candidates queued`);

@@ -5,6 +5,7 @@ const fail = [];
 const d = JSON.parse(await fs.readFile('data/products.json', 'utf8'));
 const p = d.products || [];
 if (p.length < 20) fail.push(`products ${p.length} < 20`);
+if ((d.meta.currency || '') !== 'EGP') fail.push(`meta.currency ${d.meta.currency} != EGP`);
 const ids = new Set();
 for (const x of p) {
   for (const k of ['id', 'titleAr', 'titleEn', 'hook', 'desc', 'image', 'url', 'cat', 'price', 'sellEstimate', 'scores', 'why'])
@@ -12,6 +13,8 @@ for (const x of p) {
   if (ids.has(x.id)) fail.push(`dup ${x.id}`);
   ids.add(x.id);
   if (!(x.price > 0)) fail.push(`${x.id}: bad price`);
+  if ((x.currency || 'EGP') !== 'EGP') fail.push(`${x.id}: currency ${x.currency} != EGP`);
+  if (x.price < 50 || x.price > 20000) fail.push(`${x.id}: price ${x.price} outside the sane EGP range`);
   if (!Array.isArray(x.why) || x.why.length < 2) fail.push(`${x.id}: why < 2`);
   if (!x.gallery || x.gallery.length < 1) fail.push(`${x.id}: no gallery`);
   if (!/^https:\/\/www\.aliexpress\.com\/item\/\d+\.html$/.test(x.url)) fail.push(`${x.id}: bad url`);
