@@ -45,7 +45,7 @@ await fs.writeFile('data/products.json', JSON.stringify(catalog, null, 1));
 // candidate queue for the human/agent editor: qualified products not yet curated
 const curated = new Set(catalog.products.map(p => p.id));
 const en = await read(`data/raw/${day}-en.json`, {});
-const items = sameCur.map(i => ({ ...i, titleEn: en[i.id]?.en || i.titleEn || '' }));
+const items = sameCur.map(i => ({ ...i, titleEn: en[i.id]?.en || i.titleEn || i.title }));
 const scored = scoreAll({ items }).filter(p => !curated.has(p.id));
 const cands = scored.slice(0, 60).map(p => ({
   id: p.id, cat: p.cat, price: Math.round(p.price), sold: p.sold, rating: p.rating,
