@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-17T08:56:52.327Z",
+  "updatedAt": "2026-12-17T08:59:35.634Z",
   "day": "2026-12-17",
   "currency": "EGP",
   "source": "AliExpress",
@@ -311,13 +311,13 @@
     "تمرين منزلي",
     "قابل للطي"
    ],
-   "price": 1445,
+   "price": 1443,
    "listPrice": 3360,
    "disc": 57,
    "currency": "EGP",
-   "sold": 18370,
+   "sold": "18370",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006966484153-1.webp",
@@ -328,7 +328,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006966484153.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 73,
     "value": 57,
@@ -358,7 +358,8 @@
     "low": 2800,
     "high": 3500
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005008932750769",
@@ -388,9 +389,9 @@
    "listPrice": 927,
    "disc": 78,
    "currency": "EGP",
-   "sold": 20444,
+   "sold": "20444",
    "rating": 4.9,
-   "reviews": 2000,
+   "reviews": "2K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005008932750769-1.webp",
@@ -401,7 +402,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008932750769.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.210Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 75,
     "value": 86,
@@ -461,9 +462,9 @@
    "listPrice": 745,
    "disc": 85,
    "currency": "EGP",
-   "sold": 37482,
+   "sold": "37482",
    "rating": 4.9,
-   "reviews": 5000,
+   "reviews": "5K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006904551476-1.webp",
@@ -474,7 +475,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006904551476.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 84,
     "value": 76,
@@ -603,13 +604,13 @@
     "دولاب",
     "باقة"
    ],
-   "price": 263,
+   "price": 262,
    "listPrice": 1051,
    "disc": 75,
    "currency": "EGP",
-   "sold": 46686,
+   "sold": "46686",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "3K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010228874323-1.webp",
@@ -620,7 +621,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010228874323.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 85,
     "value": 73,
@@ -650,7 +651,8 @@
     "low": 600,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005007540150217",
@@ -1103,9 +1105,9 @@
    "listPrice": 1448,
    "disc": 68,
    "currency": "EGP",
-   "sold": 49464,
+   "sold": "49464",
    "rating": 4.9,
-   "reviews": 6000,
+   "reviews": "6K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010332310678-1.webp",
@@ -1116,7 +1118,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010332310678.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.389Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 87,
     "value": 68,
@@ -1176,9 +1178,9 @@
    "listPrice": 976,
    "disc": 77,
    "currency": "EGP",
-   "sold": 38499,
+   "sold": "38499",
    "rating": 4.9,
-   "reviews": 5000,
+   "reviews": "5K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006995209361-1.webp",
@@ -1189,7 +1191,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995209361.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.390Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 84,
     "value": 85,
@@ -1541,9 +1543,9 @@
    "listPrice": 1056,
    "disc": 75,
    "currency": "EGP",
-   "sold": 72617,
+   "sold": "72617",
    "rating": 4.9,
-   "reviews": 8000,
+   "reviews": "8K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005013255559567-1.webp",
@@ -1554,7 +1556,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013255559567.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.391Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 91,
     "value": 75,
@@ -1614,9 +1616,9 @@
    "listPrice": 1120,
    "disc": 73,
    "currency": "EGP",
-   "sold": 16179,
+   "sold": "16179",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006863735741-1.webp",
@@ -1627,7 +1629,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006863735741.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 71,
     "value": 71,
@@ -1687,9 +1689,9 @@
    "listPrice": 825,
    "disc": 80,
    "currency": "EGP",
-   "sold": 27509,
+   "sold": "27509",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010228716993-1.webp",
@@ -1700,7 +1702,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010228716993.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.390Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 77,
     "value": 83,
@@ -1756,13 +1758,13 @@
     "ثلاجة",
     "عرايس"
    ],
-   "price": 662,
+   "price": 661,
    "listPrice": 1838,
    "disc": 64,
    "currency": "EGP",
-   "sold": 46933,
+   "sold": "46933",
    "rating": 4.9,
-   "reviews": 4000,
+   "reviews": "4K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005009582635020-1.webp",
@@ -1773,7 +1775,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005009582635020.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.212Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 86,
     "value": 60,
@@ -1803,7 +1805,8 @@
     "low": 1400,
     "high": 1800
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005010242196069",
@@ -2050,9 +2053,9 @@
    "listPrice": 834,
    "disc": 82,
    "currency": "EGP",
-   "sold": 50470,
+   "sold": "50470",
    "rating": 4.9,
-   "reviews": 9000,
+   "reviews": "9K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005008248153317-1.webp",
@@ -2063,7 +2066,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008248153317.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 87,
     "value": 62,
@@ -2265,13 +2268,13 @@
     "لعبة حركة",
     "داخل البيت"
    ],
-   "price": 293,
+   "price": 292,
    "listPrice": 585,
    "disc": 50,
    "currency": "EGP",
-   "sold": 37816,
+   "sold": "37816",
    "rating": 4.9,
-   "reviews": 4000,
+   "reviews": "4K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006995323368-1.webp",
@@ -2282,7 +2285,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995323368.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 83,
     "value": 60,
@@ -2312,7 +2315,8 @@
     "low": 700,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005010228591376",
@@ -2342,9 +2346,9 @@
    "listPrice": 990,
    "disc": 50,
    "currency": "EGP",
-   "sold": 21269,
+   "sold": "21269",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "3K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010228591376-1.webp",
@@ -2355,7 +2359,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010228591376.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 76,
     "value": 50,
@@ -2634,9 +2638,9 @@
    "listPrice": 1480,
    "disc": 68,
    "currency": "EGP",
-   "sold": 11742,
+   "sold": "11742",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007344735747-1.webp",
@@ -2647,7 +2651,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007344735747.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 67,
     "value": 60,
@@ -2776,13 +2780,13 @@
     "لعبة حركة",
     "هدية"
    ],
-   "price": 271,
+   "price": 270,
    "listPrice": 1041,
    "disc": 74,
    "currency": "EGP",
-   "sold": 14994,
+   "sold": "14994",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007344771659-1.webp",
@@ -2793,7 +2797,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007344771659.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.394Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 70,
     "value": 72,
@@ -2823,7 +2827,8 @@
     "low": 650,
     "high": 850
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005006861918127",
@@ -2853,9 +2858,9 @@
    "listPrice": 725,
    "disc": 50,
    "currency": "EGP",
-   "sold": 15179,
+   "sold": "15179",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006861918127-1.webp",
@@ -2866,7 +2871,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006861918127.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.394Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 70,
     "value": 53,
@@ -2922,13 +2927,13 @@
     "تصوير",
     "غرف نوم"
    ],
-   "price": 271,
+   "price": 270,
    "listPrice": 541,
    "disc": 50,
    "currency": "EGP",
-   "sold": 86717,
+   "sold": "86717",
    "rating": 4.9,
-   "reviews": 6,
+   "reviews": "6K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010089228157-1.webp",
@@ -2939,7 +2944,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010089228157.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.215Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 82,
     "value": 50,
@@ -2973,7 +2978,8 @@
     "low": 700,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   },
   {
    "id": "1005013266218211",
@@ -2999,13 +3005,13 @@
     "تفاعلي",
     "تغذية"
    ],
-   "price": 654,
+   "price": 653,
    "listPrice": 1817,
    "disc": 64,
    "currency": "EGP",
-   "sold": 7577,
+   "sold": "7577",
    "rating": 4.9,
-   "reviews": 612,
+   "reviews": "612",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005013266218211-1.webp",
@@ -3016,7 +3022,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013266218211.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.216Z",
+   "verifiedAt": "2026-12-17T08:59:35.634Z",
    "scores": {
     "demand": 62,
     "value": 60,
@@ -3031,7 +3037,8 @@
     "low": 1300,
     "high": 1700
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-17T08:59:35.634Z"
   }
  ]
 }
