@@ -15,6 +15,17 @@ const COMMODITY_BLOCK = [/screen protector/i, /tempered glass/i, /data cable/i, 
 const VIRAL_WORDS = ['funny', 'gag', 'prank', 'joke', 'magic', 'glow', 'novelty', 'squishy', 'plush', 'cute', 'meme', 'trick', 'surprise'];
 const INNOV_WORDS = ['2 in 1', '2-in-1', 'multifunction', 'multi-function', 'automatic', 'smart', 'portable', 'foldable', 'upgrade', '2026', 'new', 'electric', 'wireless', 'magnetic', 'self', 'creative', 'mini'];
 
+// harvest rows can carry localized numbers ("40K+", "20 ألف") — normalize before any math
+function num(v) {
+  if (typeof v === 'number') return Number.isFinite(v) ? v : 0;
+  if (v == null || v === '') return 0;
+  const t = String(v);
+  let n = parseFloat(t.replace(/[\u0660-\u0669]/g, d => String(d.charCodeAt(0) - 0x0660)).replace(/[^0-9.]/g, '')) || 0;
+  if (/k\s*\+?$/i.test(t)) n *= 1000;
+  if (/[\u0623\u0627]\u0644\u0641/.test(t)) n *= 1000;
+  if (/\u0645\u0644\u064a\u0648\u0646/.test(t)) n *= 1000000;
+  return Math.round(n);
+}
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const log10 = Math.log10;
 
@@ -35,7 +46,9 @@ function median(a) {
 }
 
 export function scoreAll(raw) {
-  const items = raw.items.filter(p => p.titleEn && p.price > 0 && !p.ad);
+  const items = raw.items
+    .map(p => ({ ...p, price: num(p.price), sold: num(p.sold), reviews: num(p.reviews), rating: num(p.rating) }))
+    .filter(p => p.titleEn && p.price > 0 && !p.ad);
   const byCat = {};
   for (const p of items) (byCat[p.cat] ||= []).push(p);
   const catMedian = {};
