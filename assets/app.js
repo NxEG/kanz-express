@@ -449,9 +449,13 @@
     upd();
     document.addEventListener('click', e => { if (e.target.closest('[data-fav]')) setTimeout(upd, 0); });
 
-    const m = location.hash.match(/^#\/p\/(\w+)/);
-    if (m) openProduct(m[1]);
-    if (location.hash === '#method') openMethod();
+    const route = () => {
+      const m = location.hash.match(/^#\/p\/(\w+)/);
+      if (m) openProduct(m[1]);
+      else if (location.hash === '#method') openMethod();
+    };
+    route();
+    window.addEventListener('hashchange', route);
   }
 
   document.addEventListener('DOMContentLoaded', boot);
