@@ -23,6 +23,8 @@ async function main() {
   const raw = JSON.parse(await fs.readFile('data/raw/all.json', 'utf8'));
   const rawById = new Map(raw.items.map(p => [p.id, p]));
 
+  let prev = {};
+  try { const cur = JSON.parse(await fs.readFile('data/products.json', 'utf8')); prev = Object.fromEntries(cur.products.map(x => [x.id, x])); } catch {}
   const products = [];
   for (const [id, c] of Object.entries(curation.products)) {
     const p = byId.get(id) || rawById.get(id);
@@ -69,8 +71,8 @@ async function main() {
       image: gallery[0],
       gallery,
       url: `https://www.aliexpress.com/item/${id}.html`,
-      addedAt: DAY,
-      verifiedAt: new Date().toISOString(),
+      addedAt: prev[id]?.addedAt || DAY,
+      verifiedAt: prev[id]?.verifiedAt || new Date().toISOString(),
       scores: p.scores,
       comparables: comps,
       retail: c.retail || null,

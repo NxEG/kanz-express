@@ -11,6 +11,9 @@ for (const p of d.products) {
   for (const [i, url] of (p.gallery || []).entries()) {
     const ext = (url.match(/\.(jpg|jpeg|png|webp)$/i) || [, 'jpg'])[1].toLowerCase().replace('jpeg', 'jpg');
     const file = `assets/img/${p.id}-${i + 1}.${ext}`;
+    // reuse an already-downloaded copy (any extension) instead of fetching again
+    const existing = (await fs.readdir('assets/img')).find(f => f.startsWith(`${p.id}-${i + 1}.`));
+    if (existing) { local.push(`assets/img/${existing}`); continue; }
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA, referer: 'https://www.aliexpress.com/', accept: 'image/*' } });
       if (!r.ok) throw new Error('status ' + r.status);
