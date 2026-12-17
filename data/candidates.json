@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "generatedAt": "2026-12-17T09:02:09.970Z",
+ "generatedAt": "2026-12-17T10:22:27.594Z",
  "currency": "EGP",
  "count": 60,
  "candidates": [
@@ -38,28 +38,6 @@
    "url": "https://www.aliexpress.com/item/1005007476649619.html"
   },
   {
-   "id": "1005012986634622",
-   "cat": "fitness",
-   "price": 247,
-   "sold": 73093,
-   "rating": 4.9,
-   "reviews": 8000,
-   "score": 51,
-   "title": "Hand Grip Strengthener Adjustable Resistance Men and Women Finger Massager Expander Workout Strength Muscle Wrist Gym Equipment",
-   "url": "https://www.aliexpress.com/item/1005012986634622.html"
-  },
-  {
-   "id": "1005007010359114",
-   "cat": "fitness",
-   "price": 340,
-   "sold": 29324,
-   "rating": 4.9,
-   "reviews": 999,
-   "score": 51,
-   "title": "Four-Tube Pedal Tensioner Multi-Functional Household Fitness Equipment Yoga Abdominal Strengthening Elastic Band Tension Rope",
-   "url": "https://www.aliexpress.com/item/1005007010359114.html"
-  },
-  {
    "id": "1005007791641620",
    "cat": "viral",
    "price": 244,
@@ -82,17 +60,6 @@
    "url": "https://www.aliexpress.com/item/1005007345360473.html"
   },
   {
-   "id": "1005009460551219",
-   "cat": "innovative",
-   "price": 585,
-   "sold": 22619,
-   "rating": 4.9,
-   "reviews": 2000,
-   "score": 49,
-   "title": "16oz/470ml Leakproof 2-in-1 Glass Oil Dispenser & Sprayer for Cooking Air Fryer BBQ Baking Salad - Olive Oil Sprayer Bottle",
-   "url": "https://www.aliexpress.com/item/1005009460551219.html"
-  },
-  {
    "id": "1005013255477283",
    "cat": "home",
    "price": 384,
@@ -104,15 +71,15 @@
    "url": "https://www.aliexpress.com/item/1005013255477283.html"
   },
   {
-   "id": "1005010044109112",
-   "cat": "fitness",
-   "price": 278,
-   "sold": 13666,
+   "id": "1005009460551219",
+   "cat": "innovative",
+   "price": 585,
+   "sold": 22619,
    "rating": 4.9,
-   "reviews": 529,
+   "reviews": 2000,
    "score": 49,
-   "title": "Multifunction Tension Rope, 6-Tube Elastic Yoga Pedal Puller Resistance Band, Natural Latex Tension Rope Fitness Equipment",
-   "url": "https://www.aliexpress.com/item/1005010044109112.html"
+   "title": "16oz/470ml Leakproof 2-in-1 Glass Oil Dispenser & Sprayer for Cooking Air Fryer BBQ Baking Salad - Olive Oil Sprayer Bottle",
+   "url": "https://www.aliexpress.com/item/1005009460551219.html"
   },
   {
    "id": "1005008660098989",
@@ -126,28 +93,6 @@
    "url": "https://www.aliexpress.com/item/1005008660098989.html"
   },
   {
-   "id": "1005010572693832",
-   "cat": "innovative",
-   "price": 340,
-   "sold": 33971,
-   "rating": 4.9,
-   "reviews": 3000,
-   "score": 47,
-   "title": "Cutting Boards for Kitchen Stainless Board 304 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping",
-   "url": "https://www.aliexpress.com/item/1005010572693832.html"
-  },
-  {
-   "id": "1005009030983170",
-   "cat": "innovative",
-   "price": 563,
-   "sold": 17571,
-   "rating": 4.8,
-   "reviews": 2000,
-   "score": 47,
-   "title": "2-in-1 Glass Oil Dispenser & Sprayer - 16oz/470ml Leakproof Olive Oil Sprayer Bottle for Cooking, Air Fryer, BBQ, Baking, Salad",
-   "url": "https://www.aliexpress.com/item/1005009030983170.html"
-  },
-  {
    "id": "1005007306638591",
    "cat": "home",
    "price": 226,
@@ -157,6 +102,28 @@
    "score": 47,
    "title": "Portable Mesh Pop Up Laundry Hamper Wide Opening Breathable Collapsible Space-Saving Laundry Basket Dorm Travel Bathroom Items",
    "url": "https://www.aliexpress.com/item/1005007306638591.html"
+  },
+  {
+   "id": "1005012986634622",
+   "cat": "fitness",
+   "price": 247,
+   "sold": 73093,
+   "rating": 4.9,
+   "reviews": 8000,
+   "score": 47,
+   "title": "Hand Grip Strengthener Adjustable Resistance Men and Women Finger Massager Expander Workout Strength Muscle Wrist Gym Equipment",
+   "url": "https://www.aliexpress.com/item/1005012986634622.html"
+  },
+  {
+   "id": "1005010572693832",
+   "cat": "innovative",
+   "price": 340,
+   "sold": 33971,
+   "rating": 4.9,
+   "reviews": 3000,
+   "score": 47,
+   "title": "Cutting Boards for Kitchen Stainless Board 304 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping",
+   "url": "https://www.aliexpress.com/item/1005010572693832.html"
   },
   {
    "id": "1005008727158226",
@@ -192,6 +159,17 @@
    "url": "https://www.aliexpress.com/item/1005013369844764.html"
   },
   {
+   "id": "1005007010359114",
+   "cat": "fitness",
+   "price": 340,
+   "sold": 29324,
+   "rating": 4.9,
+   "reviews": 999,
+   "score": 46,
+   "title": "Four-Tube Pedal Tensioner Multi-Functional Household Fitness Equipment Yoga Abdominal Strengthening Elastic Band Tension Rope",
+   "url": "https://www.aliexpress.com/item/1005007010359114.html"
+  },
+  {
    "id": "1005009961692631",
    "cat": "fitness",
    "price": 600,
@@ -203,17 +181,6 @@
    "url": "https://www.aliexpress.com/item/1005009961692631.html"
   },
   {
-   "id": "1005006655162473",
-   "cat": "fitness",
-   "price": 588,
-   "sold": 19306,
-   "rating": 4.7,
-   "reviews": 2000,
-   "score": 46,
-   "title": "Self-Starting Wrist Gyro Ball Power Trainer Ball Wrist Strengthening Device Forearm Exerciser Strengthen Arms Fingers Muscles",
-   "url": "https://www.aliexpress.com/item/1005006655162473.html"
-  },
-  {
    "id": "1005012993905556",
    "cat": "pets",
    "price": 203,
@@ -223,6 +190,50 @@
    "score": 45,
    "title": "Pet Hair Brush Stainless Steel Grooming Comb Efficient Hair Remover For Dogs And Cats Portable Pet Cleaning Grooming Accessories",
    "url": "https://www.aliexpress.com/item/1005012993905556.html"
+  },
+  {
+   "id": "1005009916007365",
+   "cat": "tech",
+   "price": 305,
+   "sold": 267611,
+   "rating": 4.9,
+   "reviews": 20000,
+   "score": 45,
+   "title": "240W 5 Ports USB C PD Charger Quick Charge 3.0 Type C USB Phone Charger Fast Charging Wall Adapter For iPhone 16 Samsung Xiaomi",
+   "url": "https://www.aliexpress.com/item/1005009916007365.html"
+  },
+  {
+   "id": "1005010044163415",
+   "cat": "tech",
+   "price": 133,
+   "sold": 85262,
+   "rating": 4.9,
+   "reviews": 9000,
+   "score": 45,
+   "title": "Essager Mini 30W Type C Charger PD QC3.0 Fast Type C Charger For iPhone 16 15 14 13 Pro Samsung S25 Xiaomi iPad Travel Adapter",
+   "url": "https://www.aliexpress.com/item/1005010044163415.html"
+  },
+  {
+   "id": "1005006655162473",
+   "cat": "fitness",
+   "price": 588,
+   "sold": 19306,
+   "rating": 4.7,
+   "reviews": 2000,
+   "score": 45,
+   "title": "Self-Starting Wrist Gyro Ball Power Trainer Ball Wrist Strengthening Device Forearm Exerciser Strengthen Arms Fingers Muscles",
+   "url": "https://www.aliexpress.com/item/1005006655162473.html"
+  },
+  {
+   "id": "1005010044109112",
+   "cat": "fitness",
+   "price": 278,
+   "sold": 13666,
+   "rating": 4.9,
+   "reviews": 529,
+   "score": 45,
+   "title": "Multifunction Tension Rope, 6-Tube Elastic Yoga Pedal Puller Resistance Band, Natural Latex Tension Rope Fitness Equipment",
+   "url": "https://www.aliexpress.com/item/1005010044109112.html"
   },
   {
    "id": "1005007171093572",
@@ -258,6 +269,17 @@
    "url": "https://www.aliexpress.com/item/1005009460542332.html"
   },
   {
+   "id": "1005007170687871",
+   "cat": "kids",
+   "price": 321,
+   "sold": 8616,
+   "rating": 4.9,
+   "reviews": 251,
+   "score": 45,
+   "title": "NEW Magic Water Drawing Books Coloring Books Painting Toys for Birthday Christmas New Year Gift for Boys and Girls",
+   "url": "https://www.aliexpress.com/item/1005007170687871.html"
+  },
+  {
    "id": "1005007634784732",
    "cat": "tech",
    "price": 334,
@@ -267,6 +289,17 @@
    "score": 44,
    "title": "3 in 1 100W USB A Cable Fast Charging Micro USB Data Cord Phone Charger Quick Charge Cable For iPhone Samsung Xiaomi Huawei",
    "url": "https://www.aliexpress.com/item/1005007634784732.html"
+  },
+  {
+   "id": "1005010759374854",
+   "cat": "home",
+   "price": 942,
+   "sold": 29726,
+   "rating": 4.9,
+   "reviews": 2000,
+   "score": 44,
+   "title": "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
+   "url": "https://www.aliexpress.com/item/1005010759374854.html"
   },
   {
    "id": "1005007163005028",
@@ -291,28 +324,6 @@
    "url": "https://www.aliexpress.com/item/1005009889105186.html"
   },
   {
-   "id": "1005010759374854",
-   "cat": "home",
-   "price": 942,
-   "sold": 29726,
-   "rating": 4.9,
-   "reviews": 2000,
-   "score": 44,
-   "title": "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
-   "url": "https://www.aliexpress.com/item/1005010759374854.html"
-  },
-  {
-   "id": "1005013255577592",
-   "cat": "fitness",
-   "price": 215,
-   "sold": 12653,
-   "rating": 4.9,
-   "reviews": 1000,
-   "score": 44,
-   "title": "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
-   "url": "https://www.aliexpress.com/item/1005013255577592.html"
-  },
-  {
    "id": "1005007857040741",
    "cat": "decor",
    "price": 339,
@@ -324,15 +335,37 @@
    "url": "https://www.aliexpress.com/item/1005007857040741.html"
   },
   {
-   "id": "1005008923843215",
+   "id": "1005007987891264",
+   "cat": "decor",
+   "price": 313,
+   "sold": 16121,
+   "rating": 4.9,
+   "reviews": 2000,
+   "score": 44,
+   "title": "Portable USB Touch Night Light Plug and Play LED Incandescent Filament Lighting Decorative Ambient Lamp for Car Bedroom Camping",
+   "url": "https://www.aliexpress.com/item/1005007987891264.html"
+  },
+  {
+   "id": "1005007413274233",
+   "cat": "pets",
+   "price": 130,
+   "sold": 9826,
+   "rating": 4.9,
+   "reviews": 1000,
+   "score": 43,
+   "title": "Folding Portable Silicone Dog Feeder Bowl 2 In 1 Pet Dispenser Outdoor Travel Dog Cat with Carabiner Bottle Food Water Container",
+   "url": "https://www.aliexpress.com/item/1005007413274233.html"
+  },
+  {
+   "id": "1005006997025901",
    "cat": "tech",
-   "price": 140,
-   "sold": 62401,
-   "rating": 4.8,
+   "price": 207,
+   "sold": 65658,
+   "rating": 4.9,
    "reviews": 7000,
    "score": 43,
-   "title": "Essager Mini 30W Type C Charger PD QC3.0 Fast Type C Charger For iPhone 16 15 14 13 Pro Samsung S25 Xiaomi iPad Travel Adapter",
-   "url": "https://www.aliexpress.com/item/1005008923843215.html"
+   "title": "Lazy Man's Bedside Table Phone Holder with Flexible Long Arm, Swivel Headrest, and Handle, Adjustable Height",
+   "url": "https://www.aliexpress.com/item/1005006997025901.html"
   },
   {
    "id": "1005008710894079",
@@ -368,48 +401,15 @@
    "url": "https://www.aliexpress.com/item/1005006995257180.html"
   },
   {
-   "id": "1005013135685503",
-   "cat": "pets",
-   "price": 109,
-   "sold": 49299,
+   "id": "1005008660272512",
+   "cat": "home",
+   "price": 1003,
+   "sold": 25640,
    "rating": 4.9,
-   "reviews": 5000,
+   "reviews": 3000,
    "score": 43,
-   "title": "Pet Dog Brush Cat Comb Self Cleaning Pet Hair Remover Brush For Dogs Cats Grooming Tools Pets Dematting Comb Dogs Accessories",
-   "url": "https://www.aliexpress.com/item/1005013135685503.html"
-  },
-  {
-   "id": "1005007413274233",
-   "cat": "pets",
-   "price": 130,
-   "sold": 9826,
-   "rating": 4.9,
-   "reviews": 1000,
-   "score": 43,
-   "title": "Folding Portable Silicone Dog Feeder Bowl 2 In 1 Pet Dispenser Outdoor Travel Dog Cat with Carabiner Bottle Food Water Container",
-   "url": "https://www.aliexpress.com/item/1005007413274233.html"
-  },
-  {
-   "id": "1005009874314071",
-   "cat": "fitness",
-   "price": 299,
-   "sold": 16262,
-   "rating": 4.9,
-   "reviews": 841,
-   "score": 43,
-   "title": "Thickened Reinforced Yoga Fitness Foot Pedal Resistance Band Pull Exerciser Elastic Rope For Home Workout Core Training",
-   "url": "https://www.aliexpress.com/item/1005009874314071.html"
-  },
-  {
-   "id": "1005006861885125",
-   "cat": "fitness",
-   "price": 230,
-   "sold": 11188,
-   "rating": 4.9,
-   "reviews": 1000,
-   "score": 43,
-   "title": "Workout Pilates Latex Resistance Band Exercise Elastic Band For Sport Strength Pull Up Assist Band Heavy Duty Fitness Equipment",
-   "url": "https://www.aliexpress.com/item/1005006861885125.html"
+   "title": "Bathroom No Drill Suction Cup Suction Rack Bathroom Shelf Toilet Space Aluminum Hanging Rack Bathroom Organizer Hang On The Wall",
+   "url": "https://www.aliexpress.com/item/1005008660272512.html"
   },
   {
    "id": "1005006994725087",
@@ -421,6 +421,17 @@
    "score": 43,
    "title": "Remote Control USB Fairy Lights 3M LED Curtain String Lights for Christmas Home Bedroom Decor Festive Party New Year Wedding",
    "url": "https://www.aliexpress.com/item/1005006994725087.html"
+  },
+  {
+   "id": "1005007038072343",
+   "cat": "home",
+   "price": 128,
+   "sold": 37022,
+   "rating": 4.9,
+   "reviews": 4000,
+   "score": 42,
+   "title": "Desktop Square Cotton Swab Dental Floss Portable Plastic Storage Box Transparent Household Dustproof And Waterproof Storag",
+   "url": "https://www.aliexpress.com/item/1005007038072343.html"
   },
   {
    "id": "1005013266092911",
@@ -456,17 +467,6 @@
    "url": "https://www.aliexpress.com/item/1005007345060447.html"
   },
   {
-   "id": "1005007038072343",
-   "cat": "home",
-   "price": 128,
-   "sold": 37022,
-   "rating": 4.9,
-   "reviews": 4000,
-   "score": 42,
-   "title": "Desktop Square Cotton Swab Dental Floss Portable Plastic Storage Box Transparent Household Dustproof And Waterproof Storag",
-   "url": "https://www.aliexpress.com/item/1005007038072343.html"
-  },
-  {
    "id": "1005008996447792",
    "cat": "auto",
    "price": 776,
@@ -478,15 +478,26 @@
    "url": "https://www.aliexpress.com/item/1005008996447792.html"
   },
   {
-   "id": "1005006966221591",
-   "cat": "kids",
-   "price": 430,
-   "sold": 4704,
+   "id": "1005006722085506",
+   "cat": "pets",
+   "price": 134,
+   "sold": 37277,
+   "rating": 4.8,
+   "reviews": 4000,
+   "score": 41,
+   "title": "Pet Dog Brush Cat Comb Self Cleaning Pet Hair Remover Brush For Dogs Cats Grooming Tools Pets Dematting Comb Dogs Accessories",
+   "url": "https://www.aliexpress.com/item/1005006722085506.html"
+  },
+  {
+   "id": "1005009719153353",
+   "cat": "home",
+   "price": 365,
+   "sold": 39782,
    "rating": 4.9,
-   "reviews": 481,
-   "score": 42,
-   "title": "New 3D Visual Tail Cloth Book Baby Tear Resistant Biteable Cognitive Tool Interactive Parent-Child Fun Toddlers Enlighten Toys",
-   "url": "https://www.aliexpress.com/item/1005006966221591.html"
+   "reviews": 4000,
+   "score": 41,
+   "title": "Plastic Kitchen Sink Drain Rack Sponge Storage Faucet Holder Soap Drainer Towel Rack Shelf Organizer Kitchen Accessories",
+   "url": "https://www.aliexpress.com/item/1005009719153353.html"
   },
   {
    "id": "1005008248029840",
@@ -511,6 +522,28 @@
    "url": "https://www.aliexpress.com/item/1005011684840138.html"
   },
   {
+   "id": "1005012986658635",
+   "cat": "fitness",
+   "price": 2132,
+   "sold": 87687,
+   "rating": 4.9,
+   "reviews": 8000,
+   "score": 41,
+   "title": "Strength Heavy Duty Resistance Stretch Loop Bands for Powerlifting Workout Exercise and Assisted Pull Ups",
+   "url": "https://www.aliexpress.com/item/1005012986658635.html"
+  },
+  {
+   "id": "1005013255577592",
+   "cat": "fitness",
+   "price": 215,
+   "sold": 12653,
+   "rating": 4.9,
+   "reviews": 1000,
+   "score": 41,
+   "title": "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
+   "url": "https://www.aliexpress.com/item/1005013255577592.html"
+  },
+  {
    "id": "1005006982951077",
    "cat": "innovative",
    "price": 127,
@@ -533,28 +566,6 @@
    "url": "https://www.aliexpress.com/item/1005007216513827.html"
   },
   {
-   "id": "1005009719153353",
-   "cat": "home",
-   "price": 365,
-   "sold": 39782,
-   "rating": 4.9,
-   "reviews": 4000,
-   "score": 41,
-   "title": "Plastic Kitchen Sink Drain Rack Sponge Storage Faucet Holder Soap Drainer Towel Rack Shelf Organizer Kitchen Accessories",
-   "url": "https://www.aliexpress.com/item/1005009719153353.html"
-  },
-  {
-   "id": "1005012986658635",
-   "cat": "fitness",
-   "price": 2132,
-   "sold": 87687,
-   "rating": 4.9,
-   "reviews": 8000,
-   "score": 41,
-   "title": "Strength Heavy Duty Resistance Stretch Loop Bands for Powerlifting Workout Exercise and Assisted Pull Ups",
-   "url": "https://www.aliexpress.com/item/1005012986658635.html"
-  },
-  {
    "id": "1005007265978938",
    "cat": "auto",
    "price": 299,
@@ -564,6 +575,17 @@
    "score": 41,
    "title": "Multi Purpose Convenient Foldable Car Windshield Sunshades Interior Protechor Accessorie Part Auto Parasol Umbrella Front Covers",
    "url": "https://www.aliexpress.com/item/1005007265978938.html"
+  },
+  {
+   "id": "1005007038424775",
+   "cat": "kids",
+   "price": 214,
+   "sold": 16542,
+   "rating": 4.9,
+   "reviews": 1000,
+   "score": 41,
+   "title": "1pc Reusable Water Drawing Book Magic Water Book Mess-Free Magic Painting Pad with Refillable Water Pen Learning  Education Toy",
+   "url": "https://www.aliexpress.com/item/1005007038424775.html"
   },
   {
    "id": "1005007476813390",
@@ -588,6 +610,28 @@
    "url": "https://www.aliexpress.com/item/1005006493042671.html"
   },
   {
+   "id": "1005006860839384",
+   "cat": "fitness",
+   "price": 1048,
+   "sold": 12524,
+   "rating": 4.9,
+   "reviews": 1000,
+   "score": 40,
+   "title": "H-Shaped Non-Slip Push Up Bar Stand Home Gym Support Handles For Chest And Arm Muscle Training Daily Fitness Workout Equipment",
+   "url": "https://www.aliexpress.com/item/1005006860839384.html"
+  },
+  {
+   "id": "1005006861885125",
+   "cat": "fitness",
+   "price": 230,
+   "sold": 11188,
+   "rating": 4.9,
+   "reviews": 1000,
+   "score": 40,
+   "title": "Workout Pilates Latex Resistance Band Exercise Elastic Band For Sport Strength Pull Up Assist Band Heavy Duty Fitness Equipment",
+   "url": "https://www.aliexpress.com/item/1005006861885125.html"
+  },
+  {
    "id": "1005012645746014",
    "cat": "innovative",
    "price": 224,
@@ -608,50 +652,6 @@
    "score": 40,
    "title": "Adjustable Multi-Function Bottle Opener Stainless Steel Lids Off Jar Opener Labor-Saving Screw Can Opener For Kitchen Tools",
    "url": "https://www.aliexpress.com/item/1005007805404956.html"
-  },
-  {
-   "id": "1005007987601686",
-   "cat": "fitness",
-   "price": 105,
-   "sold": 12787,
-   "rating": 4.9,
-   "reviews": 1000,
-   "score": 40,
-   "title": "8 Fitness Workout Resistance Band Arm Back Shoulder Exercise Elastic Training Band Yoga Pilates Equipment",
-   "url": "https://www.aliexpress.com/item/1005007987601686.html"
-  },
-  {
-   "id": "1005006860839384",
-   "cat": "fitness",
-   "price": 1048,
-   "sold": 12524,
-   "rating": 4.9,
-   "reviews": 1000,
-   "score": 40,
-   "title": "H-Shaped Non-Slip Push Up Bar Stand Home Gym Support Handles For Chest And Arm Muscle Training Daily Fitness Workout Equipment",
-   "url": "https://www.aliexpress.com/item/1005006860839384.html"
-  },
-  {
-   "id": "1005012095629540",
-   "cat": "fitness",
-   "price": 307,
-   "sold": 7631,
-   "rating": 4.9,
-   "reviews": 875,
-   "score": 40,
-   "title": "Gripper Adjustable R-Type Hand Grip Exercise Countable Strength Exercise Strengthening Pliers Spring Finger Pinch Wrist Expander",
-   "url": "https://www.aliexpress.com/item/1005012095629540.html"
-  },
-  {
-   "id": "1005012986756250",
-   "cat": "fitness",
-   "price": 286,
-   "sold": 7603,
-   "rating": 4.9,
-   "reviews": 912,
-   "score": 40,
-   "title": "5-60/150kg Adjustable Handgrip Grip Strength Device for Rehabilitation Training, Muscle Enhancement, Strength Training,Home Gym",
-   "url": "https://www.aliexpress.com/item/1005012986756250.html"
   },
   {
    "id": "1005008554713330",
