@@ -8,6 +8,19 @@
   const money = n => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(n);
   const ESC = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+
+  // one retry per image, then the placeholder: a deploy can 404 an image for a few seconds
+  window.imgFallback = function (img) {
+    const tries = Number(img.dataset.tries || 0);
+    if (tries < 1) {
+      img.dataset.tries = String(tries + 1);
+      const base = (img.getAttribute('src') || '').split('?')[0];
+      setTimeout(() => { img.src = base + '?r=' + Date.now(); }, 700);
+    } else {
+      img.src = 'assets/placeholder.svg';
+    }
+  };
+
   const norm = s => String(s || '')
     .toLowerCase()
     .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
@@ -91,7 +104,7 @@
     const inCmp = state.compare.includes(p.id);
     return `<article class="card" data-id="${p.id}">
       <div class="card-media">
-        <img src="${ESC(p.image)}" alt="${ESC(p.titleAr)}" loading="lazy" onerror="this.src='assets/placeholder.svg'">
+        <img src="${ESC(p.image)}" alt="${ESC(p.titleAr)}" loading="lazy" onerror="imgFallback(this)">
         <div class="badges">
           ${p.disc >= 50 ? `<span class="badge deal">خصم ${fmt(p.disc)}%</span>` : ''}
           ${p.choice ? '<span class="badge choice">Choice</span>' : ''}
@@ -181,8 +194,8 @@
       </div>
       <div class="drawer-b">
         <div class="gallery">
-          <div class="main"><img id="mainImg" src="${ESC(p.gallery[0] || p.image)}" alt="${ESC(p.titleAr)}" onerror="this.src='assets/placeholder.svg'"></div>
-          <div class="thumbs">${p.gallery.slice(0, 4).map((g, i) => `<button class="${i === 0 ? 'on' : ''}" data-thumb="${ESC(g)}"><img src="${ESC(g)}" alt="" loading="lazy" onerror="this.src='assets/placeholder.svg'"></button>`).join('')}</div>
+          <div class="main"><img id="mainImg" src="${ESC(p.gallery[0] || p.image)}" alt="${ESC(p.titleAr)}" onerror="imgFallback(this)"></div>
+          <div class="thumbs">${p.gallery.slice(0, 4).map((g, i) => `<button class="${i === 0 ? 'on' : ''}" data-thumb="${ESC(g)}"><img src="${ESC(g)}" alt="" loading="lazy" onerror="imgFallback(this)"></button>`).join('')}</div>
         </div>
 
         <h2 class="d-title">${ESC(p.titleAr)}</h2>
