@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-19T08:50:59.898Z",
+  "updatedAt": "2026-12-19T09:34:24.904Z",
   "day": "2026-12-19",
   "currency": "EGP",
   "source": "AliExpress",
@@ -467,13 +467,13 @@
     "تمرين منزلي",
     "قابل للطي"
    ],
-   "price": 1445,
+   "price": 1442,
    "listPrice": 3360,
    "disc": 57,
    "currency": "EGP",
-   "sold": 18370,
+   "sold": "18198",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006966484153-1.webp",
@@ -484,7 +484,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006966484153.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 73,
     "value": 57,
@@ -514,7 +514,8 @@
     "low": 2800,
     "high": 3500
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005010228874323",
@@ -540,13 +541,13 @@
     "دولاب",
     "باقة"
    ],
-   "price": 263,
+   "price": 262,
    "listPrice": 1051,
    "disc": 75,
    "currency": "EGP",
-   "sold": 46686,
+   "sold": "47109",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "3K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010228874323-1.webp",
@@ -557,7 +558,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010228874323.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 85,
     "value": 74,
@@ -587,7 +588,8 @@
     "low": 600,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005007540150217",
@@ -617,9 +619,9 @@
    "listPrice": 1395,
    "disc": 69,
    "currency": "EGP",
-   "sold": 51170,
+   "sold": "50997",
    "rating": 4.9,
-   "reviews": 4000,
+   "reviews": "4K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007540150217-1.webp",
@@ -630,7 +632,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007540150217.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 87,
     "value": 60,
@@ -909,9 +911,9 @@
    "listPrice": 1056,
    "disc": 75,
    "currency": "EGP",
-   "sold": 72617,
+   "sold": "72039",
    "rating": 4.9,
-   "reviews": 8000,
+   "reviews": "8K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005013255559567-1.webp",
@@ -922,7 +924,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013255559567.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 91,
     "value": 83,
@@ -1270,13 +1272,13 @@
     "علاج طبيعي",
     "ASMR"
    ],
-   "price": 648,
+   "price": 647,
    "listPrice": 1801,
    "disc": 64,
    "currency": "EGP",
-   "sold": 28668,
+   "sold": "28603",
    "rating": 4.9,
-   "reviews": 2000,
+   "reviews": "2K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005012986576941-1.webp",
@@ -1287,7 +1289,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005012986576941.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 79,
     "value": 60,
@@ -1317,7 +1319,8 @@
     "low": 1300,
     "high": 1700
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005006863735741",
@@ -1347,9 +1350,9 @@
    "listPrice": 1120,
    "disc": 73,
    "currency": "EGP",
-   "sold": 16179,
+   "sold": "16215",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006863735741-1.webp",
@@ -1360,7 +1363,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006863735741.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 71,
     "value": 81,
@@ -2365,13 +2368,13 @@
     "ثلاجة",
     "عرايس"
    ],
-   "price": 662,
+   "price": 660,
    "listPrice": 1838,
    "disc": 64,
    "currency": "EGP",
-   "sold": 46933,
+   "sold": "47352",
    "rating": 4.9,
-   "reviews": 4000,
+   "reviews": "4K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005009582635020-1.webp",
@@ -2382,7 +2385,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005009582635020.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 86,
     "value": 60,
@@ -2412,7 +2415,8 @@
     "low": 1400,
     "high": 1800
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005010332310678",
@@ -2442,9 +2446,9 @@
    "listPrice": 1448,
    "disc": 68,
    "currency": "EGP",
-   "sold": 49464,
+   "sold": "49157",
    "rating": 4.9,
-   "reviews": 6000,
+   "reviews": "6K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010332310678-1.webp",
@@ -2455,7 +2459,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010332310678.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 87,
     "value": 60,
@@ -2515,9 +2519,9 @@
    "listPrice": 976,
    "disc": 77,
    "currency": "EGP",
-   "sold": 38499,
+   "sold": "38061",
    "rating": 4.9,
-   "reviews": 5000,
+   "reviews": "5K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006995209361-1.webp",
@@ -2528,7 +2532,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995209361.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 84,
     "value": 75,
@@ -2661,9 +2665,9 @@
    "listPrice": 982,
    "disc": 77,
    "currency": "EGP",
-   "sold": 35631,
+   "sold": "35692",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "3K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007306638591-1.webp",
@@ -2674,7 +2678,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007306638591.html",
    "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-19T08:50:59.894Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 82,
     "value": 78,
@@ -2861,13 +2865,13 @@
     "إكسسوارات سيارة",
     "نيش"
    ],
-   "price": 703,
+   "price": 687,
    "listPrice": 1465,
    "disc": 52,
    "currency": "EGP",
-   "sold": 20933,
+   "sold": "20994",
    "rating": 4.8,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": false,
    "choice": false,
    "image": "assets/img/1005008529747643-1.webp",
@@ -2876,7 +2880,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008529747643.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.213Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 69,
     "value": 52,
@@ -2906,7 +2910,8 @@
     "low": 1600,
     "high": 2200
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005007038328076",
@@ -3224,13 +3229,13 @@
     "تصوير",
     "غرف نوم"
    ],
-   "price": 271,
+   "price": 270,
    "listPrice": 541,
    "disc": 50,
    "currency": "EGP",
-   "sold": 86717,
+   "sold": "86966",
    "rating": 4.9,
-   "reviews": 6,
+   "reviews": "6K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010089228157-1.webp",
@@ -3241,7 +3246,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010089228157.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 82,
     "value": 65,
@@ -3275,7 +3280,8 @@
     "low": 700,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005009003140824",
@@ -3374,13 +3380,13 @@
     "لعبة حركة",
     "داخل البيت"
    ],
-   "price": 293,
+   "price": 292,
    "listPrice": 585,
    "disc": 50,
    "currency": "EGP",
-   "sold": 37816,
+   "sold": "37801",
    "rating": 4.9,
-   "reviews": 4000,
+   "reviews": "4K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006995323368-1.webp",
@@ -3391,7 +3397,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995323368.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T10:22:27.594Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 83,
     "value": 64,
@@ -3421,7 +3427,8 @@
     "low": 700,
     "high": 900
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005007857204088",
@@ -3520,13 +3527,13 @@
     "أمان",
     "حامل موبايل"
    ],
-   "price": 331,
+   "price": 330,
    "listPrice": 1181,
    "disc": 72,
    "currency": "EGP",
-   "sold": 10766,
+   "sold": "10946",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007308360289-1.webp",
@@ -3537,7 +3544,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007308360289.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.391Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 66,
     "value": 60,
@@ -3567,7 +3574,8 @@
     "low": 750,
     "high": 1000
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005009885866218",
@@ -3670,9 +3678,9 @@
    "listPrice": 758,
    "disc": 83,
    "currency": "EGP",
-   "sold": 16436,
+   "sold": "16436",
    "rating": 4.9,
-   "reviews": 1,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005012011239063-1.webp",
@@ -3683,7 +3691,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005012011239063.html",
    "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-19T08:50:59.897Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 60,
     "value": 86,
@@ -3739,13 +3747,13 @@
     "تعليم",
     "قبل المدرسة"
    ],
-   "price": 495,
+   "price": 494,
    "listPrice": 990,
    "disc": 50,
    "currency": "EGP",
-   "sold": 21269,
+   "sold": "20929",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "2K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010228591376-1.webp",
@@ -3756,7 +3764,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010228591376.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T10:22:27.594Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 76,
     "value": 50,
@@ -3786,7 +3794,8 @@
     "low": 1000,
     "high": 1400
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005007344771659",
@@ -3812,13 +3821,13 @@
     "لعبة حركة",
     "هدية"
    ],
-   "price": 271,
+   "price": 270,
    "listPrice": 1041,
    "disc": 74,
    "currency": "EGP",
-   "sold": 14994,
+   "sold": "14976",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007344771659-1.webp",
@@ -3829,7 +3838,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007344771659.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T10:22:27.594Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 70,
     "value": 76,
@@ -3859,7 +3868,8 @@
     "low": 650,
     "high": 850
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005006861918127",
@@ -3889,9 +3899,9 @@
    "listPrice": 725,
    "disc": 50,
    "currency": "EGP",
-   "sold": 15179,
+   "sold": "15078",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006861918127-1.webp",
@@ -3902,7 +3912,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006861918127.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T10:22:27.594Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 70,
     "value": 57,
@@ -3962,9 +3972,9 @@
    "listPrice": 875,
    "disc": 79,
    "currency": "EGP",
-   "sold": 10085,
+   "sold": "10049",
    "rating": 4.9,
-   "reviews": 363,
+   "reviews": "365",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005010155238697-1.webp",
@@ -3975,7 +3985,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010155238697.html",
    "addedAt": "2026-12-18",
-   "verifiedAt": "2026-12-18T08:50:58.624Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 64,
     "value": 80,
@@ -4254,9 +4264,9 @@
    "listPrice": 1480,
    "disc": 68,
    "currency": "EGP",
-   "sold": 11742,
+   "sold": "11575",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007344735747-1.webp",
@@ -4267,7 +4277,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007344735747.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T10:22:27.594Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 67,
     "value": 60,
@@ -4542,13 +4552,13 @@
     "تفاعلي",
     "تغذية"
    ],
-   "price": 654,
+   "price": 653,
    "listPrice": 1817,
    "disc": 64,
    "currency": "EGP",
-   "sold": 7577,
+   "sold": "7521",
    "rating": 4.9,
-   "reviews": 612,
+   "reviews": "606",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005013266218211-1.webp",
@@ -4559,7 +4569,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013266218211.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-18T09:58:03.352Z",
+   "verifiedAt": "2026-12-19T09:34:24.904Z",
    "scores": {
     "demand": 62,
     "value": 60,
@@ -4574,7 +4584,8 @@
     "low": 1300,
     "high": 1700
    },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور."
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
+   "priceChangedAt": "2026-12-19T09:34:24.904Z"
   },
   {
    "id": "1005006861978045",
