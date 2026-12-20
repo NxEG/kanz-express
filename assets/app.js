@@ -12,10 +12,10 @@
   // one retry per image, then the placeholder: a deploy can 404 an image for a few seconds
   window.imgFallback = function (img) {
     const tries = Number(img.dataset.tries || 0);
-    if (tries < 1) {
+    if (tries < 2) {
       img.dataset.tries = String(tries + 1);
       const base = (img.getAttribute('src') || '').split('?')[0];
-      setTimeout(() => { img.src = base + '?r=' + Date.now(); }, 700);
+      setTimeout(() => { img.src = base + '?r=' + Date.now(); }, 800 * (tries + 1));
     } else {
       img.src = 'assets/placeholder.svg';
     }
@@ -104,7 +104,7 @@
     const inCmp = state.compare.includes(p.id);
     return `<article class="card" data-id="${p.id}">
       <div class="card-media">
-        <img src="${ESC(p.image)}" alt="${ESC(p.titleAr)}" loading="lazy" onerror="imgFallback(this)">
+        <img src="${ESC(p.cardImage || p.image)}" alt="${ESC(p.titleAr)}" loading="lazy" decoding="async" onerror="imgFallback(this)">
         <div class="badges">
           ${p.disc >= 50 ? `<span class="badge deal">خصم ${fmt(p.disc)}%</span>` : ''}
           ${p.choice ? '<span class="badge choice">Choice</span>' : ''}

@@ -17,6 +17,7 @@ for (const x of p) {
   if (x.price < 50 || x.price > 20000) fail.push(`${x.id}: price ${x.price} outside the sane EGP range`);
   if (!Array.isArray(x.why) || x.why.length < 2) fail.push(`${x.id}: why < 2`);
   if (!x.gallery || x.gallery.length < 1) fail.push(`${x.id}: no gallery`);
+  if (x.cardImage) { const st = await fs.stat(x.cardImage).catch(() => null); if (!st || st.size < 500) fail.push(`${x.id}: thumb missing ${x.cardImage}`); }
   if (!/^https:\/\/www\.aliexpress\.com\/item\/\d+\.html$/.test(x.url)) fail.push(`${x.id}: bad url`);
   if (!x.sellEstimate || !(x.sellEstimate.low > x.price)) fail.push(`${x.id}: sell estimate below cost`);
 }
