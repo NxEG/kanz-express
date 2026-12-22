@@ -23,13 +23,24 @@ if (!sameCur.length) {
   process.exit(0);
 }
 const byId = new Map(sameCur.map(i => [i.id, i]));
-let refreshed = 0, missing = [];
+let refreshed = 0, missing = [], suspicious = [];
 const now = new Date().toISOString();
 for (const p of catalog.products) {
   const hit = byId.get(p.id);
   if (!hit) { missing.push(p.id); continue; }
   const changed = Math.round(hit.price) !== p.price;
+  // a listing's cheapest variant can move far in a day; a 3x jump is a variant/currency
+  // artifact, not a real price, so keep the verified price and flag it for a human look
+  if (p.price && (hit.price > p.price * 3 || hit.price < p.price / 3)) {
+    suspicious.push(`${p.id} ${p.price} -> ${Math.round(hit.price)}`);
+    continue;
+  }
   p.price = Math.round(hit.price);
+  // never let a price rise leave a sell recommendation below cost
+  const floor = Math.round(p.price * 1.6);
+  if (p.sellEstimate && p.sellEstimate.low < floor) {
+    p.sellEstimate = { low: floor, high: Math.max(p.sellEstimate.high, Math.round(floor * 1.35)) };
+  }
   p.sold = hit.sold;
   p.rating = hit.rating;
   p.reviews = hit.reviews;
@@ -53,4 +64,5 @@ const cands = scored.slice(0, 60).map(p => ({
   url: `https://www.aliexpress.com/item/${p.id}.html`,
 }));
 await fs.writeFile('data/candidates.json', JSON.stringify({ day, generatedAt: now, currency: CUR, count: cands.length, candidates: cands }, null, 1));
+if (suspicious.length) console.log(`skipped ${suspicious.length} suspicious price jumps: ${suspicious.slice(0, 6).join(' | ')}`);
 console.log(`refreshed ${catalog.products.length - missing.length}/${catalog.products.length} products (${refreshed} price changes), ${missing.length} not seen today; ${cands.length} new candidates queued`);

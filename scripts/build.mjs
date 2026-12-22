@@ -76,7 +76,12 @@ async function main() {
       scores: p.scores,
       comparables: comps,
       retail: c.retail || null,
-      sellEstimate: c.sellEstimate || { low: round(p.price * 1.8), high: round(p.price * 2.4) },
+      sellEstimate: (() => {
+        let e = c.sellEstimate || { low: round(p.price * 1.8), high: round(p.price * 2.4) };
+        const floor = round(p.price * 1.6);
+        if (e.low < floor) e = { low: floor, high: Math.max(e.high, round(floor * 1.35)) };
+        return e;
+      })(),
       halal: 'لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.',
     });
   }

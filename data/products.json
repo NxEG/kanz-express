@@ -1,14 +1,14 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-22T09:17:06.885Z",
+  "updatedAt": "2026-12-22T09:20:51.168Z",
   "day": "2026-12-22",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 7570,
   "qualified": 2262,
   "methodVersion": "1.0",
-  "imagesLocalizedAt": "2026-12-22T09:17:06.975Z"
+  "imagesLocalizedAt": "2026-12-22T09:20:51.257Z"
  },
  "categories": [
   {
@@ -152,8 +152,8 @@
    ],
    "retail": null,
    "sellEstimate": {
-    "low": 650,
-    "high": 850
+    "low": 670,
+    "high": 900
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005009278061695-1.webp"
@@ -223,8 +223,8 @@
     "url": "https://www.noon.com/egypt-en/kids-mini-digital-camera-with-instant-inkless-thermal-printing-montessori-educational-camera/Z79240B54EFECF4D68305Z/p/"
    },
    "sellEstimate": {
-    "low": 1900,
-    "high": 2500
+    "low": 1960,
+    "high": 2650
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005007540128142-1.webp"
@@ -2399,7 +2399,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013266092911.html",
    "addedAt": "2026-12-22",
-   "verifiedAt": "2026-12-22T09:16:29.511Z",
+   "verifiedAt": "2026-12-22T09:20:43.852Z",
    "scores": {
     "demand": 84,
     "value": 86,
@@ -2547,7 +2547,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013380967387.html",
    "addedAt": "2026-12-22",
-   "verifiedAt": "2026-12-22T09:16:29.515Z",
+   "verifiedAt": "2026-12-22T09:20:43.852Z",
    "scores": {
     "demand": 92,
     "value": 76,
@@ -2769,7 +2769,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005011624385943.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.391Z",
+   "verifiedAt": "2026-12-22T09:20:43.852Z",
    "scores": {
     "demand": 69,
     "value": 77,
@@ -5864,7 +5864,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005009885866218.html",
    "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-19T08:50:59.896Z",
+   "verifiedAt": "2026-12-22T09:20:43.852Z",
    "scores": {
     "demand": 35,
     "value": 60,
