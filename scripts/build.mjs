@@ -48,7 +48,7 @@ async function main() {
     const gallery = [p.img, ...(p.gallery || []).filter(u => u && u !== p.img)].filter(Boolean).slice(0, 4);
     products.push({
       id,
-      cat: p.cat,
+      cat: c.cat || p.cat,
       type: c.type || 'value',
       titleAr: c.titleAr,
       titleEn: titleEn.slice(0, 220),
@@ -92,7 +92,8 @@ async function main() {
       day: DAY,
       currency: 'EGP',
       source: 'AliExpress',
-      poolSize: pool.length,
+      poolSize: raw.items.length,
+      qualified: pool.length,
       methodVersion: '1.0',
     },
     categories: cats,
