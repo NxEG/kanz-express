@@ -25,13 +25,30 @@ if (!sameCur.length) {
 const byId = new Map(sameCur.map(i => [i.id, i]));
 let refreshed = 0, missing = [], suspicious = [];
 const now = new Date().toISOString();
+
+// A datacenter runner sometimes gets prices with a flat surcharge baked in (shipping/VAT):
+// on 2026-12-22 every matched product came back about +267 EGP. Real item prices do not all
+// move by the same amount on the same day, so a systematic offset means the feed is not comparable.
+const deltas = catalog.products
+  .map(p => { const h = byId.get(p.id); return h ? Math.round(h.price) - p.price : null; })
+  .filter(v => v !== null);
+if (deltas.length >= 5) {
+  const sorted = [...deltas].sort((a, b) => a - b);
+  const medDelta = sorted[Math.floor(sorted.length / 2)];
+  if (Math.abs(medDelta) > 80) {
+    console.log(`harvest prices carry a systematic offset (median ${medDelta} EGP over ${deltas.length} matches) - price refresh skipped, catalog kept`);
+    catalog.meta.lastRefreshSkipped = now;
+    await fs.writeFile('data/products.json', JSON.stringify(catalog, null, 1));
+    process.exit(0);
+  }
+}
 for (const p of catalog.products) {
   const hit = byId.get(p.id);
   if (!hit) { missing.push(p.id); continue; }
   const changed = Math.round(hit.price) !== p.price;
   // a listing's cheapest variant can move far in a day; a 3x jump is a variant/currency
   // artifact, not a real price, so keep the verified price and flag it for a human look
-  if (p.price && (hit.price > p.price * 3 || hit.price < p.price / 3)) {
+  if (p.price && Math.abs(Math.round(hit.price) - p.price) > Math.max(80, p.price * 0.4)) {
     suspicious.push(`${p.id} ${p.price} -> ${Math.round(hit.price)}`);
     continue;
   }
