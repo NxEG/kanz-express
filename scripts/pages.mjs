@@ -38,6 +38,14 @@ const FOOTER = `<footer><div class="wrap"><div class="foot-grid">
 <div><h4>ملاحظات</h4><ul><li>الأسعار بتتغير يوميًا؛ السعر المعروض هو وقت الرصد.</li><li>الصفحة مش متجر ولا فيها روابط عمولة.</li><li>كل منتج متراجع يدويًا ضد فلتر الحلال.</li></ul></div>
 </div><div class="foot-bottom"><span>كنز إكسبريس — بيانات من علي إكسبريس، اختيار ومراجعة يدوية.</span></div></div></footer>`;
 
+// AliExpress search results show review counts as a floor ("10K+") or a stale count, and the
+// sold counter there differs from the product page's own counter. Never print either as an exact
+// figure: floors are worded as "more than", small counts are not printed at all.
+const reviewsText = p => {
+  const r = Number(p.reviews || 0);
+  if (!r || r < 10) return 'عدد التقييمات غير موثوق في نتائج البحث';
+  return r % 100 === 0 ? `أكثر من ${n(r)} تقييم` : `${n(r)} تقييم (حسب نتائج البحث)`;
+};
 const typeWord = { viral: 'فيروسي', value: 'قيمة', innovative: 'مبتكر' };
 const catWord = { viral: 'كوميدي', innovative: 'مبتكر', home: 'تنظيم منزل', auto: 'مستلزمات سيارة', fitness: 'رياضة', decor: 'ديكور وإضاءة', tech: 'تقنية', pets: 'مستلزمات حيوانات', kids: 'أطفال' };
 
@@ -79,9 +87,9 @@ function makeDesc(p, usedDesc) {
 function lede(p) {
   const cat = catById[p.cat]?.name || p.cat;
   const med = p.catMedian || 0;
-  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${n(p.sold)} مبيعة و${p.rating}★ من ${n(p.reviews)} تقييم، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
-  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${n(p.sold)} مبيعة و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
-  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${n(p.sold)} مبيعة و${p.rating}★ من ${n(p.reviews)} تقييم. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
+  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${n(p.sold)} مبيعة مسجّلة و${p.rating}★، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
+  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${n(p.sold)} مبيعة مسجّلة و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
+  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${n(p.sold)} مبيعة مسجّلة و${p.rating}★. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
 }
 
 function comps(p) {
@@ -116,7 +124,6 @@ function page(p, title, desc) {
       availability: 'https://schema.org/InStock', url: pUrl(p),
       priceValidUntil: new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10) },
   };
-  if (p.rating && p.reviews > 0) jsonld.aggregateRating = { '@type': 'AggregateRating', ratingValue: String(p.rating), reviewCount: String(p.reviews) };
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'كنز إكسبريس', item: `${SITE}/` },
     { '@type': 'ListItem', position: 2, name: cat?.name || p.cat, item: cUrl(cat) },
@@ -156,11 +163,12 @@ ${HEAD_NAV}
 <table class="spec"><tbody>
 <tr><th>الفئة</th><td>${esc(cat?.name || p.cat)}</td><th>نوع الاقتناصة</th><td>${esc(typeWord[p.type] || p.type)}</td></tr>
 <tr><th>السعر</th><td>${money(p.price)} ج ${listPrice ? `(قبل الخصم ${money(listPrice)} ج)` : ''}</td><th>متوسط سعر الفئة</th><td>${money(p.catMedian)} ج</td></tr>
-<tr><th>المبيعات</th><td>${n(p.sold)}</td><th>التقييم</th><td>${p.rating}★ من ${n(p.reviews)} تقييم</td></tr>
+<tr><th>المبيعات</th><td>${n(p.sold)} <span class="fine">(عدّاد نتائج البحث)</span></td><th>التقييم</th><td>${p.rating}★ — ${esc(reviewsText(p))}</td></tr>
 <tr><th>الشحن</th><td>${p.freeShip ? 'مجاني' : 'حسب البائع'}</td><th>برنامج Choice</th><td>${p.choice ? 'نعم' : 'لا'}</td></tr>
 <tr><th>الوسوم</th><td colspan="3">${esc(tags || '—')}</td></tr>
 <tr><th>رقم المنتج</th><td colspan="3"><span dir="ltr">${esc(p.id)}</span></td></tr>
-</tbody></table></section>
+</tbody></table>
+<p class="fine">التقييم (${p.rating}★) مسحوب من علي إكسبريس. عدد التقييمات وعدّاد المبيعات هنا جايين من نتائج البحث في علي إكسبريس، وده بيتعرض غالبًا بحد أدنى (زي «10K+») وبينزل بعدّاد مختلف عن اللي على صفحة المنتج نفسها — فاتعامل معاهم كتقدير للطلب، وراجع صفحة المنتج قبل أي قرار شراء.</p></section>
 
 <section class="blk"><h2>السعر والتوفر</h2>
 <p>سعر المنتج على علي إكسبريس ${money(p.price)} جنيه مصري بتاريخ ${dateStr}${listPrice ? `، وده أقل من السعر قبل الخصم (${money(listPrice)} جنيه) بنسبة ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%` : ''}. متوسط سعر الفئة وقت الرصد ${money(p.catMedian)} جنيه، فالفرق عن المتوسط ${p.price <= p.catMedian ? `لصالح المشتري بمقدار ${money(p.catMedian - p.price)} جنيه` : `أعلى بمقدار ${money(p.price - p.catMedian)} جنيه، وده مقبول لو المنتج أعلى جودة`}.</p>

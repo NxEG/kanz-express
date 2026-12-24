@@ -6,6 +6,9 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const fmt = n => new Intl.NumberFormat('en-US').format(n);
   const money = n => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(n);
+  // AliExpress search feeds report review counts as a floor ("10K+") or a stale count, and their
+  // sold counter differs from the product page's own counter. Word them as estimates, never exact.
+  const revText = p => { const r = Number(p.reviews || 0); if (!r || r < 10) return '—'; return r % 100 === 0 ? `أكثر من ${fmt(r)}` : `${fmt(r)} (بحث)`; };
   const ESC = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 
@@ -233,7 +236,7 @@
             <tbody>
               <tr><td>سعر علي إكسبريس وقت الرصد</td><td class="num">${money(p.price)} ج</td><td>السعر الحالي للعرض</td></tr>
               ${p.listPrice ? `<tr><td>السعر قبل الخصم</td><td class="num">${money(p.listPrice)} ج</td><td>خصم ${fmt(p.disc)}%</td></tr>` : ''}
-              ${(p.comparables || []).map(c => `<tr><td>${ESC(c.title).slice(0, 52)}…</td><td class="num">${money(c.price)} ج</td><td>${fmt(c.sold)} مبيعة • <a href="${ESC(c.url)}" target="_blank" rel="noopener nofollow">رابط</a></td></tr>`).join('')}
+              ${(p.comparables || []).map(c => `<tr><td>${ESC(c.title).slice(0, 52)}…</td><td class="num">${money(c.price)} ج</td><td>${fmt(c.sold)} مبيعة (بحث) • <a href="${ESC(c.url)}" target="_blank" rel="noopener nofollow">رابط</a></td></tr>`).join('')}
               ${p.retail ? `<tr><td>${ESC(p.retail.label)}</td><td class="num">${money(p.retail.price)} ج</td><td><a href="${ESC(p.retail.url)}" target="_blank" rel="noopener nofollow">مثال منافس</a></td></tr>` : ''}
               <tr><td><b>سعر بيع مقترح (تقدير)</b></td><td class="num" dir="ltr"><b>${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</b> ج</td><td>هامش ${Math.round((p.sellEstimate.low / p.price - 1) * 100)}%–${Math.round((p.sellEstimate.high / p.price - 1) * 100)}%</td></tr>
             </tbody>
@@ -289,8 +292,8 @@
       ['السعر على علي إكسبريس', p => `<b>${money(p.price)} ج</b>`],
       ['سعر بيع مقترح', p => `<span dir="ltr">${money(p.sellEstimate.low)}–${money(p.sellEstimate.high)}</span> ج`],
       ['السكور', p => `${fmt(p.scores.total)}/100`],
-      ['المبيعات', p => fmt(p.sold)],
-      ['التقييم', p => `${p.rating} (${fmt(p.reviews)} مراجعة)`],
+      ['المبيعات', p => `${fmt(p.sold)} (عدّاد البحث)`],
+      ['التقييم', p => `${p.rating} (${revText(p)} تقييم)`],
       ['الفئة', p => ESC(catName(p.cat))],
       ['ليه اخترناه', p => ESC((p.why || [])[0] || '')],
       ['خطة البيع', p => ESC(p.sellIdea)],

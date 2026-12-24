@@ -54,6 +54,7 @@ for (const [f, h] of Object.entries(html)) {
     if (j['@type'] === 'Product') product = j;
     if (j['@type'] === 'BreadcrumbList' && (j.itemListElement || []).length < 3) fail.push(`${f}: breadcrumb too short`);
   }
+  if (/aggregateRating/.test(h)) fail.push(`${f}: aggregateRating present (source counts are not exact)`);
   if (f.startsWith('p/')) {
     if (!product) fail.push(`${f}: no Product JSON-LD`);
     else {
