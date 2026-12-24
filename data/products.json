@@ -1,14 +1,14 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-24T09:17:21.602Z",
+  "updatedAt": "2026-12-24T09:53:46.224Z",
   "day": "2026-12-24",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 9114,
   "qualified": 3060,
   "methodVersion": "1.0",
-  "imagesLocalizedAt": "2026-12-24T09:17:22.379Z"
+  "imagesLocalizedAt": "2026-12-24T09:53:46.307Z"
  },
  "categories": [
   {
@@ -89,6 +89,7 @@
   {
    "id": "1005009278061695",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "مكعب نجوم ثلاثي الأبعاد لتفريغ التوتر",
    "titleEn": "Multifunctional 1-in-1 2-in-1 3D Starry Sky Magic Cube Puzzle Toy Stress Relief Educational Toy for Boys Girls",
@@ -163,6 +164,7 @@
   {
    "id": "1005007540128142",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "كاميرا أطفال بطابعة حرارية فورية",
    "titleEn": "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
@@ -234,6 +236,7 @@
   {
    "id": "1005008660420186",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "سدد فراغ الكرسي ومنظّم بين المقعدين",
    "titleEn": "Creative and Practical Automotive Interior Products: Car Seat Gap Plug, Anti-leak Strip, Multi-functional Storage Box",
@@ -308,6 +311,7 @@
   {
    "id": "1005006904551476",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "إضاءة لمس صغيرة لداخل السيارة",
    "titleEn": "LED Touch Light Mini Wireless Car Interior Lighting Auto Roof Ceiling Reading Lamp for Door Foot Trunk Storage Box USB Charging",
@@ -382,6 +386,7 @@
   {
    "id": "1005012993837869",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "منظّم شنطة السيارة القابل للطي",
    "titleEn": "Car Storage Box, Portable, Foldable Car Trunk Organizer, Felt Cloth Storage Box, Car Interior Tidying Container, Car Organizer",
@@ -456,6 +461,7 @@
   {
    "id": "1005006678178216",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "زجاجة رياضية BPA Free 560 مل",
    "titleEn": "High Quality BPA Free Sports Water Bottle, Leak Proof Portable Drink Bottle for Travel, Hiking, Outdoor & Gym, 400ml/560ml",
@@ -531,6 +537,7 @@
   {
    "id": "1005006966484153",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "innovative",
    "titleAr": "لوح تمارين ضغط قابل للطي",
    "titleEn": "Push-up Board Set Portable Multifunctional Push-up Bar Foldable Fitness Equipment For Chest Abdomen Arms/Back Training",
@@ -605,6 +612,7 @@
   {
    "id": "1005009054923417",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ماوس لاسلكي صامت 2.4G",
    "titleEn": "2.4G Wireless Mouse 2.4Ghz Gaming Mouse 6D Optical Wireless Mouse Slim Mini Noiseless Mice  DPI1600 for Macbook PC Laptop",
@@ -677,6 +685,7 @@
   {
    "id": "1005010706758523",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "مؤقّت بصري لتنظيم وقت المذاكرة",
    "titleEn": "1PC Visual Timer Children's Self-discipline Tool Countdown 60-minute Student Learning Homework Time Stopwatch Management",
@@ -752,6 +761,7 @@
   {
    "id": "1005010228874323",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "علاقة بناطيل متعددة الطبقات",
    "titleEn": "Multi-Layer Pants Hanger Space Saving Closet Organizer Foldable Trousers Clothes Rack Wardrobe Storage with Non Slip Clips",
@@ -826,6 +836,7 @@
   {
    "id": "1005010242196069",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "حامل موبايل للسفر والطيران",
    "titleEn": "Airplane Phone Holder Portable Travel Stand Desk Flight Foldable Adjustable Rotatable Selfie Holding Train Seat Stand Support",
@@ -900,6 +911,7 @@
   {
    "id": "1005011782666674",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "شنطة أدوية وإسعافات للسفر",
    "titleEn": "Mini Portable Medicine Bag Travel First Aid Kit Medicine Bag Storage Bag Survival Kit Medicine Box Outdoor Emergency Camping",
@@ -975,6 +987,7 @@
   {
    "id": "1005007540150217",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "سلة قمامة للسيارة بغطاء + 3 لفات أكياس",
    "titleEn": "Car Trash Can (with Lid) Contains 3Rolls of Black Garbage Bags Small Car Trash Can Leak-proof Mini Car Accessories",
@@ -1049,6 +1062,7 @@
   {
    "id": "1005008144855522",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ستاند لابتوب قابل للطي",
    "titleEn": "Laptop Stand - Foldable Portable Design for Laptops and Tablets, Enhancing Ventilation and Heat Dissipation Management",
@@ -1123,6 +1137,7 @@
   {
    "id": "1005008660285500",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "كور سيليكون مغناطيسية للتركيز وتخفيف التوتر",
    "titleEn": "Silicone Magnetic Sensory Balls Fidget Toy Worry Balls Autism Calming Fidgeting Toy Anxiety Relief Stress Sensory Toy",
@@ -1197,6 +1212,7 @@
   {
    "id": "1005010439340502",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "لمبة قراية LED مرنة للسرير",
    "titleEn": "Mini Portable LED Book Light Eye Protection Reading Lamp Flexible Adjustable Direction Battery Learning Desk Lamp Bedroom Light",
@@ -1272,6 +1288,7 @@
   {
    "id": "1005007987740514",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "كورة بلازما USB بإضاءة لمسية",
    "titleEn": "USB Plasma Ball Lamp Static Magic Globe Novelty Light Touch Sensitive Electric Arc Atmosphere Lamp for Room Desk Decor",
@@ -1340,6 +1357,7 @@
   {
    "id": "1005008932750769",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "بخّاخة وموزّع زيت 2 في 1",
    "titleEn": "2-in-1 Oil Sprayer Dispenser Olive Oil Dispenser Oil Spray Bottle Plastic Spray Bottle for Cooking Air Fryer BBQ Baking Salad",
@@ -1414,6 +1432,7 @@
   {
    "id": "1005009874284192",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "خلاط عصير محمول بالشحن",
    "titleEn": "Portable USB Personal Mini Juicer Cup Handheld Travel Blender Single Double Cups for Water Bottles",
@@ -1488,6 +1507,7 @@
   {
    "id": "1005012986576941",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "innovative",
    "titleAr": "كرة جيروسكوب لتقوية الرسغ",
    "titleEn": "Self-starting Gyro Ball Gyroscopic Power Wrist Ball Forearm Exerciser Arm Hand Muscle Force Trainer Gyroball Home Gym",
@@ -1562,6 +1582,7 @@
   {
    "id": "1005008248153317",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "محطة شحن USB بستة مخارج",
    "titleEn": "6 USB Fast Charger Power Strip Desktop Charging Station Phone Charger Extension Cord USB HUB Adapter Electric Socket EU/US Plug",
@@ -1636,6 +1657,7 @@
   {
    "id": "1005010806468366",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "لعبة كروت عائلية للجمعات",
    "titleEn": "Cute Card Game Board Game Family Entertainment Board Games,Multiplayer Interactive Card Game，Christmas and New Year Game Cards",
@@ -1710,6 +1732,7 @@
   {
    "id": "1005013255559567",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "جهاز ضغط لتدريب قبضة الإيد",
    "titleEn": "5-60/100/150kg Grip Strength Gym Wrist Expander Hand Strengthener Adjustable Muscle Recovery Fitness Hand Strength Exercise",
@@ -1784,6 +1807,7 @@
   {
    "id": "1005006995048768",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ستاند تابلت وموبايل دوّار ألومنيوم",
    "titleEn": "360° Rotating Tablet and Smartphone Desktop Stand Foldable Lazy Adjustable Aluminum Alloy Desktop Stand Handle",
@@ -1858,6 +1882,7 @@
   {
    "id": "1005008108618534",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ستاند تصوير علوي بذراع 1.44 متر",
    "titleEn": "Ulanzi TT88 1.44M Overhead Selfie Stick Phone Tripod with Magnetic Clamp Wireless Remote Extension Tripod for LiveStreaming Vlog",
@@ -1932,6 +1957,7 @@
   {
    "id": "1005007163005028",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "ماسكة سيليكون 2 في 1 للمقلاة",
    "titleEn": "New 2 in 1 Grip Flip Spatula Tongs Egg Flipper Spatula Nylon Non Stick Coating Pancake Fish French Toast Omelet Making Tool",
@@ -2006,6 +2032,7 @@
   {
    "id": "1005007635758247",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "فرشاة تنظيف شبابيك وشعر حيوانات 2 في 1",
    "titleEn": "1 Multi-functional Window Cleaning Brush and Mini Pet Hair Remover, Professional Window Cleaning Tool for Home Use",
@@ -2080,6 +2107,7 @@
   {
    "id": "1005013158572113",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "5 كور للقطط بتتحرك لوحدها بدون بطارية",
    "titleEn": "5pcs Self-Rolling Tumbler Cat Toy: Battery-Free, Automatically Rolls to Amuse Your Cat—A Fun Pet Toy to Keep Them Entertained",
@@ -2155,6 +2183,7 @@
   {
    "id": "1005012986682391",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "شنطة سفر قابلة للطي",
    "titleEn": "Travel Bag Folding Travel Storage Bag Travel Storage Bags Boarding Luggage Clothes Handbags Picnic Move House Large Handbag",
@@ -2230,6 +2259,7 @@
   {
    "id": "1005009116401599",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "شنطة حمام شبك بحمّالة",
    "titleEn": "HOMEFISH Mesh Shower Caddy Tote Bag Cosmetic Storage Bag Multifunctional Shower Bag Large Capacity Portable Toiletry Organizer",
@@ -2305,6 +2335,7 @@
   {
    "id": "1005010376378557",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "مكنسة سيارة صغيرة 9000Pa بشحن USB",
    "titleEn": "9000Pa Portable Mini Vacuum Multi Purpose Vehicles USB Charging 1200mAh Powerful Handheld Vacuum for Home And Car Daily Cleaning",
@@ -2380,6 +2411,7 @@
   {
    "id": "1005006904663351",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "سلّاقة بيض كهربائية بـ7 بيضات",
    "titleEn": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled Egg Machine Breakfast Artifact",
@@ -2454,6 +2486,7 @@
   {
    "id": "1005006863735741",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "حبل مقاومة بدوّاسة 4 أنابيب",
    "titleEn": "4-Tube Elastic Yoga Pedal Pull Resistance Band, Multifunctional Fitness Pull Rope for Abdomen Waist Arm Muscle Training Equipmen",
@@ -2528,6 +2561,7 @@
   {
    "id": "1005009045250530",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "كيس غسيل أحذية للغسالة",
    "titleEn": "1/2PCS Washing Shoes Bag Cotton Laundry Fluffy Fibers Easily Remove Dirt Washing Bags Anti-Deformation Shoes Clothes Organizer",
@@ -2602,6 +2636,7 @@
   {
    "id": "1005013266160086",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "رف تصفية ستانلس قابل للف والتطبيق",
    "titleEn": "Rollable Foldable Stainless Steel Sink Drying Rack Kitchen Multifunctional Dish Drainer For Vegetable Fruit Storage",
@@ -2676,6 +2711,7 @@
   {
    "id": "1005010044109112",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "حبل مقاومة 6 سوستة بالدوسة",
    "titleEn": "Multifunction Tension Rope, 6-Tube Elastic Yoga Pedal Puller Resistance Band, Natural Latex Tension Rope Fitness Equipment",
@@ -2750,6 +2786,7 @@
   {
    "id": "1005013266092911",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "معلقة ميزان رقمية للمطبخ",
    "titleEn": "Mini Spoon Scale Digital Kitchen Scale Electronic LCD Food Scale 0.1-500g Cooking Flour Milk Coffee Powder Weight Measure Spoon",
@@ -2824,6 +2861,7 @@
   {
    "id": "1005010572693832",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "لوح تقطيع ستانلس 304 بوجهين",
    "titleEn": "Cutting Boards for Kitchen Stainless Board 304 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping",
@@ -2898,6 +2936,7 @@
   {
    "id": "1005009045156589",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "شنطة مكياج قطن بمقبض",
    "titleEn": "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
@@ -2973,6 +3012,7 @@
   {
    "id": "1005006783171006",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "سلسلة أمان للعجلة والموتوسيكل",
    "titleEn": "Portable Heavy Duty Security Chain Lock Anti-Pick Anti-Theft Lock for Mountain Bike Electric Motorcycle",
@@ -3048,6 +3088,7 @@
   {
    "id": "1005007306587993",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "زجاجة سيليكون بتتطبق",
    "titleEn": "Collapsible Silicone Water Bottle with Bite Valve, Space Saving Foldable Water Container for Travel Camping Hiking Running",
@@ -3123,6 +3164,7 @@
   {
    "id": "1005007938041673",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "بروجيكتور نجوم وقمر للغرفة",
    "titleEn": "LED Starry Sky Night Lights USB Star Moon Projector Lamp 5V For Home Room Atmosphere Decorations",
@@ -3198,6 +3240,7 @@
   {
    "id": "1005007562753306",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ستاند لابتوب ألومنيوم 6 مستويات",
    "titleEn": "Adjustable Aluminum Laptop Stand - 6-Level Height, Foldable & Portable Design For 8-16” Laptops, Enhanced Ventilation & Heat",
@@ -3272,6 +3315,7 @@
   {
    "id": "1005006995202252",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "فرشاة حمام على شكل كرزة",
    "titleEn": "1pc Red Toilet Brush Creative Lovely Cherry Shape Lavatory Toilet Brush Holder Set Toilet Holder Bathroom Accessories",
@@ -3346,6 +3390,7 @@
   {
    "id": "1005007822623351",
    "cat": "tech",
+   "catMedian": 507,
    "type": "innovative",
    "titleAr": "حامل موبايل وكوباية 2 في 1",
    "titleEn": "Universal Auto Cell Phone Stand with Drink Expand Cup Holder 2 in 1 Multifunctional Car Cup Holder Expander 360° Rotation Mount",
@@ -3420,6 +3465,7 @@
   {
    "id": "1005011624385943",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "منظّم جلد على ظهر كرسي السيارة",
    "titleEn": "Leather Car Seat Storage Bag Universal Fit Multifunctional Auto Organizer Garbage Bag for Most Car Models",
@@ -3494,6 +3540,7 @@
   {
    "id": "1005009116552279",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "سلّة شبك قابلة للطي للألعاب والغسيل",
    "titleEn": "Foldable Mesh Toy Storage Basket, Large Breathable Laundry Hamper With Handles Vertical & Horizontal Dual Styles Kids",
@@ -3568,6 +3615,7 @@
   {
    "id": "1005008077639307",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "مج بوش كوميدي بتعبيرات",
    "titleEn": "1 Pc Cute Expression  Cup, Coffee Milk Tea Cartoon Mugs Birthday Christmas Gifts Funny Smiling Face Mug",
@@ -3642,6 +3690,7 @@
   {
    "id": "1005006996396465",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "ماوس ألعاب لاسلكي Logitech G304",
    "titleEn": "Premium Logitech G304 LIGHTSPEED Wireless Gaming Mouse, Ergonomic Comfort Grip, HARP Wireless Technology, for Travel Gamers",
@@ -3716,6 +3765,7 @@
   {
    "id": "1005013380967387",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "سدادة فراغ الكرسي للعربية",
    "titleEn": "2Pcs Car Seat Gap Filler Strips, Car Seat Side Gap Storage Box, Auto Interior Organizer Decoration Accessories",
@@ -3790,6 +3840,7 @@
   {
    "id": "1005007805561514",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "سيلفي ستيك بترايبود وريموت بلوتوث",
    "titleEn": "Foldable Selfie Stick Extendable Retractable Wireless Bluetooth Remote Tripod Portable Smartphone Tripod Stand For IOS Android",
@@ -3864,6 +3915,7 @@
   {
    "id": "1005009460551219",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "بخاخة زيت زجاج 2 في 1 للطبخ",
    "titleEn": "16oz/470ml Leakproof 2-in-1 Glass Oil Dispenser & Sprayer for Cooking Air Fryer BBQ Baking Salad - Olive Oil Sprayer Bottle",
@@ -3938,6 +3990,7 @@
   {
    "id": "1005007216513827",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "قطّاعة بيض 2 في 1 بواير ستانلس",
    "titleEn": "Multifunctional PP Base egg cutter 2-in-1 stainless steel wire pull egg cutter for hanging high-quality kitchen accessory tools",
@@ -4012,6 +4065,7 @@
   {
    "id": "1005007476714536",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "أكياس سفر بتتضغط وتوفر مساحة",
    "titleEn": "Foldable Compressible Packing Cubes, Waterproof Travel Storage Bag, Nylon Suitcase, Portable with Handbag, Luggage Organizer",
@@ -4086,6 +4140,7 @@
   {
    "id": "1005006783113365",
    "cat": "tech",
+   "catMedian": 507,
    "type": "innovative",
    "titleAr": "حامل تصوير بذراع شفط للسيارة",
    "titleEn": "New Car Phone Mount Video Recording Universal Magic Arm Suction Car Phone Holder Mount Windshield Window Glass Vlog Shooting",
@@ -4160,6 +4215,7 @@
   {
    "id": "1005007010551154",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "حبل نط ستانلس قابل للتعديل",
    "titleEn": "The New Jump Rope Steel Wire Skipping Exercise Adjustable Jumping Fitness Workout Training Home Sport Equipment Tangle-Free",
@@ -4234,6 +4290,7 @@
   {
    "id": "1005001657822748",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "إضاءة فيديو RGB صغيرة للكاميرا",
    "titleEn": "Ulanzi VL49 Full Color RGB LED Video Light 2500K-9000K 800LUX Magnetic Mini Fill 3 Cold Shoe 2000mAh Type-C Camera Light",
@@ -4308,6 +4365,7 @@
   {
    "id": "1005006783163185",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "لعبة بندول نيوتن للمكتب",
    "titleEn": "Newton Cradle Steel Balls Desktop Pendulum Toy – Classic Physics Balance Ornament for Home Office, Stress Relief & Focus",
@@ -4382,6 +4440,7 @@
   {
    "id": "1005012588753711",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "مريلة مطبخ مقالب بجيب مفاجأة",
    "titleEn": "Creative Prank With Pocket Chefs Prank Apron For Men Women Cooking Chef's Prank Apron With Surprise Pocket Funny Gifts",
@@ -4456,6 +4515,7 @@
   {
    "id": "1005013135685503",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "فرشاة تنظيف شعر بتنظيف ذاتي",
    "titleEn": "Pet Dog Brush Cat Comb Self Cleaning Pet Hair Remover Brush For Dogs Cats Grooming Tools Pets Dematting Comb Dogs Accessories",
@@ -4530,6 +4590,7 @@
   {
    "id": "1005011717805580",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "سجادة صيد متحركة للقطط",
    "titleEn": "Automatic Electric Cat Hunting Mat, Star Shape Interactive Moving Feather Cat Toy, Pet Exercise Play Mat for Kitten Indoor Play",
@@ -4605,6 +4666,7 @@
   {
    "id": "1005006860686853",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "سلّاقة بيض 7 بيضات أوتوماتيك",
    "titleEn": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for Steaming Custard and Boiling Eggs",
@@ -4679,6 +4741,7 @@
   {
    "id": "1005009414721195",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "صندوق تخزين جوخ للعربية",
    "titleEn": "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
@@ -4753,6 +4816,7 @@
   {
    "id": "1005007539950655",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "فأر لعبة بيتحرك للقطط",
    "titleEn": "1Pc Funny Lifelike Plush Mouse Running Rat Toy for Cats Dogs Tail Mouse Pets Kids Random Color",
@@ -4828,6 +4892,7 @@
   {
    "id": "1005006995209361",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "مصفاة بمشبك تتثبت على الحلة",
    "titleEn": "1pc, Strainer, Pot Strainer, Adjustable Clip On Strainer For Pots Pans And Bowls, Kitchen Pot Strainer",
@@ -4902,6 +4967,7 @@
   {
    "id": "1005010228716993",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "منظّم كابات بـ8 فتحات",
    "titleEn": "1pc New Hat Rack Instagram-Style Cap Organizer with Hanging Hooks, Fits 8 Tall Caps for Dorm Closet Wall Mounted Baseball",
@@ -4976,6 +5042,7 @@
   {
    "id": "1005006904753022",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "ساعة حائط بدون إطار — لاصقة",
    "titleEn": "Creative Frameless DIY Wall Clock Wall Decal Home Silent Clock Living Room Office Wall Decoration",
@@ -5050,6 +5117,7 @@
   {
    "id": "1005007345221749",
    "cat": "home",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "درج مخفي يلزق تحت المكتب",
    "titleEn": "1pc White SelfAdhesive Storage Drawer Box Makeup Pencil Tray Desk Hidden Under Desk Stand Self-adhesive Under-drawer Storage Box",
@@ -5124,6 +5192,7 @@
   {
    "id": "1005008405967850",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لعبة أكواب الترتيب المونتيسوري بالكروت",
    "titleEn": "Montessori Toys Mini Stack Cup Game With Card Educational Intellectual Enlightenment Color Cognition Logic Training Children",
@@ -5198,6 +5267,7 @@
   {
    "id": "1005013255381461",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "كورة جيروسكوب لتقوية الساعد والرسغ",
    "titleEn": "Auto-Start Gyro Ball Wrist & Forearm Exerciser, Hand/Arm/Finger Grip Strengthener for Muscle Training",
@@ -5272,6 +5342,7 @@
   {
    "id": "1005007337260144",
    "cat": "home",
+   "catMedian": 123,
    "type": "value",
    "titleAr": "حامل تابلت وكتاب قابل للتعديل",
    "titleEn": "New Lifting Landing Reading Bookshelf Stand Adjustables Tablet Books Holder Multifunctional Bookstand for Home Office Study Room",
@@ -5346,6 +5417,7 @@
   {
    "id": "1005009582635020",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "منظّم بيض دوّار 3 أدوار للثلاجة",
    "titleEn": "3-Tier Rolling Egg Storage Container for Refrigerator Holds 24 Eggs Organizer Rack Large Capacity Kitchen & Fridge Storage Box",
@@ -5420,6 +5492,7 @@
   {
    "id": "1005010332310678",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "مفرمة يدوية للحم والثوم",
    "titleEn": "500/900ML Manual Meat Mincer Garlic Chopper Rotate Garlic Press Crusher Vegetable Onion Cutter Kitchen Cooking Accessories",
@@ -5494,6 +5567,7 @@
   {
    "id": "1005007306638591",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "سلّة غسيل شبكية قابلة للطي",
    "titleEn": "سلة غسيل شبكية قابلة للطي مع فتحة واسعة، قابلة للتهوية وموفرة للمساحة، مناسبة للسفر والسكن الجامعي وأدوات الحمام.",
@@ -5553,6 +5627,7 @@
   {
    "id": "1005013393552147",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "رف تنظيم أدوات تنظيف الحوض",
    "titleEn": "Sink Cleaning Tools Storage Rack Kitchen Multifunctional Stainless Steel Drain Rack for Sponge Cleanser Organizer Rag Hanger",
@@ -5627,6 +5702,7 @@
   {
    "id": "1005007635993157",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "أكّالة ومية أوتوماتيك 2 في 1 للقطط والكلاب",
    "titleEn": "2 in 1 Automatic Pet Feeder and Water Dispenser Cat Dog Bowl Set Large Food Container with Anti Slip Base Indoor Feeding",
@@ -5701,6 +5777,7 @@
   {
    "id": "1005007306593908",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "طقم 3 ملاعق تدريب للبيبي",
    "titleEn": "3PCS Cute Baby Learning Spoons Utensils Set Newborn Feeding Spoon Set Toddler Scoop Weaning Cutlery Children‘s Tablewar",
@@ -5776,6 +5853,7 @@
   {
    "id": "1005006904575506",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "بازل خشب 60 قطعة للأطفال",
    "titleEn": "Hot New 60 Pieces Wooden Puzzle Toys for Children Cartoon Vehicle Animal Wood Jigsaw Baby Learning Educational Toy Kids Gift",
@@ -5851,6 +5929,7 @@
   {
    "id": "1005012939870038",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "لعبة التمساح اللي بيعضّ الصوابع",
    "titleEn": "Crocodile Teeth Biting Finger Dentist Toy Alligator Prank Game Family Party Kids Decompression Lucky Game",
@@ -5925,6 +6004,7 @@
   {
    "id": "1005008529747643",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "حامل موبايل مغناطيسي لسيارات تيسلا",
    "titleEn": "YZ For Tesla Model 3 Y/YL Highland Juniper Magnetic Car Phone Holder 360 Degree Rotation Metal Car Mount for All  Phones",
@@ -5997,6 +6077,7 @@
   {
    "id": "1005010089228157",
    "cat": "decor",
+   "catMedian": 536,
    "type": "viral",
    "titleAr": "لمبة غروب الشمس للإضاءة الجوية",
    "titleEn": "HOMEFISH LED Sunset Projection Lamp USB Mood Light for Bedroom Living Room Photography Wall Decor Birthday Party",
@@ -6075,6 +6156,7 @@
   {
    "id": "1005006995323368",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لعبة رمي الكرات اللاصقة",
    "titleEn": "Educational Games Dart Board Baby Toy Stickey Ball Dart Indoor Sports Child Montessori Games for Children 3 to 7 Years",
@@ -6149,6 +6231,7 @@
   {
    "id": "1005007038328076",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "لمبة حساسة للحركة تُركّب في الفيشة",
    "titleEn": "LED Night Light EU Plug In Smart Motion Sensor Light 220V Wall Lamp for Home Aisle WC Hallway Stair Kitchen Bedroom Night Lamp",
@@ -6223,6 +6306,7 @@
   {
    "id": "1005006861683934",
    "cat": "viral",
+   "catMedian": 178,
    "type": "viral",
    "titleAr": "لعبة إنقاذ البطريق من التجمّد",
    "titleEn": "Save The Penguin Ice Tapping Rescue Game Portable Travel Board Game Camping Fun Game Night Party Game",
@@ -6297,6 +6381,7 @@
   {
    "id": "1005013266022200",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "حامل أكياس قمامة ستانلس قابل للطي",
    "titleEn": "Collapsible Stainless Steel Garbage Bag Holder, Kitchen Countertop Trash Bag Support Rack, Portable Storage Organizer Stand",
@@ -6371,6 +6456,7 @@
   {
    "id": "1005009582433499",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "قطّاعة خضار 5 في 1",
    "titleEn": "5 in 1 Multi-Functional Vegetable Chopper Onion Chopper Food Chopper Kitchen Mandoline Slicer Veggie Dicer Cutter",
@@ -6445,6 +6531,7 @@
   {
    "id": "1005009045178637",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "بانوهات حيطة 3D لاصقة رول",
    "titleEn": "1 Roll Self-Adhesive Wall Panel Sxp Foam Stickers Peel and Stick 3D Wall Sticker Easy to DIY Suitable for Ceiling, Living Room",
@@ -6519,6 +6606,7 @@
   {
    "id": "1005009003140824",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "بطة بلاستيكية مخملية للكلاب",
    "titleEn": "Dog sleeping with a dog hug duck toys to relieve boredom of little yellow duck pet interactive plush doll pet supplies",
@@ -6593,6 +6681,7 @@
   {
    "id": "1005007308360289",
    "cat": "auto",
+   "catMedian": 409,
    "type": "innovative",
    "titleAr": "حامل موبايل على حاجب الشمس",
    "titleEn": "360° Rotating Sun Visor Sun Visor Phone Holder for Car Multifunctional Cell Phone Holder with IPhone/Samsung/Android",
@@ -6667,6 +6756,7 @@
   {
    "id": "1005009234545399",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "حامل فرش أسنان باللزق بدون مسامير",
    "titleEn": "Punch-Free Wall Mounted Toothbrush Holder Bathroom Electric Toothbrush & Mouthwash Cup Storage Organizer",
@@ -6741,6 +6831,7 @@
   {
    "id": "1005010529970810",
    "cat": "innovative",
+   "catMedian": 440,
    "type": "innovative",
    "titleAr": "منظّم بيض بطبقتين بتدوير تلقائي",
    "titleEn": "Bilayer Fridge Egg Storage Box Automatic Rolling Eggs Holder Rack Ladder Style Refrigerator Eggs Dispenser Egg Organizer Holder",
@@ -6815,6 +6906,7 @@
   {
    "id": "1005007344771659",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لعبة الضفدع النطّاط للتوازن",
    "titleEn": "Frog Jumping Balance Toy Kids Grow Taller Outdoor Exercise Fitness Gross Motor Skills Educational Toy for Children",
@@ -6889,6 +6981,7 @@
   {
    "id": "1005006861918127",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "كتاب رسم بالماء يتلوّن ويتجفف",
    "titleEn": "Magical Book Water Drawing Montessori Toys Reusable Coloring Book Magic Water Drawing Book Sensory Early Education for Children",
@@ -6963,6 +7056,7 @@
   {
    "id": "1005007857204088",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "فرشاة تنظيف جنوط وإطارات",
    "titleEn": "Car Wheel Multifunction Cleaning Brush Long Soft Handle Rim Hub Microfiber Brush Tire Detail Brush Auto Motorcycle Washing Tool",
@@ -7037,6 +7131,7 @@
   {
    "id": "1005010351898943",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "حامل سيشوار يلزق على الحيطة",
    "titleEn": "Wall Mounted Design Hair Dryer Support Drill-free Bathroom Shelf Bathroom Organizer Easy To Install Keep Bathroom Tidy",
@@ -7111,6 +7206,7 @@
   {
    "id": "1005012011041658",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "رف حمام مثلث بالشفط بدون حفر",
    "titleEn": "Triangular Space-Saving Suction Cup Bathroom Storage Shelf  No Drilling Required Multifunctional Organizer With Hooks",
@@ -7185,6 +7281,7 @@
   {
    "id": "1005012977993542",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "حواف حماية لأبواب العربية",
    "titleEn": "Rubber Scratch Protector Universal Car Door Edge Guards Styling Moulding Trim Strip",
@@ -7259,6 +7356,7 @@
   {
    "id": "1005011587298316",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "علبة نظارة للسيارة",
    "titleEn": "Car Glasses Box Portable Car Sunglasses Holder Car Driving Glasses Holder Eyeglass Case Sun Visor Multifunctional Storage Box",
@@ -7333,6 +7431,7 @@
   {
    "id": "1005010729111986",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "مشاية شنطة السيارة مقاومة للماء",
    "titleEn": "Universal Waterproof Polyester Fiber Cargo Mat Portable Dustproof Luggage Liner Pet Mat for Car SUV Trunk Protection",
@@ -7407,6 +7506,7 @@
   {
    "id": "1005008248086576",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "سجادة رسم بالمياه تتلون وتنشف لوحدها",
    "titleEn": "Magic Water Drawing Mat Coloring Doodle with Reusable Magic Pens Montessori Painting Board Educational Toys Kids Gifts",
@@ -7482,6 +7582,7 @@
   {
    "id": "1005010228591376",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "دفتر تدريب قابل للمسح 34 صفحة",
    "titleEn": "34-Page Reusable Children's Practice Book Set with Erasable Pen - Early Learning of Writing and Drawing Skills, Educational Books for Pen Control Training, Innovative Learning - Perfect Choice for Christmas and Birthday ",
@@ -7556,6 +7657,7 @@
   {
    "id": "1005007344735747",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لوح رسم بإضاءة 3 درجات",
    "titleEn": "LED Drawing Copy Pad 3 Level Dimmable Tracing Light Board Adjustable Brightness Eye Protection Animation Painting Educational",
@@ -7630,6 +7732,7 @@
   {
    "id": "1005010155238697",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "بَاد تدفيق ذاتي للحيوانات",
    "titleEn": "Large Self-Heating Pet Pads Blanket Puppy Pad Warm Cushion Mat for Cats Dogs Washable Pets with Thermal Cats Dogs Bed",
@@ -7704,6 +7807,7 @@
   {
    "id": "1005009885866218",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "إضاءة زينة لرأس السنة",
    "titleEn": "2026 New Year Decoration LED Christmas Light White/Warm/RGB Waterproof Fairy String Lights for Curtain Wedding Party Lighting",
@@ -7778,6 +7882,7 @@
   {
    "id": "1005012011239063",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "مشاية تجميع رمل القطط",
    "titleEn": "Double Layer Cat Litter Mat, Honeycomb Non-Slip Washable Kitty Litter Trapping Mat, Foldable Urine Proof Cat Mats for Litter Box",
@@ -7852,6 +7957,7 @@
   {
    "id": "1005007170864556",
    "cat": "tech",
+   "catMedian": 507,
    "type": "value",
    "titleAr": "طقم رينج لايت 26 سم مع حامل",
    "titleEn": "10\" 26cm Dimmable LED Ring Light Kit with Tripod – 120 Beads USB Selfie & Live Streaming Lamp for Photography, Video & Makeup",
@@ -7926,6 +8032,7 @@
   {
    "id": "1005007857007898",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لوحة رمي الكور اللاصقة للأطفال",
    "titleEn": "Montessori Throw Sport Slingshot Target Sticky Ball Dartboard Basketball Board Games Educational Outdoor Game Toy",
@@ -8000,6 +8107,7 @@
   {
    "id": "1005007822594476",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "لانش بوكس للاطفال بعلب متقسمة",
    "titleEn": "1PC Healthy Plastic Food Container Portable Lunch Box Capacity Camping Picnic Food Fruit Container Storage Box for Kids Dinnerw",
@@ -8075,6 +8183,7 @@
   {
    "id": "1005011654082041",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "بَاد خربشة للقطط يحمي الكنب",
    "titleEn": "Multi-Function Cat Sisal Scratcher Pad, Sofa Protection Anti-Scratch Mat, No Lint Claw Grinding Pad for Cat Pet Daily Supplies",
@@ -8149,6 +8258,7 @@
   {
    "id": "1005006995272203",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "مشاية يوغا مانعة للانزلاق",
    "titleEn": "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
@@ -8223,6 +8333,7 @@
   {
    "id": "1005006904487637",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "ميكروسكوب جيب للأطفال 60-200x",
    "titleEn": "60-200x Pocket Microscope Electric Mini Microscope with LED Light High Definition Children Microscope for Observation Learning",
@@ -8297,6 +8408,7 @@
   {
    "id": "1005013255577592",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "طقم أستيك مقاومة 5 مستويات",
    "titleEn": "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
@@ -8371,6 +8483,7 @@
   {
    "id": "1005006861723706",
    "cat": "decor",
+   "catMedian": 536,
    "type": "value",
    "titleAr": "لمبة أرضية RGB ذكية",
    "titleEn": "RGB LED Floor Lamp, LED Corner Lamp Works Smart Modern Floor Lamp with Music Sync and 16 Million DIY Colors Floor Lamp",
@@ -8445,6 +8558,7 @@
   {
    "id": "1005012049635616",
    "cat": "decor",
+   "catMedian": 536,
    "type": "innovative",
    "titleAr": "بروجيكتور غروب ذكي Tuya",
    "titleEn": "Tuya Smart Led Sunset Projector Lamp Smart Life App IR Remote Control RGB Atmosphere Spotlight Night Light for Party Photography",
@@ -8519,6 +8633,7 @@
   {
    "id": "1005007791672610",
    "cat": "pets",
+   "catMedian": 408,
    "type": "innovative",
    "titleAr": "فرشاة بخار كهربائية 3 في 1 للكلاب",
    "titleEn": "Electric Dog Steamer Brush Grooming 3 in 1 Dog Steam Brush Pet Remove Tangles and Loose Hair for Massage Steamy Cat Supplies",
@@ -8593,6 +8708,7 @@
   {
    "id": "1005007476910337",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "فرشاة إزالة ضباب الزجاج بذراع طويل",
    "titleEn": "Car Front Windshield Defogging Brush Telescopic Long Handle Car Household Glass Clean",
@@ -8667,6 +8783,7 @@
   {
    "id": "1005006861978045",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "بازل خشبي ثلاثي الأبعاد لحيوانات",
    "titleEn": "3D Wooden Pattern Animal Jigsaw Puzzle Colorful Tangram Toy Kids Montessori Early Education Sorting Games Toys Children Gift",
@@ -8741,6 +8858,7 @@
   {
    "id": "1005009054841101",
    "cat": "auto",
+   "catMedian": 409,
    "type": "value",
    "titleAr": "مشاية تابلوه مانعة للانزلاق بحامل موبايل",
    "titleEn": "2 in 1 Car Anti-Slip Dashboard Mat with 360° Rotatable Phone Holder, Universal Non-Slip Adhesive Dashboard Phone Mount for Vehic",
@@ -8813,6 +8931,7 @@
   {
    "id": "1005006966266745",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "خيمة شاطئ للأطفال 2 في 1",
    "titleEn": "2 IN 1 UPF 50+ Baby beach tent  Waterproof Sun Shelter UV-protecting Sunshelter with Pool Kid Outdoor Sunshade Beach sunshelter",
@@ -8887,6 +9006,7 @@
   {
    "id": "1005011624308187",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "أكواب ترتيب وتكديس 9 قطع",
    "titleEn": "9PCS Stacking Cups Early Education Puzzle Stackable Rainbow Tower with Numbers Letters Shapes Fold Cup Child Stack Game",
@@ -8961,6 +9081,7 @@
   {
    "id": "1005006996305873",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "نفق قطط قابل للطي",
    "titleEn": "Cat Tunnel Tube Foldable Cat Toys Kitty Training Interactive Fun Toy Tunnel Bored for Puppy Kitten Pet Supplies Cat Accessories",
@@ -9035,6 +9156,7 @@
   {
    "id": "1005007822477913",
    "cat": "home",
+   "catMedian": 440,
    "type": "value",
    "titleAr": "رف حمام ألومنيوم بدون حفر",
    "titleEn": "Bathroom Shelf No Drill Wall Mounted Shampoo Bottle Shower Corner Rack Toilet Storage Rack Aluminum Bathroom Kitchen Accessories",
@@ -9109,6 +9231,7 @@
   {
    "id": "1005007820985656",
    "cat": "decor",
+   "catMedian": 536,
    "type": "innovative",
    "titleAr": "رف حائط قابل للطي",
    "titleEn": "1pc Foldable Wall-mounted Shelf, For Bathroom, Toilet, Kitchen, Bedside, No Drilling Phone Storage, Wifi Router Storage",
@@ -9183,6 +9306,7 @@
   {
    "id": "1005013266218211",
    "cat": "pets",
+   "catMedian": 408,
    "type": "value",
    "titleAr": "لعبة تغذية تفاعلية للقطط 2 في 1",
    "titleEn": "لعبة تغذية القطط التفاعلية 2O، لعبة تفاعلية للقطط - لا تحتاج إلى بطارية، موزع طعام يدوي للقطط من جميع الأنواع، تصميم على شكل بطة.",
@@ -9242,6 +9366,7 @@
   {
    "id": "1005006995164472",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "عجلة تمرين البطن",
    "titleEn": "Abdominal Wheel Strong Load Bearing Non-slip Roller Strengthen Muscle Exercise Equipment Fitness Training Home Use Silent",
@@ -9316,6 +9441,7 @@
   {
    "id": "1005007540058150",
    "cat": "fitness",
+   "catMedian": 699,
    "type": "value",
    "titleAr": "أسطوانة فوم للتدليك 45 سم",
    "titleEn": "EPP Yoga Pilates Foam Roller 45cm Fitness Equipment Massage Roller Body Exercise Training Muscle Release for Women Men",
@@ -9390,6 +9516,7 @@
   {
    "id": "1005008077735056",
    "cat": "auto",
+   "catMedian": 409,
    "type": "viral",
    "titleAr": "معطّر سيارة على شكل دبّ طيّار",
    "titleEn": "Odorless DIY perfume ornament airplane pilot bear car air freshener decoration accessories aroma vent clip fragrant diffuser men",
@@ -9464,6 +9591,7 @@
   {
    "id": "1005007676370440",
    "cat": "kids",
+   "catMedian": 552,
    "type": "value",
    "titleAr": "برج كرات متدحرجة مونتيسوري",
    "titleEn": "Montessori Baby Toy Rolling Ball Tower Montessori Educational Games For Babies Stacking Track Baby Development Toys 1 2 3 Years",

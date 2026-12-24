@@ -49,6 +49,7 @@ async function main() {
     products.push({
       id,
       cat: c.cat || p.cat,
+      catMedian: Math.round(p.catMedian || 0),
       type: c.type || 'value',
       titleAr: c.titleAr,
       titleEn: titleEn.slice(0, 220),
