@@ -43,8 +43,8 @@ const FOOTER = `<footer><div class="wrap"><div class="foot-grid">
 // figure: floors are worded as "more than", small counts are not printed at all.
 const reviewsText = p => {
   const r = Number(p.reviews || 0);
-  if (!r || r < 10) return 'عدد التقييمات غير موثوق في نتائج البحث';
-  return r % 100 === 0 ? `أكثر من ${n(r)} تقييم` : `${n(r)} تقييم (حسب نتائج البحث)`;
+  // only a floor ("10K+") is safe to print; a plain count from the search feed can be stale
+  return r && r % 100 === 0 ? `أكثر من ${n(r)} تقييم` : 'العدد غير موثّق في نتائج البحث';
 };
 const typeWord = { viral: 'فيروسي', value: 'قيمة', innovative: 'مبتكر' };
 const catWord = { viral: 'كوميدي', innovative: 'مبتكر', home: 'تنظيم منزل', auto: 'مستلزمات سيارة', fitness: 'رياضة', decor: 'ديكور وإضاءة', tech: 'تقنية', pets: 'مستلزمات حيوانات', kids: 'أطفال' };
@@ -69,7 +69,7 @@ function makeDesc(p, usedDesc) {
   const frags = [
     `${p.titleAr}: ${p.hook}.`,
     p.desc,
-    `سعر ${money(p.price)} جنيه في ${cat}، ${n(p.sold)} مبيعة وتقييم ${p.rating}★ من ${n(p.reviews)} مراجعة.`,
+    `سعر ${money(p.price)} جنيه في ${cat}، ${n(p.sold)} مبيعة (عدّاد البحث) وتقييم ${p.rating}★.`,
     `سعر بيع مقترح ${money(se.low)}–${money(se.high)} جنيه ومتوسط الفئة ${money(p.catMedian)} جنيه.`,
   ];
   let out = '';
@@ -87,9 +87,9 @@ function makeDesc(p, usedDesc) {
 function lede(p) {
   const cat = catById[p.cat]?.name || p.cat;
   const med = p.catMedian || 0;
-  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${n(p.sold)} مبيعة مسجّلة و${p.rating}★، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
-  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${n(p.sold)} مبيعة مسجّلة و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
-  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${n(p.sold)} مبيعة مسجّلة و${p.rating}★. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
+  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
+  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
+  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
 }
 
 function comps(p) {
@@ -186,7 +186,7 @@ ${HEAD_NAV}
 <section class="blk"><h2>المخاطر</h2><ul class="risk">${(p.risks || []).map(r => `<li>${esc(r)}</li>`).join('')}</ul></section>
 
 <section class="blk"><h2>منافسون في نفس الفئة</h2>
-<table class="comps"><thead><tr><th>منتج منافس</th><th>السعر</th><th>المبيعات</th><th>التقييم</th></tr></thead><tbody>
+<table class="comps"><thead><tr><th>منتج منافس</th><th>السعر</th><th>المبيعات (عدّاد البحث)</th><th>التقييم</th></tr></thead><tbody>
 ${cs.map(c => `<tr><td><a href="${esc(c.url)}" target="_blank" rel="noopener nofollow">${esc((c.title || '').slice(0, 80))}</a></td><td>${money(c.price)} ج</td><td>${n(c.sold)}</td><td>${c.rating}★</td></tr>`).join('')}
 </tbody></table><p class="fine">المنافسون دول منتجات على علي إكسبريس في نفس الفئة وبسعر أعلى — للمقارنة السعرية وقت الرصد.</p></section>
 
@@ -238,14 +238,14 @@ ${HEAD_NAV}
 <table class="spec"><tbody>
 <tr><th>عدد المنتجات</th><td>${items.length}</td><th>أقل سعر</th><td>${money(lo)} ج</td></tr>
 <tr><th>أعلى سعر</th><td>${money(hi)} ج</td><th>متوسط الأسعار</th><td>${money(Math.round(prices.reduce((a, b) => a + b, 0) / prices.length))} ج</td></tr>
-<tr><th>أعلى سكور</th><td>${top.scores.total}/100 (${esc(top.titleAr)})</td><th>إجمالي المبيعات المرصودة</th><td>${n(items.reduce((a, p) => a + (p.sold || 0), 0))}</td></tr>
+<tr><th>أعلى سكور</th><td>${top.scores.total}/100 (${esc(top.titleAr)})</td><th>إجمالي المبيعات (عدّاد البحث)</th><td>${n(items.reduce((a, p) => a + (p.sold || 0), 0))}</td></tr>
 </tbody></table>
 <p class="fine">الأرقام دي محسوبة من بيانات المنتجات المرصودة وقت الرصد من علي إكسبريس، والدرجات تقدير محسوب.</p></section>
 <section class="blk"><h2>إزاي بنختار منتجات ${esc(c.name)}</h2>
 <p>${esc(CAT_INTRO[c.id] || c.desc)}</p>
 <p>${esc(`كل منتج في الصفحة دي عدّى نفس البوابات: مبيعات ${n(500)}+ وحد أدنى، تقييم 4.5★ أو أعلى، سعر بين 100 و4,000 جنيه، مراجعة يدوية ضد فلتر الحلال، ومراجعة للصور والعنوان. اللي بيفضل بياخد سكور من 100 على الطلب والقيمة والهامش والانتشار والابتكار، والصفحة دي مرتبة بالسكور. أغلى منتج هنا ${money(hi)} جنيه وأرخص واحد ${money(lo)} جنيه، ومتوسط الفئة ${money(Math.round(prices.reduce((a, b) => a + b, 0) / prices.length))} جنيه.`)}</p></section>
 <section class="blk"><h2>كل منتجات ${esc(c.name)}</h2><div class="catgrid">
-${items.map(p => `<a class="rel-card" href="/kanz-express/p/${p.id}.html"><img src="/kanz-express/${esc(p.cardImage || p.image)}" alt="${esc(p.titleAr)}" width="220" height="220" loading="lazy"><b>${esc(p.titleAr)}</b><span>${money(p.price)} ج · ${n(p.sold)} مبيعة · سكور ${p.scores.total}</span></a>`).join('')}
+${items.map(p => `<a class="rel-card" href="/kanz-express/p/${p.id}.html"><img src="/kanz-express/${esc(p.cardImage || p.image)}" alt="${esc(p.titleAr)}" width="220" height="220" loading="lazy"><b>${esc(p.titleAr)}</b><span>${money(p.price)} ج · ${n(p.sold)} مبيعة (بحث) · سكور ${p.scores.total}</span></a>`).join('')}
 </div></section>
 <section class="blk"><h2>إزاي تستخدم الصفحة دي</h2>
 <p>${esc(`افتح أي منتج تشوف صوره وأرقامه وسعر بيعه المقترح وبدائله القريبة، وقارن سعره بمتوسط الفئة قبل ما تقرر. لو بتدور على حاجة أرخص، ابدأ من ${money(lo)} جنيه في أول الصفحة؛ ولو بتدور على أعلى هامش، المنتجات اللي فوق هي الأعلى سكور في ${c.name}.`)}</p></section>
