@@ -21,6 +21,10 @@ jobs:
         run: node scripts/harvest.mjs "$(date -u +%F)" 1
       - name: Refresh catalog + queue candidates
         run: node scripts/daily.mjs "$(date -u +%F)"
+      - name: Build static product + category pages
+        run: node scripts/pages.mjs
+      - name: SEO gate
+        run: node scripts/seo-check.mjs
       - name: Quality gate
         run: node scripts/validate.mjs
       - name: Commit
