@@ -1,14 +1,14 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-25T09:28:55.633Z",
+  "updatedAt": "2026-12-25T09:32:38.009Z",
   "day": "2026-12-25",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 9690,
   "qualified": 3339,
   "methodVersion": "1.0",
-  "imagesLocalizedAt": "2026-12-25T09:28:55.736Z"
+  "imagesLocalizedAt": "2026-12-25T09:32:38.107Z"
  },
  "categories": [
   {
@@ -58,7 +58,7 @@
    "name": "تقنية يومية",
    "emoji": "🔌",
    "desc": "أدوات صغيرة بتُستخدم كل يوم. العميل بيدفع مقابل حل مشكلة متكررة.",
-   "count": 14
+   "count": 13
   },
   {
    "id": "pets",
@@ -4042,85 +4042,6 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005006783163185-1.webp"
-  },
-  {
-   "id": "1005006996396465",
-   "cat": "tech",
-   "catMedian": 485,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "value",
-   "titleAr": "ماوس ألعاب لاسلكي Logitech G304",
-   "titleEn": "Premium Logitech G304 LIGHTSPEED Wireless Gaming Mouse, Ergonomic Comfort Grip, HARP Wireless Technology, for Travel Gamers",
-   "hook": "ماوس جيمنج بماركة معروفة",
-   "desc": "ماوس لاسلكي خفيف من Logitech بسرعة استجابة عالية وبطارية طويلة، لجمهور الجيمنج والشغل المكتبي المكثف.",
-   "why": [
-    "30,139 مبيعة (عدّاد البحث) و4.9★ من تقييمات علي إكسبريس — ماركة معروفة وطلب مؤكد.",
-    "الماركة بتخلي العميل يدفع أكتر، وسعر 1,103 جنيه مناسب لهامش جيد.",
-    "الجمهور (جيمرز) بيدور بالاسم، فالإعلان بيوصل لناس مستعدة تدفع."
-   ],
-   "sellIdea": "يتباع بسعر 2,400–3,000 جنيه لجمهور الجيمنج، مع ضمان واضح.",
-   "videoIdea": "فيديو استخدام في لعبة سريعة مع لقطة للاستجابة.",
-   "risks": [
-    "ماركة: تأكد من التوريد الأصلي والضمان قبل البيع باسمها.",
-    "بدون ضمان، المرتجع بيبقى مشكلة في المنتجات الغالية."
-   ],
-   "tags": [
-    "جيمنج",
-    "ماركة",
-    "ماوس"
-   ],
-   "price": 1103,
-   "listPrice": 2691,
-   "disc": 59,
-   "currency": "EGP",
-   "sold": 30139,
-   "rating": 4.9,
-   "reviews": 484,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005006996396465-1.webp",
-   "gallery": [
-    "assets/img/1005006996396465-1.webp",
-    "assets/img/1005006996396465-2.webp",
-    "assets/img/1005006996396465-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005006996396465.html",
-   "addedAt": "2026-12-21",
-   "verifiedAt": "2026-12-21T08:29:46.882Z",
-   "scores": {
-    "demand": 77,
-    "value": 59,
-    "margin": 83,
-    "viral": 0,
-    "innovation": 50,
-    "total": 61
-   },
-   "comparables": [
-    {
-     "title": "X11 ATTACK SHARK X11SE X11ULTRA Wireless Gaming Mouse for Pro Esport 22KDPI Lightweight De",
-     "price": 1304,
-     "sold": 2033,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010759655080.html"
-    },
-    {
-     "title": "UGREEN Hyper-Fast Scroll Wireless Mouse Bluetooth 5.4 2.4G Ergonomic 5000DPI for MacBook T",
-     "price": 1226,
-     "sold": 14337,
-     "rating": 4.8,
-     "url": "https://www.aliexpress.com/item/1005007476166643.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 2400,
-    "high": 3000
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005006996396465-1.webp"
   },
   {
    "id": "1005007805561514",
