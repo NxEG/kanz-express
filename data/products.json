@@ -1,14 +1,14 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-25T09:24:59.031Z",
+  "updatedAt": "2026-12-25T09:28:55.633Z",
   "day": "2026-12-25",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 9690,
   "qualified": 3339,
   "methodVersion": "1.0",
-  "imagesLocalizedAt": "2026-12-25T09:24:59.135Z"
+  "imagesLocalizedAt": "2026-12-25T09:28:55.736Z"
  },
  "categories": [
   {
@@ -16,7 +16,7 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 11
+   "count": 9
   },
   {
    "id": "innovative",
@@ -51,7 +51,7 @@
    "name": "إضاءة وديكور",
    "emoji": "✨",
    "desc": "أعلى منتجات فيروالية بصريًا. صورة واحدة حلوة توقف السكرول.",
-   "count": 12
+   "count": 10
   },
   {
    "id": "tech",
@@ -72,7 +72,7 @@
    "name": "أطفال وتعليم",
    "emoji": "🧩",
    "desc": "قرار الشراء من الأم، والدافع تعليمي أو تهدئة. موسمي قوي قبل الدراسة والأعياد.",
-   "count": 18
+   "count": 17
   }
  ],
  "days": [
@@ -1897,85 +1897,6 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005008248153317-1.webp"
-  },
-  {
-   "id": "1005010806468366",
-   "cat": "viral",
-   "catMedian": 208,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "viral",
-   "titleAr": "لعبة كروت عائلية للجمعات",
-   "titleEn": "Cute Card Game Board Game Family Entertainment Board Games,Multiplayer Interactive Card Game，Christmas and New Year Game Cards",
-   "hook": "لعبة واحدة تقلب السهرة لضحك",
-   "desc": "لعبة كروت تفاعلية للعب الجماعي، مناسبة للعيلة والأصحاب وليالي رأس السنة. قواعدها بسيطة وبتشتغل من 3 لاعبين وأكثر.",
-   "why": [
-    "3,778 مبيعة (عدّاد البحث) و4.9★ من تقييمات علي إكسبريس — منتج موسمي لكنه بيتباع بكثافة في ديسمبر ويناير.",
-    "ألعاب الكروت بتتباع بالكميات: العميل بيشتري أكتر من واحدة كهدية، ومتوسط السلة بيرتفع.",
-    "الفيديو بيشتغل بدون تصوير معقد: 20 ثانية لعب حقيقي وضحك."
-   ],
-   "sellIdea": "يتباع بسعر 500–700 جنيه، ويُعرض كـ«هدية سهرة» في ديسمبر ورأس السنة.",
-   "videoIdea": "فيديو 20 ثانية لمجموعة أصدقاء بيلعبوا، مع لقطة رد الفعل عند الكارت الصعب.",
-   "risks": [
-    "لعبة كروت: لازم تترجم القواعد للعربي وتوضح عدد اللاعبين قبل البيع.",
-    "موسمية عالية: الطلب بيقل بعد يناير."
-   ],
-   "tags": [
-    "ألعاب جماعية",
-    "هدايا",
-    "سهرات"
-   ],
-   "price": 215,
-   "listPrice": 933,
-   "disc": 77,
-   "currency": "EGP",
-   "sold": 3778,
-   "rating": 4.9,
-   "reviews": 462,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005010806468366-1.webp",
-   "gallery": [
-    "assets/img/1005010806468366-1.webp",
-    "assets/img/1005010806468366-2.webp",
-    "assets/img/1005010806468366-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005010806468366.html",
-   "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-17T08:52:47.384Z",
-   "scores": {
-    "demand": 53,
-    "value": 60,
-    "margin": 64,
-    "viral": 100,
-    "innovation": 50,
-    "total": 63
-   },
-   "comparables": [
-    {
-     "title": "Metal Box Card Game Parent-child Interactive Games Cards Game For Family and Friends,Holid",
-     "price": 309,
-     "sold": 12672,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010439364454.html"
-    },
-    {
-     "title": "Board Game Cards Table Games English Version Card Games Dwarf Gold Mine Digging Miner Card",
-     "price": 325,
-     "sold": 4600,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010706697643.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 500,
-    "high": 700
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005010806468366-1.webp"
   },
   {
    "id": "1005013255559567",
@@ -4042,85 +3963,6 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005011624385943-1.webp"
-  },
-  {
-   "id": "1005008077639307",
-   "cat": "viral",
-   "catMedian": 208,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "viral",
-   "titleAr": "مج بوش كوميدي بتعبيرات",
-   "titleEn": "1 Pc Cute Expression  Cup, Coffee Milk Tea Cartoon Mugs Birthday Christmas Gifts Funny Smiling Face Mug",
-   "hook": "مج بيضحّك اللي بيشوفه",
-   "desc": "مج قهوة وشاي بتعبير وش كوميدي مرسوم، هدية خفيفة لأعياد الميلاد والمناسبات.",
-   "why": [
-    "4,027 مبيعة (عدّاد البحث) و4.9★ من تقييمات علي إكسبريس — منتج هدية بحجم صغير وطلب ثابت.",
-    "الفيديو بيتعمل لوحده: رد فعل اللي بيستلم الهدية.",
-    "سعر 980 جنيه، وسعره المقبول 2,000–2,500 (منتج هدية مش سلعة)."
-   ],
-   "sellIdea": "يتباع بسعر 2,000–2,500 جنيه، ويصلح باقة هدايا مع منتج تاني.",
-   "videoIdea": "فيديو: تسليم الهدية ورد الفعل، مع لقطة قريبة للوش.",
-   "risks": [
-    "منتج قابل للكسر في الشحن — تغليف قوي ضروري.",
-    "السعر مرتفع لمج: لازم صور احترافية تبرر القيمة."
-   ],
-   "tags": [
-    "هدايا",
-    "كوميدي",
-    "قهوة"
-   ],
-   "price": 980,
-   "listPrice": 2449,
-   "disc": 60,
-   "currency": "EGP",
-   "sold": 4027,
-   "rating": 4.9,
-   "reviews": 812,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005008077639307-1.webp",
-   "gallery": [
-    "assets/img/1005008077639307-1.webp",
-    "assets/img/1005008077639307-2.webp",
-    "assets/img/1005008077639307-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005008077639307.html",
-   "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-19T08:50:59.897Z",
-   "scores": {
-    "demand": 55,
-    "value": 60,
-    "margin": 83,
-    "viral": 100,
-    "innovation": 0,
-    "total": 61
-   },
-   "comparables": [
-    {
-     "title": "Cartoon Coffee Cup and Saucer Creative Hat Shaped Water Cups Cosplay Anime Chopper Ace Sab",
-     "price": 1354,
-     "sold": 2298,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005008660472048.html"
-    },
-    {
-     "title": "40cm Mother and Son Seal Five-Piece Plush Toy Seal Zipper Toy for Boys and Girls Christmas",
-     "price": 1187,
-     "sold": 9551,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005006861992023.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 2000,
-    "high": 2500
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005008077639307-1.webp"
   },
   {
    "id": "1005006783163185",
@@ -8005,85 +7847,6 @@
    "cardImage": "assets/img/t/1005008248086576-1.webp"
   },
   {
-   "id": "1005010228591376",
-   "cat": "kids",
-   "catMedian": 589,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "value",
-   "titleAr": "دفتر تدريب قابل للمسح 34 صفحة",
-   "titleEn": "34-Page Reusable Children's Practice Book Set with Erasable Pen - Early Learning of Writing and Drawing Skills, Educational Books for Pen Control Training, Innovative Learning - Perfect Choice for Christmas and Birthday ",
-   "hook": "الطفل يكتب ويمسح ويكتب تاني — مرة واحدة بس",
-   "desc": "طقم تدريب للأطفال قابل للمسح: 34 صفحة تدريبات كتابة ورسم مع قلم قابل للمسح، لتعليم مسك القلم والتحكم في الخط قبل المدرسة.",
-   "why": [
-    "‏21,269 مبيعة (عدّاد البحث) و4.9★ من أكثر من 3,000 تقييم — طلب تعليمي قوي ومتكرر.",
-    "قابلية المسح هي الميزة الاقتصادية: الأم بتشتري مرة، والطفل يستخدمها كل يوم.",
-    "الطلب موسمي لكن قوي جدًا قبل الدراسة وفي رمضان/العيد كهدية تعليمية."
-   ],
-   "sellIdea": "يتباع بسعر 1,000–1,400 جنيه كـ«طقم تعليم قبل المدرسة». جمهور: أمهات 3–6 سنين.",
-   "videoIdea": "فيديو 20 ثانية: الطفل بيكتب ← الأم بتمسح ← صفحة جديدة. أظهر الأدوات المرفقة.",
-   "risks": [
-    "قلم المسح مش سهل التوفير — وفّر أقلام بديلة كإضافة.",
-    "جودة الطباعة بتفرق: اختبر نسخة للتأكد من وضوح الحروف."
-   ],
-   "tags": [
-    "أطفال",
-    "تعليم",
-    "قبل المدرسة"
-   ],
-   "price": 495,
-   "listPrice": 990,
-   "disc": 50,
-   "currency": "EGP",
-   "sold": 21269,
-   "rating": 4.9,
-   "reviews": 3000,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005010228591376-1.webp",
-   "gallery": [
-    "assets/img/1005010228591376-1.webp",
-    "assets/img/1005010228591376-2.webp",
-    "assets/img/1005010228591376-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005010228591376.html",
-   "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-22T09:21:25.652Z",
-   "scores": {
-    "demand": 76,
-    "value": 56,
-    "margin": 87,
-    "viral": 0,
-    "innovation": 0,
-    "total": 55
-   },
-   "comparables": [
-    {
-     "title": "1 Piece Children's Stacking Cup Game, Color Sorting Cognitive Training Stacking Cup Toy, E",
-     "price": 536,
-     "sold": 941,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005007540027363.html"
-    },
-    {
-     "title": "Children's Fun Beverages Color Match Toys Early Childhood Guessing Memory Training Interac",
-     "price": 538,
-     "sold": 5138,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010653211878.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 1000,
-    "high": 1400
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005010228591376-1.webp"
-  },
-  {
    "id": "1005007344771659",
    "cat": "kids",
    "catMedian": 589,
@@ -9129,85 +8892,6 @@
    "cardImage": "assets/img/t/1005010155238697-1.webp"
   },
   {
-   "id": "1005009885866218",
-   "cat": "decor",
-   "catMedian": 546,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "value",
-   "titleAr": "إضاءة زينة لرأس السنة",
-   "titleEn": "2026 New Year Decoration LED Christmas Light White/Warm/RGB Waterproof Fairy String Lights for Curtain Wedding Party Lighting",
-   "hook": "جو الاحتفال في 3 ثواني",
-   "desc": "سلسلة إضاءة LED مقاومة للماء بألوان أبيض/دافي/RGB، لإضاءة الستائر والحفلات ورأس السنة.",
-   "why": [
-    "1,959 مبيعة (عدّاد البحث) و4.7★ من تقييمات علي إكسبريس — منتج موسمي مناسب جدًا لآخر ديسمبر.",
-    "الطلب بيقفز في المناسبات، والفيديو بسيط جدًا.",
-    "سعر 559 جنيه وهامش جيد عند 1,200–1,600."
-   ],
-   "sellIdea": "يتباع بسعر 1,200–1,600 جنيه الآن قبل رأس السنة، مع عروض كمية.",
-   "videoIdea": "فيديو: أوضة مظلمة ← تشغيل الإضاءة ← الجو اتغير.",
-   "risks": [
-    "موسمي جدًا: بعد يناير الطلب بيقع.",
-    "مقاومة الماء للاستخدام الخارجي الخفيف فقط."
-   ],
-   "tags": [
-    "ديكور",
-    "مناسبات",
-    "إضاءة"
-   ],
-   "price": 559,
-   "listPrice": 1693,
-   "disc": 67,
-   "currency": "EGP",
-   "sold": 1959,
-   "rating": 4.7,
-   "reviews": 378,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005009885866218-1.webp",
-   "gallery": [
-    "assets/img/1005009885866218-1.webp",
-    "assets/img/1005009885866218-2.webp",
-    "assets/img/1005009885866218-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005009885866218.html",
-   "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-22T09:20:43.852Z",
-   "scores": {
-    "demand": 35,
-    "value": 60,
-    "margin": 83,
-    "viral": 0,
-    "innovation": 100,
-    "total": 54
-   },
-   "comparables": [
-    {
-     "title": "Waterproof LED Christmas Fairy String Lights White Warm RGB Lighting For Curtain Wedding P",
-     "price": 847,
-     "sold": 2200,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010089018272.html"
-    },
-    {
-     "title": "LED Firecracker String Lights Remote Control Halloween Garland EU/US DC Power Fairy Light ",
-     "price": 1851,
-     "sold": 3736,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005009806583974.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 1200,
-    "high": 1600
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005009885866218-1.webp"
-  },
-  {
    "id": "1005012011239063",
    "cat": "pets",
    "catMedian": 429,
@@ -9921,85 +9605,6 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005010707045108-1.webp"
-  },
-  {
-   "id": "1005012049635616",
-   "cat": "decor",
-   "catMedian": 546,
-   "statsVerified": null,
-   "ratingVerified": null,
-   "reviewsExact": null,
-   "soldFloor": null,
-   "type": "innovative",
-   "titleAr": "بروجيكتور غروب ذكي Tuya",
-   "titleEn": "Tuya Smart Led Sunset Projector Lamp Smart Life App IR Remote Control RGB Atmosphere Spotlight Night Light for Party Photography",
-   "hook": "نفس الغروب، بس بيتحكم فيه من الموبايل",
-   "desc": "مصباح إسقاط غروب شمس ذكي يعمل بتطبيق Tuya Smart Life وريموت بالأشعة تحت الحمراء، بألوان RGB وتحكم كامل في السطوع.",
-   "why": [
-    "‏4,458 مبيعة (عدّاد البحث) و4.9★ — رقم أقل لكن بسعر أعلى (823 جنيه) وجمهور مختلف.",
-    "النسخة الذكية بتفتح سوق «سمارت هوم» بسعر بيع أعلى بكتير من النسخة العادية.",
-    "تقييمات علي إكسبريس يعني منتج مُختبر من السوق، مش جديد."
-   ],
-   "sellIdea": "يتباع بسعر 1,800–2,400 جنيه لمن يبحث عن إضاءة ذكية، أو كترقية (upsell) لمنتج الغروب العادي.",
-   "videoIdea": "فيديو شاشة الموبايل وهي بتغيّر اللون والجو في الأوضة — يوضح «الذكاء» في 15 ثانية.",
-   "risks": [
-    "التطبيق ممكن يحتاج ضبط شبكة 2.4GHz — وضّح ده في الوصف.",
-    "الطلب أقل من النسخة العادية، فمتبنيش عليه مخزون كبير."
-   ],
-   "tags": [
-    "سمارت هوم",
-    "ديكور",
-    "Tuya"
-   ],
-   "price": 823,
-   "listPrice": 1645,
-   "disc": 50,
-   "currency": "EGP",
-   "sold": 4458,
-   "rating": 4.9,
-   "reviews": 391,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005012049635616-1.webp",
-   "gallery": [
-    "assets/img/1005012049635616-1.webp",
-    "assets/img/1005012049635616-2.webp",
-    "assets/img/1005012049635616-3.webp"
-   ],
-   "url": "https://www.aliexpress.com/item/1005012049635616.html",
-   "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-16T22:08:41.215Z",
-   "scores": {
-    "demand": 55,
-    "value": 50,
-    "margin": 83,
-    "viral": 0,
-    "innovation": 50,
-    "total": 52
-   },
-   "comparables": [
-    {
-     "title": "HTMCK Crown Star Light Projector, Rotating Star Ceiling Atmosphere Night Lamp for Bedroom,",
-     "price": 1235,
-     "sold": 1185,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005006997750044.html"
-    },
-    {
-     "title": "Tuya Smart APP WIFI Table Lamp, Ambient Bedside Lamp, Remotely Controlled Bedside Lamp, Ni",
-     "price": 1280,
-     "sold": 1085,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005010376419425.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 1800,
-    "high": 2400
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005012049635616-1.webp"
   },
   {
    "id": "1005007791672610",
