@@ -42,10 +42,14 @@ const FOOTER = `<footer><div class="wrap"><div class="foot-grid">
 // sold counter there differs from the product page's own counter. Never print either as an exact
 // figure: floors are worded as "more than", small counts are not printed at all.
 const reviewsText = p => {
+  // a count read off the product page is exact; the search feed only gives a floor ("10K+")
+  if (p.reviewsExact) return `${n(p.reviewsExact)} تقييم (من صفحة المنتج)`;
   const r = Number(p.reviews || 0);
-  // only a floor ("10K+") is safe to print; a plain count from the search feed can be stale
   return r && r % 100 === 0 ? `أكثر من ${n(r)} تقييم` : 'العدد غير موثّق في نتائج البحث';
 };
+const soldText = p => p.soldFloor
+  ? `أكثر من ${p.soldFloor.replace('+', '')} مبيعة (صفحة المنتج)`
+  : `${n(p.sold)} (عدّاد نتائج البحث)`;
 const typeWord = { viral: 'فيروسي', value: 'قيمة', innovative: 'مبتكر' };
 const catWord = { viral: 'كوميدي', innovative: 'مبتكر', home: 'تنظيم منزل', auto: 'مستلزمات سيارة', fitness: 'رياضة', decor: 'ديكور وإضاءة', tech: 'تقنية', pets: 'مستلزمات حيوانات', kids: 'أطفال' };
 
@@ -69,7 +73,7 @@ function makeDesc(p, usedDesc) {
   const frags = [
     `${p.titleAr}: ${p.hook}.`,
     p.desc,
-    `سعر ${money(p.price)} جنيه في ${cat}، ${n(p.sold)} مبيعة (عدّاد البحث) وتقييم ${p.rating}★.`,
+    `سعر ${money(p.price)} جنيه في ${cat}، ${soldText(p)} وتقييم ${p.rating}★.`,
     `سعر بيع مقترح ${money(se.low)}–${money(se.high)} جنيه ومتوسط الفئة ${money(p.catMedian)} جنيه.`,
   ];
   let out = '';
@@ -87,9 +91,9 @@ function makeDesc(p, usedDesc) {
 function lede(p) {
   const cat = catById[p.cat]?.name || p.cat;
   const med = p.catMedian || 0;
-  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
-  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
-  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${n(p.sold)} مبيعة (عدّاد البحث) و${p.rating}★. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
+  if (p.type === 'viral') return `«${p.titleAr}» دخل الاقتناصة لأنه بيلعب على الانتشار: ${soldText(p)} و${p.rating}★، بسعر ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه في ${cat}. الفكرة بتتصوّر في فيديو قصير، وده أرخص باب للوصول.`;
+  if (p.type === 'innovative') return `«${p.titleAr}» اتحط هنا لأنه حل مشكلة يومية في ${cat}: ${soldText(p)} و${p.rating}★، وسعره ${money(p.price)} جنيه بينما متوسط الفئة ${money(med)} جنيه. الفايدة بتظهر في صورة واحدة قبل/بعد.`;
+  return `«${p.titleAr}» اتختار لأنه بيسدّ فجوة سعرية في ${cat}: ${money(p.price)} جنيه مقابل متوسط ${money(med)} جنيه، مع ${soldText(p)} و${p.rating}★. الفرق الحقيقي هنا هو السعر مقابل اللي السوق بيطلبه.`;
 }
 
 function comps(p) {
@@ -163,7 +167,7 @@ ${HEAD_NAV}
 <table class="spec"><tbody>
 <tr><th>الفئة</th><td>${esc(cat?.name || p.cat)}</td><th>نوع الاقتناصة</th><td>${esc(typeWord[p.type] || p.type)}</td></tr>
 <tr><th>السعر</th><td>${money(p.price)} ج ${listPrice ? `(قبل الخصم ${money(listPrice)} ج)` : ''}</td><th>متوسط سعر الفئة</th><td>${money(p.catMedian)} ج</td></tr>
-<tr><th>المبيعات</th><td>${n(p.sold)} <span class="fine">(عدّاد نتائج البحث)</span></td><th>التقييم</th><td>${p.rating}★ — ${esc(reviewsText(p))}</td></tr>
+<tr><th>المبيعات</th><td>${esc(soldText(p))}</td><th>التقييم</th><td>${p.rating}★ — ${esc(reviewsText(p))}</td></tr>
 <tr><th>الشحن</th><td>${p.freeShip ? 'مجاني' : 'حسب البائع'}</td><th>برنامج Choice</th><td>${p.choice ? 'نعم' : 'لا'}</td></tr>
 <tr><th>الوسوم</th><td colspan="3">${esc(tags || '—')}</td></tr>
 <tr><th>رقم المنتج</th><td colspan="3"><span dir="ltr">${esc(p.id)}</span></td></tr>

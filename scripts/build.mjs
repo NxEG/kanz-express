@@ -50,6 +50,11 @@ async function main() {
       id,
       cat: c.cat || p.cat,
       catMedian: Math.round(p.catMedian || 0),
+      // verified on the AliExpress product page (exact review count, rating, sold floor)
+      statsVerified: c.stats || null,
+      ratingVerified: c.stats?.rating ?? null,
+      reviewsExact: c.stats?.reviews ?? null,
+      soldFloor: c.stats?.soldFloor ?? null,
       type: c.type || 'value',
       titleAr: c.titleAr,
       titleEn: titleEn.slice(0, 220),
