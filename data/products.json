@@ -1,14 +1,14 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-25T09:23:05.729Z",
+  "updatedAt": "2026-12-25T09:24:59.031Z",
   "day": "2026-12-25",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 9690,
   "qualified": 3339,
   "methodVersion": "1.0",
-  "imagesLocalizedAt": "2026-12-25T09:23:05.834Z"
+  "imagesLocalizedAt": "2026-12-25T09:24:59.135Z"
  },
  "categories": [
   {
@@ -16,7 +16,7 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 12
+   "count": 11
   },
   {
    "id": "innovative",
@@ -478,90 +478,6 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005012993837869-1.webp"
-  },
-  {
-   "id": "1005006863704775",
-   "cat": "viral",
-   "catMedian": 208,
-   "statsVerified": {
-    "rating": 4.9,
-    "reviews": 1087,
-    "soldFloor": "10,000+"
-   },
-   "ratingVerified": 4.9,
-   "reviewsExact": 1087,
-   "soldFloor": "10,000+",
-   "type": "viral",
-   "titleAr": "علبة مجوهرات مخمل صغيرة",
-   "titleEn": "Creative Velvet Jewelry Box Mini Container Ring Box Earrings Rings Storage Box Small Accessories Display Gift Box",
-   "hook": "علبة صغيرة بتبان غالية",
-   "desc": "علبة مخمل بسوستة وخداديات داخلية للخواتم والحلقان، بحجم يد وملمس ناعم، للهدايا أو للسفر.",
-   "why": [
-    "1,087 تقييم على صفحة المنتج و4.9★ — رقم اتأكد من صفحة المنتج نفسها.",
-    "264 جنيه ومتوسط الفئة 178، فالسعر أعلى شوية وده مقبول لأنه بيتقدّم كهدية.",
-    "الهدايا الصغيرة بتتباع أحسن في الطقم: علبة + كارت إهداء."
-   ],
-   "sellIdea": "يتباع 600–750 جنيه، ويتباع في طقم مع كارت إهداء.",
-   "videoIdea": "فيديو: فتح العلبة وترتيب الخواتم فيها.",
-   "risks": [
-    "المخمل بيلم تراب: اذكر طريقة التنظيف.",
-    "السوستة صغيرة وممكن تبوظ مع الشد."
-   ],
-   "tags": [
-    "هدايا",
-    "مجوهرات",
-    "تنظيم"
-   ],
-   "price": 264,
-   "listPrice": 527,
-   "disc": 50,
-   "currency": "EGP",
-   "sold": 14989,
-   "rating": 4.9,
-   "reviews": 1000,
-   "freeShip": true,
-   "choice": false,
-   "image": "assets/img/1005006863704775-1.jpg",
-   "gallery": [
-    "assets/img/1005006863704775-1.jpg",
-    "assets/img/1005006863704775-2.jpg",
-    "assets/img/1005006863704775-3.jpg",
-    "assets/img/1005006863704775-4.jpg"
-   ],
-   "url": "https://www.aliexpress.com/item/1005006863704775.html",
-   "addedAt": "2026-12-25",
-   "verifiedAt": "2026-12-25T09:22:46.014Z",
-   "scores": {
-    "demand": 70,
-    "value": 50,
-    "margin": 64,
-    "viral": 67,
-    "innovation": 100,
-    "total": 68
-   },
-   "comparables": [
-    {
-     "title": "Mini Portable Small Jewelry Storage Bag Travel Simple Leather Ring Necklace Earrings Stora",
-     "price": 342,
-     "sold": 10744,
-     "rating": 4.9,
-     "url": "https://www.aliexpress.com/item/1005006861047229.html"
-    },
-    {
-     "title": "Mini Portable Small Jewelry Storage Bag Travel Simple Leather Ring Necklace Earrings Stora",
-     "price": 298,
-     "sold": 1746,
-     "rating": 4.7,
-     "url": "https://www.aliexpress.com/item/1005008856198256.html"
-    }
-   ],
-   "retail": null,
-   "sellEstimate": {
-    "low": 600,
-    "high": 750
-   },
-   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005006863704775-1.webp"
   },
   {
    "id": "1005006678178216",
