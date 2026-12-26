@@ -102,7 +102,9 @@ async function main() {
   for (const prod of products) {
     const old = prev[prod.id];
     const changed = !!old && CHANGED_KEYS.some(k => JSON.stringify(old[k] ?? null) !== JSON.stringify(prod[k] ?? null));
-    const stamp = lastmodSeed[prod.id] || (changed ? DAY : old?.updatedAt || null);
+    // the newest real change wins: today's data change, a human-recorded change, or the previous one
+    const stamp = [changed ? DAY : null, lastmodSeed[prod.id], old?.updatedAt]
+      .filter(Boolean).sort().pop() || null;
     if (stamp) prod.updatedAt = stamp; else delete prod.updatedAt;
   }
   products.sort((a, b) => b.scores.total - a.scores.total);
