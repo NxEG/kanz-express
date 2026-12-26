@@ -34,6 +34,8 @@ async function main() {
   for (const [id, c] of Object.entries(curation.products)) {
     const p = byId.get(id) || rawById.get(id);
     if (!p) { console.error('missing raw for', id); continue; }
+    // a human-verified price beats the harvest feed: the search listing often shows another variant's price
+    if (c.priceOverride) p.price = c.priceOverride;
     const titleEn = p.titleEn && /[a-z]/i.test(p.titleEn) ? p.titleEn : (rawById.get(id)?.titleEn || p.title || '');
     // comparables: same category, different product, token overlap, higher price
     const comps = pool

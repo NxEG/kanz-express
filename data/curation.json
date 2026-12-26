@@ -3795,7 +3795,8 @@
     "rating": 4.9,
     "reviews": 2705,
     "soldFloor": "10,000+"
-   }
+   },
+   "priceOverride": 258
   },
   "1005006956233010": {
    "titleAr": "مات سيليكون لاصق للموبايل",
@@ -4012,7 +4013,8 @@
     "rating": 4.9,
     "reviews": 2657,
     "soldFloor": "10,000+"
-   }
+   },
+   "priceOverride": 590
   }
  }
 }
