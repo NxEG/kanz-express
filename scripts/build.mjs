@@ -113,7 +113,9 @@ async function main() {
     // the newest real change wins: today's data change, a human-recorded change, or the previous one
     const stamp = [changed ? DAY : null, lastmodSeed[prod.id], old?.updatedAt]
       .filter(Boolean).sort().pop() || null;
-    if (stamp) prod.updatedAt = stamp; else delete prod.updatedAt;
+    // a page cannot have changed after this build: never publish a future date
+    const safe = stamp && stamp > DAY ? DAY : stamp;
+    if (safe) prod.updatedAt = safe; else delete prod.updatedAt;
   }
   products.sort((a, b) => b.scores.total - a.scores.total);
   const cats = curation.categories.map(c => ({ ...c, count: products.filter(p => p.cat === c.id).length }));
