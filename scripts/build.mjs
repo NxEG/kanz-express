@@ -1,5 +1,6 @@
 // Kanz Express — build data/products.json from the scored pool + hand-written curation
 import fs from 'node:fs/promises';
+import { clampFutureDates } from './date-guard.mjs';
 
 const DAY = process.argv[2] || new Date().toISOString().slice(0, 10);
 const STOP = new Set(['for', 'with', 'and', 'the', 'set', 'pcs', 'pc', 'new', 'practical', 'creative', 'multifunctional', 'multi', 'functional']);
@@ -17,6 +18,8 @@ const round = (n, step = 10) => Math.round(n / step) * step;
 
 async function main() {
   const curation = JSON.parse(await fs.readFile('data/curation.json', 'utf8'));
+  const curationDates = clampFutureDates(curation, DAY);
+  if (curationDates.length) console.warn(`[date-guard] curation: ${curationDates.length} future date(s) clamped: ${curationDates.join('; ')}`);
   const scored = JSON.parse(await fs.readFile(process.argv[3] || '/tmp/scored2.json', 'utf8'));
   const pool = Array.isArray(scored) ? scored : Object.values(scored);
   const byId = new Map(pool.map(p => [p.id, p]));
@@ -137,8 +140,14 @@ async function main() {
     products,
   };
   await fs.mkdir('data', { recursive: true });
+  // last line of defence: no published field may carry a date after the build day
+  const dateWarnings = clampFutureDates(out, DAY);
+  if (dateWarnings.length) {
+    console.warn(`[date-guard] ${dateWarnings.length} future date(s) clamped:`);
+    for (const w of dateWarnings) console.warn('  ' + w);
+  }
   await fs.writeFile('data/products.json', JSON.stringify(out, null, 1));
-  console.log(`built ${products.length} products, ${cats.filter(c => c.count).length} categories, ${(JSON.stringify(out).length / 1024).toFixed(1)} KB`);
+  console.log(`built ${products.length} products, ${cats.filter(c => c.count).length} categories, ${(JSON.stringify(out).length / 1024).toFixed(1)} KB, future-date warnings ${dateWarnings.length}`);
   for (const p of products.slice(0, 3)) console.log(p.scores.total, p.price, p.comparables.length, p.titleAr);
 }
 

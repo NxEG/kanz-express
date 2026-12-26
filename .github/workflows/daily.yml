@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Date guard tests
+        run: node scripts/date-guard.test.mjs
       - name: Harvest AliExpress (best effort)
         continue-on-error: true
         run: node scripts/harvest.mjs "$(date -u +%F)" 1
