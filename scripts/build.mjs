@@ -35,7 +35,13 @@ async function main() {
     const p = byId.get(id) || rawById.get(id);
     if (!p) { console.error('missing raw for', id); continue; }
     // a human-verified price beats the harvest feed: the search listing often shows another variant's price
-    if (c.priceOverride) p.price = c.priceOverride;
+    // a verified price expires: after 7 days the harvest feed takes over again and the page
+    // must not keep showing an old number as if it were current
+    if (c.priceOverride) {
+      const age = c.priceOverrideAt ? (Date.parse(DAY) - Date.parse(c.priceOverrideAt)) / 86400000 : 999;
+      if (age <= 7) p.price = c.priceOverride;
+      else console.warn(`priceOverride expired for ${id} (set ${c.priceOverrideAt}, ${Math.round(age)}d old) - using harvest price ${p.price}`);
+    }
     const titleEn = p.titleEn && /[a-z]/i.test(p.titleEn) ? p.titleEn : (rawById.get(id)?.titleEn || p.title || '');
     // comparables: same category, different product, token overlap, higher price
     const comps = pool
