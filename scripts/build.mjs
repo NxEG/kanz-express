@@ -25,6 +25,11 @@ async function main() {
 
   let prev = {};
   try { const cur = JSON.parse(await fs.readFile('data/products.json', 'utf8')); prev = Object.fromEntries(cur.products.map(x => [x.id, x])); } catch {}
+  // lastmod honesty: a page only carries a modified date when its own data really changed.
+  // data/lastmod.json records changes a human made outside the daily diff (e.g. a corrected price).
+  let lastmodSeed = {};
+  try { lastmodSeed = JSON.parse(await fs.readFile('data/lastmod.json', 'utf8')); } catch {}
+  const CHANGED_KEYS = ['price', 'listPrice', 'disc', 'titleAr', 'desc', 'hook', 'sellIdea', 'videoIdea', 'cat', 'tags', 'risks', 'sellEstimate', 'statsVerified'];
   const products = [];
   for (const [id, c] of Object.entries(curation.products)) {
     const p = byId.get(id) || rawById.get(id);
@@ -92,6 +97,14 @@ async function main() {
     });
   }
 
+  // attach an honest updatedAt: only when this build changed the page's own data, or a
+  // human-recorded change exists in data/lastmod.json. No change -> no date at all.
+  for (const prod of products) {
+    const old = prev[prod.id];
+    const changed = !!old && CHANGED_KEYS.some(k => JSON.stringify(old[k] ?? null) !== JSON.stringify(prod[k] ?? null));
+    const stamp = lastmodSeed[prod.id] || (changed ? DAY : old?.updatedAt || null);
+    if (stamp) prod.updatedAt = stamp; else delete prod.updatedAt;
+  }
   products.sort((a, b) => b.scores.total - a.scores.total);
   const cats = curation.categories.map(c => ({ ...c, count: products.filter(p => p.cat === c.id).length }));
   const days = [...new Set(products.map(p => p.addedAt))].sort().reverse();

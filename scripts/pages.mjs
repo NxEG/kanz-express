@@ -158,7 +158,7 @@ ${HEAD_NAV}
 <h1>${esc(p.titleAr)}</h1>
 <p class="pdp-lede">${esc(lede(p))}</p>
 <p class="pdp-desc">${esc(p.desc)}</p>
-<div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">السعر بتاريخ ${dateStr} — العملة جنيه مصري (EGP)</span></div>
+${p.updatedAt ? `<p class="updated">آخر تحديث لبيانات الصفحة: ${stamp(p.updatedAt)}</p>` : ''}<div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">السعر بتاريخ ${dateStr} — العملة جنيه مصري (EGP)</span></div>
 <a class="btn btn-primary" href="${esc(p.url)}" target="_blank" rel="noopener nofollow">افتح المنتج على علي إكسبريس</a>
 <p class="fine">وقت الرصد: ${esc((p.verifiedAt || '').slice(0, 10))} · ${p.freeShip ? 'شحن مجاني' : 'الشحن حسب البائع'} · ${p.choice ? 'علي إكسبريس Choice' : 'بائع عادي'}</p>
 </div></article>
@@ -308,9 +308,12 @@ if (dupes.length) { console.error('DUPLICATE PAGE BODIES:', dupes.slice(0, 5)); 
 
 const today = new Date().toISOString().slice(0, 10);
 const urls = [`${SITE}/`, ...cats.map(c => cUrl(c)), ...P.map(p => pUrl(p))];
+// lastmod only for product pages whose own data changed (data/products.json updatedAt);
+// home and category pages get no lastmod rather than a build-date stamp that says nothing.
+const lm = new Map(P.filter(p => p.updatedAt).map(p => [pUrl(p), p.updatedAt]));
 await fs.writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `<url><loc>${u}</loc><lastmod>${today}</lastmod><changefreq>${u === SITE + '/' ? 'daily' : 'weekly'}</changefreq></url>`).join('\n')}
+${urls.map(u => `<url><loc>${u}</loc>${lm.has(u) ? `<lastmod>${lm.get(u)}</lastmod>` : ''}<changefreq>${u === SITE + '/' ? 'daily' : 'weekly'}</changefreq></url>`).join('\n')}
 </urlset>
 `);
 await fs.writeFile('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
