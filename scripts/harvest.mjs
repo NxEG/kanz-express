@@ -22,6 +22,12 @@ export const QUERIES = [
   { q: 'beauty tool massager', cat: 'care' },
 ];
 
+const STATE_FILE = 'data/queries-state.json';
+
+async function readState() {
+  try { return JSON.parse(await fs.readFile(STATE_FILE, 'utf8')); } catch { return {}; }
+}
+
 function extractItems(html) {
   const i = html.indexOf('"itemList":{"content":[');
   if (i < 0) return null;
@@ -115,34 +121,83 @@ async function fetchQuery(q, cat, page) {
 async function main() {
   const day = process.argv[2] || new Date().toISOString().slice(0, 10);
   const pages = Number(process.argv[3] || 1);
+  const retryOnly = process.argv.includes('--retry-only');
   const seenAt = new Date().toISOString();
-  const jobs = [];
-  for (const { q, cat } of QUERIES) for (let page = 1; page <= pages; page++) jobs.push({ q, cat, page });
+
+  const state = await readState();
+  // queries that failed before go first, one at a time, so a rate limit does not eat them again
+  const failing = QUERIES.filter(x => (state[x.q]?.failCount || 0) > 0);
+  const healthy = QUERIES.filter(x => !(state[x.q]?.failCount || 0));
+  const queue = retryOnly ? failing : [...failing, ...healthy];
+
   const out = new Map();
+  const perQuery = new Map(); // q -> raw items seen
   let done = 0;
+
+  const take = async (job) => {
+    const { items } = await fetchQuery(job.q, job.cat, job.page);
+    perQuery.set(job.q, (perQuery.get(job.q) || 0) + items.length);
+    for (const it of items) {
+      const n = norm(it, job.cat, job.q, seenAt);
+      if (!n) continue;
+      const prev = out.get(n.id);
+      if (prev) {
+        prev.hits = (prev.hits || 1) + 1;
+        if (!prev.gallery.length) prev.gallery = n.gallery;
+      } else out.set(n.id, { ...n, hits: 1 });
+    }
+    done++;
+    process.stdout.write(`[harvest] ${done} ${job.q} p${job.page}: ${items.length} raw\n`);
+  };
+
+  // 1. retries of previously failing queries, sequential with a pause
+  for (const { q, cat } of queue.slice(0, failing.length)) {
+    for (let page = 1; page <= pages; page++) await take({ q, cat, page });
+    await new Promise(r => setTimeout(r, 2000));
+  }
+
+  // 2. the rest, a few at a time
+  const jobs = [];
+  for (const { q, cat } of queue.slice(retryOnly ? 0 : failing.length)) {
+    for (let page = 1; page <= pages; page++) jobs.push({ q, cat, page });
+  }
   const CONC = 6;
-  async function worker() {
-    while (jobs.length) {
-      const job = jobs.shift();
-      const { items } = await fetchQuery(job.q, job.cat, job.page);
-      for (const it of items) {
-        const n = norm(it, job.cat, job.q, seenAt);
-        if (!n) continue;
-        const prev = out.get(n.id);
-        if (prev) {
-          prev.hits = (prev.hits || 1) + 1;
-          if (!prev.gallery.length) prev.gallery = n.gallery;
-        } else out.set(n.id, { ...n, hits: 1 });
-      }
-      done++;
-      process.stdout.write(`[harvest] ${done}/${done + jobs.length} ${job.q} p${job.page}: ${items.length} raw\n`);
+  const worker = async () => { while (jobs.length) await take(jobs.shift()); };
+  await Promise.all(Array.from({ length: CONC }, worker));
+
+  // 3. record which queries failed, and for how many days running
+  const today = day;
+  const failedNow = [];
+  const attempted = new Set([...perQuery.keys()]);
+  for (const { q } of QUERIES) {
+    // a query this run never tried is not a failure: only record what was actually attempted
+    if (!attempted.has(q)) {
+      const s = state[q] || { failCount: 0, days: [] };
+      if (s.failCount) failedNow.push({ q, days: s.failCount });
+      continue;
+    }
+    const ok = (perQuery.get(q) || 0) > 0;
+    const s = state[q] || { failCount: 0, days: [] };
+    if (ok) {
+      state[q] = { failCount: 0, days: [] };
+    } else {
+      const days = [...new Set([...(s.days || []), today])];
+      state[q] = { failCount: days.length, days };
+      failedNow.push({ q, days: days.length });
     }
   }
-  await Promise.all(Array.from({ length: CONC }, worker));
+  await fs.mkdir('data', { recursive: true });
+  await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 1));
+
   const items = [...out.values()];
   await fs.mkdir('data/raw', { recursive: true });
-  await fs.writeFile(path.join('data/raw', `${day}.json`), JSON.stringify({ day, harvestedAt: seenAt, count: items.length, items }, null, 1));
+  await fs.writeFile(path.join('data/raw', `${day}.json`), JSON.stringify({ day, harvestedAt: seenAt, count: items.length, items, coverage: { queries: QUERIES.length, ok: QUERIES.length - failedNow.length, failed: failedNow } }, null, 1));
+
+  const covered = QUERIES.length - failedNow.length;
   console.log(`[harvest] ${items.length} unique products -> data/raw/${day}.json`);
+  console.log(`[harvest] coverage ${covered}/${QUERIES.length} queries` + (failedNow.length ? ` — uncovered: ${failedNow.map(f => `${f.q} (${f.days}d)`).join(', ')}` : ''));
+  const blocked = failedNow.filter(f => f.days >= 3);
+  if (blocked.length) console.log(`[harvest] BLOCKED CATEGORIES (3+ days): ${blocked.map(b => `${b.q} (${b.days}d)`).join(', ')}`);
 }
 
-if (process.argv[1] && process.argv[1].endsWith('harvest.mjs')) main();
+if (process.argv[1] && (process.argv[1].endsWith('harvest.mjs') || process.argv[1].endsWith('harvest2.mjs'))) main();
