@@ -1,17 +1,69 @@
 {
  "led decor light": {
-  "failCount": 1,
-  "days": [
-   "2026-12-28"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "desk organizer office": {
+  "failCount": 0,
+  "days": []
+ },
+ "beauty tool massager": {
+  "failCount": 0,
+  "days": []
+ },
+ "funny gag gift": {
+  "failCount": 0,
+  "days": []
+ },
+ "novelty prank toy": {
+  "failCount": 0,
+  "days": []
+ },
+ "kitchen gadget": {
+  "failCount": 0,
+  "days": []
+ },
+ "home organization storage": {
+  "failCount": 0,
+  "days": []
+ },
+ "phone accessories gadget": {
+  "failCount": 0,
+  "days": []
+ },
+ "pet supplies dog cat": {
+  "failCount": 0,
+  "days": []
+ },
+ "car accessories interior": {
+  "failCount": 0,
+  "days": []
+ },
+ "home fitness equipment": {
   "failCount": 1,
   "days": [
    "2026-12-28"
   ]
  },
- "beauty tool massager": {
+ "kids educational toy": {
+  "failCount": 1,
+  "days": [
+   "2026-12-28"
+  ]
+ },
+ "cleaning tool brush": {
+  "failCount": 1,
+  "days": [
+   "2026-12-28"
+  ]
+ },
+ "camping outdoor gear": {
+  "failCount": 1,
+  "days": [
+   "2026-12-28"
+  ]
+ },
+ "cable organizer": {
   "failCount": 1,
   "days": [
    "2026-12-28"
