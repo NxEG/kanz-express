@@ -276,7 +276,9 @@
    "sellEstimate": {
     "low": 600,
     "high": 900
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005009582635020": {
    "titleAr": "منظّم بيض دوّار 3 أدوار للثلاجة",
@@ -302,7 +304,11 @@
    "sellEstimate": {
     "low": 1400,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 834.77,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995202252": {
    "titleAr": "فرشاة حمام على شكل كرزة",
@@ -328,7 +334,12 @@
    "sellEstimate": {
     "low": 650,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 599.82,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008660420186": {
    "titleAr": "سدد فراغ الكرسي ومنظّم بين المقعدين",
@@ -384,7 +395,11 @@
    "sellEstimate": {
     "low": 850,
     "high": 1150
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 700.74,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008529747643": {
    "titleAr": "حامل موبايل مغناطيسي لسيارات تيسلا",
@@ -410,7 +425,11 @@
    "sellEstimate": {
     "low": 1600,
     "high": 2200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 683.78,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006966484153": {
    "titleAr": "لوح تمارين ضغط قابل للطي",
@@ -436,7 +455,11 @@
    "sellEstimate": {
     "low": 2800,
     "high": 3500
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1708.69,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012986576941": {
    "titleAr": "كرة جيروسكوب لتقوية الرسغ",
@@ -462,7 +485,12 @@
    "sellEstimate": {
     "low": 1300,
     "high": 1700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 440.96,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006863735741": {
    "titleAr": "حبل مقاومة بدوّاسة 4 أنابيب",
@@ -550,7 +578,11 @@
    "sellEstimate": {
     "low": 700,
     "high": 900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 270.18,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007822623351": {
    "titleAr": "حامل موبايل وكوباية 2 في 1",
@@ -636,7 +668,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 408.21,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007791672610": {
    "titleAr": "فرشاة بخار كهربائية 3 في 1 للكلاب",
@@ -693,7 +729,11 @@
    "sellEstimate": {
     "low": 1300,
     "high": 1700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 922.15,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009003140824": {
    "titleAr": "بطة بلاستيكية مخملية للكلاب",
@@ -750,7 +790,11 @@
    "sellEstimate": {
     "low": 1000,
     "high": 1300
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 657.05,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995323368": {
    "titleAr": "لعبة رمي الكرات اللاصقة",
@@ -776,7 +820,11 @@
    "sellEstimate": {
     "low": 700,
     "high": 900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 298.13,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010332310678": {
    "titleAr": "مفرمة يدوية للحم والثوم",
@@ -802,7 +850,11 @@
    "sellEstimate": {
     "low": 1000,
     "high": 1400
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 731.36,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995209361": {
    "titleAr": "مصفاة بمشبك تتثبت على الحلة",
@@ -828,7 +880,11 @@
    "sellEstimate": {
     "low": 500,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 476.65,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009045250530": {
    "titleAr": "كيس غسيل أحذية للغسالة",
@@ -854,7 +910,11 @@
    "sellEstimate": {
     "low": 600,
     "high": 800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 475.5,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010228716993": {
    "titleAr": "منظّم كابات بـ8 فتحات",
@@ -880,7 +940,11 @@
    "sellEstimate": {
     "low": 450,
     "high": 650
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 404.65,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007308360289": {
    "titleAr": "حامل موبايل على حاجب الشمس",
@@ -906,7 +970,12 @@
    "sellEstimate": {
     "low": 750,
     "high": 1000
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 598.93,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005011624385943": {
    "titleAr": "منظّم جلد على ظهر كرسي السيارة",
@@ -932,7 +1001,12 @@
    "sellEstimate": {
     "low": 500,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 477.63,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013255559567": {
    "titleAr": "جهاز ضغط لتدريب قبضة الإيد",
@@ -958,7 +1032,9 @@
    "sellEstimate": {
     "low": 550,
     "high": 750
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005007038328076": {
    "titleAr": "لمبة حساسة للحركة تُركّب في الفيشة",
@@ -984,7 +1060,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 650
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 393,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995048768": {
    "titleAr": "ستاند تابلت وموبايل دوّار ألومنيوم",
@@ -1101,7 +1181,11 @@
    "sellEstimate": {
     "low": 650,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 543.39,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006861918127": {
    "titleAr": "كتاب رسم بالماء يتلوّن ويتجفف",
@@ -1127,7 +1211,11 @@
    "sellEstimate": {
     "low": 800,
     "high": 1000
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 222.84,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006861683934": {
    "titleAr": "لعبة إنقاذ البطريق من التجمّد",
@@ -1306,7 +1394,9 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005007857204088": {
    "titleAr": "فرشاة تنظيف جنوط وإطارات",
@@ -1452,7 +1542,12 @@
    "sellEstimate": {
     "low": 450,
     "high": 600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 470.6,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006861978045": {
    "titleAr": "بازل خشبي ثلاثي الأبعاد لحيوانات",
@@ -1539,7 +1634,11 @@
    "sellEstimate": {
     "low": 550,
     "high": 750
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 488.75,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007345221749": {
    "titleAr": "درج مخفي يلزق تحت المكتب",
@@ -1565,7 +1664,12 @@
    "sellEstimate": {
     "low": 500,
     "high": 650
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 458.14,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013393552147": {
    "titleAr": "رف تنظيم أدوات تنظيف الحوض",
@@ -1591,7 +1695,12 @@
    "sellEstimate": {
     "low": 1200,
     "high": 1600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 800.68,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010529970810": {
    "titleAr": "منظّم بيض بطبقتين بتدوير تلقائي",
@@ -1617,7 +1726,11 @@
    "sellEstimate": {
     "low": 1400,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 872.14,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007010551154": {
    "titleAr": "حبل نط ستانلس قابل للتعديل",
@@ -1643,7 +1756,12 @@
    "sellEstimate": {
     "low": 500,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 499.08,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006995164472": {
    "titleAr": "عجلة تمرين البطن",
@@ -1669,7 +1787,12 @@
    "sellEstimate": {
     "low": 850,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 637.73,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005012011239063": {
    "titleAr": "مشاية تجميع رمل القطط",
@@ -1695,7 +1818,12 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 340.13,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006904487637": {
    "titleAr": "ميكروسكوب جيب للأطفال 60-200x",
@@ -1721,7 +1849,11 @@
    "sellEstimate": {
     "low": 1300,
     "high": 1700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 616.01,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009054841101": {
    "titleAr": "مشاية تابلوه مانعة للانزلاق بحامل موبايل",
@@ -1747,7 +1879,9 @@
    "sellEstimate": {
     "low": 800,
     "high": 1100
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005001657822748": {
    "titleAr": "إضاءة فيديو RGB صغيرة للكاميرا",
@@ -1773,7 +1907,11 @@
    "sellEstimate": {
     "low": 2300,
     "high": 2900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1048.35,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007170864556": {
    "titleAr": "طقم رينج لايت 26 سم مع حامل",
@@ -1799,7 +1937,11 @@
    "sellEstimate": {
     "low": 2200,
     "high": 2800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1290.05,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006783163185": {
    "titleAr": "لعبة بندول نيوتن للمكتب",
@@ -1825,7 +1967,12 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 411.42,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005012588753711": {
    "titleAr": "مريلة مطبخ مقالب بجيب مفاجأة",
@@ -1851,7 +1998,12 @@
    "sellEstimate": {
     "low": 1400,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 908.1,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010351898943": {
    "titleAr": "حامل سيشوار يلزق على الحيطة",
@@ -1877,7 +2029,11 @@
    "sellEstimate": {
     "low": 500,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 407.77,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012011041658": {
    "titleAr": "رف حمام مثلث بالشفط بدون حفر",
@@ -1903,7 +2059,11 @@
    "sellEstimate": {
     "low": 2000,
     "high": 2600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1230.7,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012977993542": {
    "titleAr": "حواف حماية لأبواب العربية",
@@ -1929,7 +2089,12 @@
    "sellEstimate": {
     "low": 450,
     "high": 600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 458.14,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005011587298316": {
    "titleAr": "علبة نظارة للسيارة",
@@ -1955,7 +2120,11 @@
    "sellEstimate": {
     "low": 1100,
     "high": 1500
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 509.14,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005013255577592": {
    "titleAr": "طقم أستيك مقاومة 5 مستويات",
@@ -1981,7 +2150,11 @@
    "sellEstimate": {
     "low": 550,
     "high": 750
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 515.37,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006861723706": {
    "titleAr": "لمبة أرضية RGB ذكية",
@@ -2007,7 +2180,11 @@
    "sellEstimate": {
     "low": 3000,
     "high": 3800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1717.85,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006996305873": {
    "titleAr": "نفق قطط قابل للطي",
@@ -2033,7 +2210,12 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 901.07,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006966266745": {
    "titleAr": "خيمة شاطئ للأطفال 2 في 1",
@@ -2059,7 +2241,11 @@
    "sellEstimate": {
     "low": 2600,
     "high": 3200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1510.49,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009054923417": {
    "titleAr": "ماوس لاسلكي صامت 2.4G",
@@ -2085,7 +2271,12 @@
    "sellEstimate": {
     "low": 350,
     "high": 450
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 371.64,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013135685503": {
    "titleAr": "فرشاة تنظيف شعر بتنظيف ذاتي",
@@ -2137,7 +2328,11 @@
    "sellEstimate": {
     "low": 800,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 457.78,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009582433499": {
    "titleAr": "قطّاعة خضار 5 في 1",
@@ -2163,7 +2358,12 @@
    "sellEstimate": {
     "low": 600,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 525.25,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007822477913": {
    "titleAr": "رف حمام ألومنيوم بدون حفر",
@@ -2189,7 +2389,11 @@
    "sellEstimate": {
     "low": 1400,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 661.85,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007820985656": {
    "titleAr": "رف حائط قابل للطي",
@@ -2215,7 +2419,12 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 405.46,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010729111986": {
    "titleAr": "مشاية شنطة السيارة مقاومة للماء",
@@ -2241,7 +2450,9 @@
    "sellEstimate": {
     "low": 550,
     "high": 750
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005007540058150": {
    "titleAr": "أسطوانة فوم للتدليك 45 سم",
@@ -2267,7 +2478,12 @@
    "sellEstimate": {
     "low": 650,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 546.34,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005011624308187": {
    "titleAr": "أكواب ترتيب وتكديس 9 قطع",
@@ -2293,7 +2509,11 @@
    "sellEstimate": {
     "low": 900,
     "high": 1200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 425.22,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007676370440": {
    "titleAr": "برج كرات متدحرجة مونتيسوري",
@@ -2319,7 +2539,12 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 408.57,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008077735056": {
    "titleAr": "معطّر سيارة على شكل دبّ طيّار",
@@ -2345,7 +2570,12 @@
    "sellEstimate": {
     "low": 2000,
     "high": 2500
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 168.46,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008660285500": {
    "titleAr": "كور سيليكون مغناطيسية للتركيز وتخفيف التوتر",
@@ -2371,7 +2601,12 @@
    "sellEstimate": {
     "low": 900,
     "high": 1200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 218.92,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008405967850": {
    "titleAr": "لعبة أكواب الترتيب المونتيسوري بالكروت",
@@ -2397,7 +2632,11 @@
    "sellEstimate": {
     "low": 550,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 783.42,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007857007898": {
    "titleAr": "لوحة رمي الكور اللاصقة للأطفال",
@@ -2423,7 +2662,12 @@
    "sellEstimate": {
     "low": 600,
     "high": 750
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 574.01,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013255381461": {
    "titleAr": "كورة جيروسكوب لتقوية الساعد والرسغ",
@@ -2475,7 +2719,12 @@
    "sellEstimate": {
     "low": 600,
     "high": 750
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 546.34,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013266092911": {
    "titleAr": "معلقة ميزان رقمية للمطبخ",
@@ -2501,7 +2750,12 @@
    "sellEstimate": {
     "low": 300,
     "high": 400
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 213.68,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007163005028": {
    "titleAr": "ماسكة سيليكون 2 في 1 للمقلاة",
@@ -2527,7 +2781,11 @@
    "sellEstimate": {
     "low": 300,
     "high": 350
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 270.36,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010572693832": {
    "titleAr": "لوح تقطيع ستانلس 304 بوجهين",
@@ -2553,7 +2811,11 @@
    "sellEstimate": {
     "low": 700,
     "high": 900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 637.82,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005013380967387": {
    "titleAr": "سدادة فراغ الكرسي للعربية",
@@ -2605,7 +2867,11 @@
    "sellEstimate": {
     "low": 350,
     "high": 450
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 430.02,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007337260144": {
    "titleAr": "حامل تابلت وكتاب قابل للتعديل",
@@ -2632,7 +2898,11 @@
     "low": 1100,
     "high": 1400
    },
-   "cat": "home"
+   "cat": "home",
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 839.04,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007635993157": {
    "titleAr": "أكّالة ومية أوتوماتيك 2 في 1 للقطط والكلاب",
@@ -2658,7 +2928,12 @@
    "sellEstimate": {
     "low": 2200,
     "high": 2600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1795.01,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005009045178637": {
    "titleAr": "بانوهات حيطة 3D لاصقة رول",
@@ -2684,7 +2959,12 @@
    "sellEstimate": {
     "low": 1500,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1814.5,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010706758523": {
    "titleAr": "مؤقّت بصري لتنظيم وقت المذاكرة",
@@ -2710,7 +2990,11 @@
    "sellEstimate": {
     "low": 1500,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 755.47,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005013158572113": {
    "titleAr": "5 كور للقطط بتتحرك لوحدها بدون بطارية",
@@ -2764,7 +3048,12 @@
    "sellEstimate": {
     "low": 1800,
     "high": 2200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 433.4,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005012986682391": {
    "titleAr": "شنطة سفر قابلة للطي",
@@ -2790,7 +3079,11 @@
    "sellEstimate": {
     "low": 850,
     "high": 1000
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 422.36,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009116401599": {
    "titleAr": "شنطة حمام شبك بحمّالة",
@@ -2816,7 +3109,11 @@
    "sellEstimate": {
     "low": 900,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 524.88,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006678178216": {
    "titleAr": "زجاجة رياضية BPA Free 560 مل",
@@ -2842,7 +3139,11 @@
    "sellEstimate": {
     "low": 900,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 466.15,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010439340502": {
    "titleAr": "لمبة قراية LED مرنة للسرير",
@@ -2868,7 +3169,11 @@
    "sellEstimate": {
     "low": 700,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 359.53,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007805561514": {
    "titleAr": "سيلفي ستيك بترايبود وريموت بلوتوث",
@@ -2894,7 +3199,11 @@
    "sellEstimate": {
     "low": 1900,
     "high": 2300
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1340.51,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009460551219": {
    "titleAr": "بخاخة زيت زجاج 2 في 1 للطبخ",
@@ -2920,7 +3229,11 @@
    "sellEstimate": {
     "low": 1200,
     "high": 1450
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 853.98,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007216513827": {
    "titleAr": "قطّاعة بيض 2 في 1 بواير ستانلس",
@@ -2946,7 +3259,11 @@
    "sellEstimate": {
     "low": 250,
     "high": 300
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 258.62,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008248086576": {
    "titleAr": "سجادة رسم بالمياه تتلون وتنشف لوحدها",
@@ -2998,7 +3315,9 @@
    "sellEstimate": {
     "low": 800,
     "high": 950
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005010376378557": {
    "titleAr": "مكنسة سيارة صغيرة 9000Pa بشحن USB",
@@ -3024,7 +3343,12 @@
    "sellEstimate": {
     "low": 1700,
     "high": 2000
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 401.09,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007987740514": {
    "titleAr": "كورة بلازما USB بإضاءة لمسية",
@@ -3050,7 +3374,11 @@
    "sellEstimate": {
     "low": 1800,
     "high": 2200
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 887.09,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006860686853": {
    "titleAr": "سلّاقة بيض 7 بيضات أوتوماتيك",
@@ -3076,7 +3404,11 @@
    "sellEstimate": {
     "low": 1600,
     "high": 1900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1022.98,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007476714536": {
    "titleAr": "أكياس سفر بتتضغط وتوفر مساحة",
@@ -3130,7 +3462,12 @@
    "sellEstimate": {
     "low": 550,
     "high": 650
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 540.29,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005009045156589": {
    "titleAr": "شنطة مكياج قطن بمقبض",
@@ -3156,7 +3493,11 @@
    "sellEstimate": {
     "low": 800,
     "high": 950
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 386.59,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005011782666674": {
    "titleAr": "شنطة أدوية وإسعافات للسفر",
@@ -3182,7 +3523,11 @@
    "sellEstimate": {
     "low": 2400,
     "high": 2900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1235.86,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006783171006": {
    "titleAr": "سلسلة أمان للعجلة والموتوسيكل",
@@ -3208,7 +3553,11 @@
    "sellEstimate": {
     "low": 1500,
     "high": 1800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 741.5,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007306587993": {
    "titleAr": "زجاجة سيليكون بتتطبق",
@@ -3234,7 +3583,11 @@
    "sellEstimate": {
     "low": 750,
     "high": 900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 355.08,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007938041673": {
    "titleAr": "بروجيكتور نجوم وقمر للغرفة",
@@ -3286,7 +3639,12 @@
    "sellEstimate": {
     "low": 950,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 698.33,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007539950655": {
    "titleAr": "فأر لعبة بيتحرك للقطط",
@@ -3312,7 +3670,11 @@
    "sellEstimate": {
     "low": 650,
     "high": 800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 303.03,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006904575506": {
    "titleAr": "بازل خشب 60 قطعة للأطفال",
@@ -3338,7 +3700,11 @@
    "sellEstimate": {
     "low": 950,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 466.78,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007822594476": {
    "titleAr": "لانش بوكس للاطفال بعلب متقسمة",
@@ -3364,7 +3730,11 @@
    "sellEstimate": {
     "low": 900,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 455.3,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007170727924": {
    "titleAr": "حامل مناديل ومطبخ متعدد الاستخدام",
@@ -3395,7 +3765,12 @@
     "rating": 4.9,
     "reviews": 1208,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 574.45,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010089245051": {
    "titleAr": "قطّاعة خضار متعددة 5 في 1",
@@ -3426,7 +3801,12 @@
     "rating": 4.9,
     "reviews": 386,
     "soldFloor": "3,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 558.26,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005009719153353": {
    "titleAr": "رف تصريف الحوض بحمّالة سفنجة",
@@ -3457,7 +3837,11 @@
     "rating": 4.9,
     "reviews": 4117,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 633.55,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009460530375": {
    "titleAr": "أكياس ضغط تفريغ الهوا 17 لتر بمنفاخ",
@@ -3488,7 +3872,11 @@
     "rating": 4.9,
     "reviews": 1478,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1056.45,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010707045108": {
    "titleAr": "وسادة كرسي عربية بدعم للرجل",
@@ -3519,7 +3907,11 @@
     "rating": 4.9,
     "reviews": 494,
     "soldFloor": "3,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1530.69,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007539844578": {
    "titleAr": "5 حلقات مقاومة للتمارين",
@@ -3550,7 +3942,11 @@
     "rating": 4.9,
     "reviews": 4979,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 476.83,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010487345574": {
    "titleAr": "لمبة مكتب قابلة للطي بثلاث درجات إضاءة",
@@ -3581,7 +3977,9 @@
     "rating": 4.9,
     "reviews": 1131,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005007168495742": {
    "titleAr": "حامل موبايل بذراع مرن طويل",
@@ -3612,7 +4010,11 @@
     "rating": 4.9,
     "reviews": 4797,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 441.95,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008660121856": {
    "titleAr": "طبق قطط بأذن طويلة ورجلين عالية",
@@ -3643,7 +4045,11 @@
     "rating": 4.9,
     "reviews": 3607,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 430.02,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007477111011": {
    "titleAr": "مكعبات بناء بلسان للاطفال",
@@ -3674,7 +4080,11 @@
     "rating": 4.9,
     "reviews": 391,
     "soldFloor": "5,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 513.68,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006966158760": {
    "titleAr": "شنطة ظهر أطفال بشكل حيوان",
@@ -3736,7 +4146,12 @@
     "rating": 4.9,
     "reviews": 640,
     "soldFloor": "5,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 868.13,
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005012655500884": {
    "titleAr": "سكيت بورد خشب للإصبع",
@@ -3767,7 +4182,11 @@
     "rating": 4.9,
     "reviews": 562,
     "soldFloor": "4,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 405.64,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012176962892": {
    "titleAr": "عربية شمسية صغيرة تعليمية",
@@ -3798,7 +4217,11 @@
     "rating": 4.9,
     "reviews": 586,
     "soldFloor": "5,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 301.69,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012986586899": {
    "titleAr": "غطاء ناقل الحركة بهودي",
@@ -3829,7 +4252,11 @@
     "rating": 4.9,
     "reviews": 2584,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 259.78,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009806903216": {
    "titleAr": "معطّر سيارة خشب كروي",
@@ -3860,7 +4287,11 @@
     "rating": 4.9,
     "reviews": 7266,
     "soldFloor": "50,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 260.58,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006966251590": {
    "titleAr": "بروجيكتور نجوم لسقف العربية",
@@ -3891,7 +4322,11 @@
     "rating": 4.9,
     "reviews": 2984,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 277.66,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009719286119": {
    "titleAr": "حبل موبايل قابل للسحب بكارابين",
@@ -3923,8 +4358,10 @@
     "reviews": 2705,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 258,
-   "priceOverrideAt": "2026-12-26"
+   "priceOverride": 338.17,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006956233010": {
    "titleAr": "مات سيليكون لاصق للموبايل",
@@ -3955,7 +4392,11 @@
     "rating": 4.6,
     "reviews": 5015,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 248.32,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006966504080": {
    "titleAr": "طابع كفوف الحيوانات بدون حبر",
@@ -3986,7 +4427,11 @@
     "rating": 4.9,
     "reviews": 5204,
     "soldFloor": "50,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 267.79,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007413274233": {
    "titleAr": "بولة سفر سيليكون للكلاب 2 في 1",
@@ -4017,7 +4462,11 @@
     "rating": 4.9,
     "reviews": 1088,
     "soldFloor": "5,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 396.56,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995257180": {
    "titleAr": "صندوق تخزين هدوم قابل للطي",
@@ -4079,7 +4528,11 @@
     "rating": 4.7,
     "reviews": 2909,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 202.64,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007805404956": {
    "titleAr": "فاتحة برطمانات قابلة للتعديل",
@@ -4110,7 +4563,11 @@
     "rating": 4.9,
     "reviews": 2415,
     "soldFloor": "10,000+"
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 452.54,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008248123260": {
    "titleAr": "لعبة متاهة مغناطيسية للأطفال",
@@ -4142,8 +4599,11 @@
     "reviews": 2657,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 590,
-   "priceOverrideAt": "2026-12-26"
+   "priceOverride": 1796.96,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006863715870": {
    "titleAr": "لعبة مطرقة تحطيم الراس",
@@ -4175,8 +4635,10 @@
     "reviews": 1371,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 421,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 421.75,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005008804408367": {
    "titleAr": "ثعبان مطبوع 3D متحرك",
@@ -4208,8 +4670,10 @@
     "reviews": 2234,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 255,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 255.05,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005013380875738": {
    "titleAr": "طقم علاقات كابات للحيطة",
@@ -4241,8 +4705,10 @@
     "reviews": 4984,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 312,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 312.28,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006982664881": {
    "titleAr": "خضاضة لبن كهربائية بدون سلك",
@@ -4307,8 +4773,10 @@
     "reviews": 4511,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 387,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 387.57,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006967525360": {
    "titleAr": "طقم تنظيف فتحات الموبايل",
@@ -4340,8 +4808,10 @@
     "reviews": 3436,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 224,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 224.45,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005013357989325": {
    "titleAr": "حامل موبايل للسرير بذراع مرن",
@@ -4373,8 +4843,10 @@
     "reviews": 5971,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 270,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 260.48,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005013255439924": {
    "titleAr": "أكياس مخلفات كلاب سميكة",
@@ -4406,8 +4878,10 @@
     "reviews": 4507,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 286,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 293.68,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005011806798322": {
    "titleAr": "فاتحة معلبات بشكل كف قطة",
@@ -4439,8 +4913,10 @@
     "reviews": 956,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 220,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 219.82,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005013266108252": {
    "titleAr": "سلة قمامة للعربية بغطا و60 كيس",
@@ -4472,8 +4948,10 @@
     "reviews": 4318,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 225,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 225.51,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005008660098989": {
    "titleAr": "رقم باركينج مغناطيسي بشكل دب",
@@ -4505,8 +4983,10 @@
     "reviews": 1269,
     "soldFloor": "5,000+"
    },
-   "priceOverride": 286,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 286.65,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006966495136": {
    "titleAr": "لعبة إكس أو خشب للأطفال",
@@ -4538,8 +5018,10 @@
     "reviews": 2304,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 261,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverride": 261.47,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005007345365223": {
    "titleAr": "مدرب تنفس بمقاومة قابلة للتعديل",
@@ -4572,7 +5054,9 @@
     "soldFloor": "10,000+"
    },
    "priceOverride": 305,
-   "priceOverrideAt": "2026-12-27"
+   "priceOverrideAt": "2026-12-27",
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005007345241318": {
    "titleAr": "فرشاة تنظيف جنوط العربية",
@@ -4604,8 +5088,10 @@
     "reviews": 6195,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 319,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 319.13,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006994948947": {
    "titleAr": "فرشاة جزمة بسائل تنظيف",
@@ -4637,8 +5123,10 @@
     "reviews": 4168,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 307,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 307.83,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005012993949355": {
    "titleAr": "طقم 6 أكياس سفر مضغوطة",
@@ -4670,8 +5158,10 @@
     "reviews": 2030,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 542,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 542.78,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005008308535849": {
    "titleAr": "لعبة خيوط مضيئة تُطلق",
@@ -4703,8 +5193,10 @@
     "reviews": 610,
     "soldFloor": "5,000+"
    },
-   "priceOverride": 291,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 291.9,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005007188863125": {
    "titleAr": "خضاضة بيض نصف أوتوماتيك",
@@ -4769,8 +5261,10 @@
     "reviews": 6522,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 417,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 418.01,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005007802183944": {
    "titleAr": "محول USB4 بزاوية 90 درجة",
@@ -4802,8 +5296,10 @@
     "reviews": 7250,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 159,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 159.29,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005012986804011": {
    "titleAr": "فرشاة إزالة شعر الحيوانات بغلاف",
@@ -4835,8 +5331,10 @@
     "reviews": 6100,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 361,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 361.94,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005012011199109": {
    "titleAr": "فرشاة استحمام للكلاب والقطط",
@@ -4901,8 +5399,10 @@
     "reviews": 713,
     "soldFloor": "5,000+"
    },
-   "priceOverride": 139,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 138.83,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005012588737829": {
    "titleAr": "تمثال باندا لديكور العربية",
@@ -4934,8 +5434,10 @@
     "reviews": 1681,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 255,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 255.33,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005012743152037": {
    "titleAr": "كتاب ألعاب بحث وتلوين للأطفال",
@@ -4967,8 +5469,10 @@
     "reviews": 2531,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 417,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 417.3,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005010348363770": {
    "titleAr": "طقم رسم هندسي بالمسطرة الدوّارة",
@@ -5000,8 +5504,10 @@
     "reviews": 481,
     "soldFloor": "4,000+"
    },
-   "priceOverride": 273,
-   "priceOverrideAt": "2026-12-28"
+   "priceOverride": 273.21,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005009582319690": {
    "titleAr": "شاحن سيارة 6 في 1 بشاشة",
@@ -5033,8 +5539,10 @@
     "reviews": 10907,
     "soldFloor": "100,000+"
    },
-   "priceOverride": 298,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 297.78,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005006061789490": {
    "titleAr": "علكة صرصور مقالب",
@@ -5066,8 +5574,10 @@
     "reviews": 249,
     "soldFloor": "1,000+"
    },
-   "priceOverride": 182,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 181.55,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005010285433707": {
    "titleAr": "حامل موبايل وتابلت قابل للطي",
@@ -5099,8 +5609,10 @@
     "reviews": 4615,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 384,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 358.47,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005013255385720": {
    "titleAr": "حبل شحن USB-C للرقبة",
@@ -5132,8 +5644,10 @@
     "reviews": 1985,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 244,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 243.76,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005008660029988": {
    "titleAr": "حاملة مناديل مبللة للحيطة",
@@ -5165,8 +5679,10 @@
     "reviews": 2768,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 534,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 534.14,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005007476351473": {
    "titleAr": "أكياس تخزين شفافة بسوستة",
@@ -5231,8 +5747,10 @@
     "reviews": 5791,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 271,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 271.35,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005010348972385": {
    "titleAr": "شريط إضاءة نيون للعربية",
@@ -5264,8 +5782,10 @@
     "reviews": 4243,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 445,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 444.97,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005007539924957": {
    "titleAr": "كليبسات تنظيم كابلات المكتب",
@@ -5297,8 +5817,10 @@
     "reviews": 3893,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 231,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 231.29,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005008612933217": {
    "titleAr": "حاملة أقلام كابوريا",
@@ -5330,8 +5852,10 @@
     "reviews": 1088,
     "soldFloor": "10,000+"
    },
-   "priceOverride": 322,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 321.99,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005009425311548": {
    "titleAr": "كورة متحركة للقطط",
@@ -5363,8 +5887,10 @@
     "reviews": 6165,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 149,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 148.8,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005010439303643": {
    "titleAr": "مساج لفك احتباس الوش",
@@ -5396,8 +5922,10 @@
     "reviews": 3071,
     "soldFloor": "50,000+"
    },
-   "priceOverride": 330,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 329.81,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   },
   "1005005883996393": {
    "titleAr": "فرشاة مساج لفروة الراس",
@@ -5429,8 +5957,10 @@
     "reviews": 1063,
     "soldFloor": "5,000+"
    },
-   "priceOverride": 201,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverride": 200.95,
+   "priceOverrideAt": "2026-12-29",
+   "available": true,
+   "recheckedAt": "2026-12-29"
   }
  }
 }
