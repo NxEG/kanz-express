@@ -73,6 +73,23 @@ for (const r of results) {
 }
 if (soft.length) console.warn(`unverified (source pushed back, not a defect): ${soft.length}\n` + soft.slice(0, 10).join('\n'));
 
+// every gallery image and its small webp thumb must exist on disk: a missing file
+// shows up as an empty square on the product page, and a lazy full-size image is what caused that before
+const fsSync = (await import('node:fs')).default;
+const missingImgs = [];
+for (const it of p) {
+  for (const g of [it.image, ...(it.gallery || [])]) {
+    if (!g || !g.startsWith('assets/img/')) continue;
+    if (!fsSync.existsSync(g)) missingImgs.push(`${it.id} missing ${g}`);
+    const th = 'assets/img/t/' + g.split('/').pop().replace(/\.[^.]+$/, '') + '.webp';
+    if (!fsSync.existsSync(th)) missingImgs.push(`${it.id} missing thumb ${th}`);
+  }
+}
+if (missingImgs.length) {
+  console.error('QUALITY GATE FAILED: missing image files\n' + missingImgs.slice(0, 20).join('\n'));
+  process.exit(1);
+}
+
 if (fail.length) {
   console.error('QUALITY GATE FAILED:\n' + fail.join('\n'));
   process.exit(1);

@@ -21,7 +21,8 @@
 <article class="pdp">
 <div class="pdp-media">
 <img class="pdp-main" src="/kanz-express/assets/img/1005008405967850-1.jpg" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة المنتج على علي إكسبريس" width="800" height="800">
-<div class="pdp-thumbs"><img src="/kanz-express/assets/img/t/1005008405967850-2.webp" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 2" width="120" height="120" loading="eager"><img src="/kanz-express/assets/img/t/1005008405967850-3.webp" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 3" width="120" height="120" loading="eager"><img src="/kanz-express/assets/img/t/1005008405967850-4.webp" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 4" width="120" height="120" loading="eager"></div>
+<div class="pdp-thumbs"><img src="/kanz-express/assets/img/t/1005008405967850-2.webp" data-full="/kanz-express/assets/img/1005008405967850-2.jpg" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 2" width="120" height="120" loading="eager" role="button" tabindex="0"><img src="/kanz-express/assets/img/t/1005008405967850-3.webp" data-full="/kanz-express/assets/img/1005008405967850-3.jpg" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 3" width="120" height="120" loading="eager" role="button" tabindex="0"><img src="/kanz-express/assets/img/t/1005008405967850-4.webp" data-full="/kanz-express/assets/img/1005008405967850-4.jpg" alt="لعبة أكواب الترتيب المونتيسوري بالكروت — صورة 4" width="120" height="120" loading="eager" role="button" tabindex="0"></div>
+<p class="pdp-hint">دوس على أى صورة تشوفها بالحجم الكامل.</p>
 </div>
 <div class="pdp-body">
 <span class="pdp-cat"><a href="/kanz-express/c/kids.html">🧩 أطفال وتعليم</a> · سكور <b>38</b>/100</span>
@@ -77,4 +78,16 @@
 <div><h4>إيه هي الصفحة دي؟</h4><p>اقتناصة يومية من منتجات علي إكسبريس بمعايير بيع صارمة ومراجعة يدوية. الأرقام (السعر، المبيعات، التقييم) مسجّلة وقت الرصد من علي إكسبريس، وسعر البيع المقترح ودرجة الفيروسية تقدير خبير مكتوب إنه تقدير.</p></div>
 <div><h4>صفحات الفئات</h4><ul><li><a href="/kanz-express/c/viral.html">فيروسي وكوميدي</a> · <a href="/kanz-express/c/innovative.html">حلول مبتكرة</a> · <a href="/kanz-express/c/home.html">تنظيم المنزل</a> · <a href="/kanz-express/c/auto.html">مستلزمات السيارة</a> · <a href="/kanz-express/c/fitness.html">رياضة ولياقة</a> · <a href="/kanz-express/c/decor.html">إضاءة وديكور</a> · <a href="/kanz-express/c/tech.html">تقنية يومية</a> · <a href="/kanz-express/c/pets.html">مستلزمات الحيوانات</a> · <a href="/kanz-express/c/kids.html">أطفال وتعليم</a> · <a href="/kanz-express/c/office.html">مكتب ومدرسة</a> · <a href="/kanz-express/c/care.html">عناية شخصية</a></li></ul></div>
 <div><h4>ملاحظات</h4><ul><li>الأسعار بتتغير يوميًا؛ السعر المعروض هو وقت الرصد.</li><li>الصفحة مش متجر ولا فيها روابط عمولة.</li><li>كل منتج متراجع يدويًا ضد فلتر الحلال.</li></ul></div>
-</div><div class="foot-bottom"><span>كنز إكسبريس — بيانات من علي إكسبريس، اختيار ومراجعة يدوية.</span></div></div></footer></body></html>
+</div><div class="foot-bottom"><span>كنز إكسبريس — بيانات من علي إكسبريس، اختيار ومراجعة يدوية.</span></div></div></footer>
+<script>
+document.querySelectorAll('.pdp-thumbs img').forEach(function (t) {
+  function show() {
+    var main = document.querySelector('.pdp-main');
+    if (!main || !t.dataset.full) return;
+    main.src = t.dataset.full;
+  }
+  t.addEventListener('click', show);
+  t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+});
+</script>
+</body></html>

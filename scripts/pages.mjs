@@ -151,7 +151,8 @@ ${HEAD_NAV}
 <article class="pdp">
 <div class="pdp-media">
 <img class="pdp-main" src="/kanz-express/${esc(p.image)}" alt="${esc(p.titleAr)} — صورة المنتج على علي إكسبريس" width="800" height="800">
-<div class="pdp-thumbs">${(p.gallery || []).filter(g => g !== p.image).map((g, i) => `<img src="/kanz-express/assets/img/t/${esc(g.split('/').pop().replace(/\.[^.]+$/, ''))}.webp" alt="${esc(p.titleAr)} — صورة ${i + 2}" width="120" height="120" loading="eager">`).join('')}</div>
+<div class="pdp-thumbs">${(p.gallery || []).filter(g => g !== p.image).map((g, i) => `<img src="/kanz-express/assets/img/t/${esc(g.split('/').pop().replace(/\.[^.]+$/, ''))}.webp" data-full="/kanz-express/${esc(g)}" alt="${esc(p.titleAr)} — صورة ${i + 2}" width="120" height="120" loading="eager" role="button" tabindex="0">`).join('')}</div>
+<p class="pdp-hint">دوس على أى صورة تشوفها بالحجم الكامل.</p>
 </div>
 <div class="pdp-body">
 <span class="pdp-cat"><a href="/kanz-express/c/${p.cat}.html">${esc(cat?.emoji || '')} ${esc(cat?.name || p.cat)}</a> · سكور <b>${p.scores.total}</b>/100</span>
@@ -203,7 +204,19 @@ ${sim.map(x => `<a class="rel-card" href="/kanz-express/p/${x.id}.html"><img src
 <section class="blk"><h2>فلتر الحلال</h2><p>${esc(p.halal || 'لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.')}</p></section>
 <p class="back"><a href="/kanz-express/c/${p.cat}.html">كل منتجات ${esc(cat?.name || p.cat)}</a> · <a href="/kanz-express/">رجوع للاقتناصة اليومية</a></p>
 </main>
-${FOOTER}</body></html>`;
+${FOOTER}
+<script>
+document.querySelectorAll('.pdp-thumbs img').forEach(function (t) {
+  function show() {
+    var main = document.querySelector('.pdp-main');
+    if (!main || !t.dataset.full) return;
+    main.src = t.dataset.full;
+  }
+  t.addEventListener('click', show);
+  t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+});
+</script>
+</body></html>`;
 }
 
 const CAT_INTRO = {

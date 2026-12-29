@@ -7,7 +7,9 @@
 .pdp-media{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:12px;box-shadow:var(--shadow-sm)}
 .pdp-main{width:100%;height:auto;border-radius:var(--r-md);display:block;aspect-ratio:1/1;object-fit:cover;background:var(--paper-2)}
 .pdp-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.pdp-thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--paper-2)}
+.pdp-thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--paper-2);cursor:zoom-in}
+.pdp-thumbs img:hover,.pdp-thumbs img:focus-visible{border-color:var(--ink);outline:none}
+.pdp-hint{font-size:12px;color:var(--muted);margin:6px 0 0}
 .pdp-cat{font-size:13px;color:var(--muted)}
 .pdp-cat a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
 .pdp-body h1{font-size:clamp(22px,3vw,34px);margin:8px 0 10px}
