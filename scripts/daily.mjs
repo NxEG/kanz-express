@@ -42,7 +42,16 @@ if (deltas.length >= 5) {
     process.exit(0);
   }
 }
+// a price read off the product page by a person/agent beats a search-listing price:
+// honour curation.priceOverride for 7 days instead of overwriting it with the harvest number
+let overrides = {};
+try { overrides = JSON.parse(await fs.readFile('data/curation.json', 'utf8')).products || {}; } catch {}
 for (const p of catalog.products) {
+  const ov = overrides[p.id];
+  if (ov && ov.priceOverride && ov.priceOverrideAt) {
+    const age = (Date.parse(now) - Date.parse(ov.priceOverrideAt)) / 86400000;
+    if (age <= 7) { p.price = Math.round(ov.priceOverride); p.verifiedAt = new Date(ov.priceOverrideAt + 'T12:00:00Z').toISOString(); p.available = ov.available !== false; continue; }
+  }
   const hit = byId.get(p.id);
   if (!hit) { missing.push(p.id); continue; }
   const changed = Math.round(hit.price) !== p.price;

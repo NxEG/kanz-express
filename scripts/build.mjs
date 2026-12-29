@@ -94,7 +94,10 @@ async function main() {
       gallery,
       url: `https://www.aliexpress.com/item/${id}.html`,
       addedAt: prev[id]?.addedAt || DAY,
-      verifiedAt: prev[id]?.verifiedAt || new Date().toISOString(),
+      // a re-check (browser read of the product page) is the newest verification there is
+      verifiedAt: c.recheckedAt ? new Date(c.recheckedAt).toISOString() : (prev[id]?.verifiedAt || new Date().toISOString()),
+      available: c.available !== false,
+      recheckedAt: c.recheckedAt || null,
       scores: p.scores,
       comparables: comps,
       retail: c.retail || null,

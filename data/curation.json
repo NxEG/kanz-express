@@ -97,7 +97,11 @@
    "sellEstimate": {
     "low": 1900,
     "high": 2500
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 449.42,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009278061695": {
    "titleAr": "مكعب نجوم ثلاثي الأبعاد لتفريغ التوتر",
@@ -123,7 +127,11 @@
    "sellEstimate": {
     "low": 650,
     "high": 850
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 420.23,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012939870038": {
    "titleAr": "لعبة التمساح اللي بيعضّ الصوابع",
@@ -149,7 +157,11 @@
    "sellEstimate": {
     "low": 550,
     "high": 750
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 543.4,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008932750769": {
    "titleAr": "بخّاخة وموزّع زيت 2 في 1",
@@ -201,7 +213,11 @@
    "sellEstimate": {
     "low": 1200,
     "high": 1600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 471.23,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006904663351": {
    "titleAr": "سلّاقة بيض كهربائية بـ7 بيضات",
@@ -227,7 +243,11 @@
    "sellEstimate": {
     "low": 1500,
     "high": 1900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1095.34,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010228874323": {
    "titleAr": "علاقة بناطيل متعددة الطبقات",
@@ -331,7 +351,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 472.47,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007540150217": {
    "titleAr": "سلة قمامة للسيارة بغطاء + 3 لفات أكياس",
@@ -487,7 +511,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 95.4,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010089228157": {
    "titleAr": "لمبة غروب الشمس للإضاءة الجوية",
@@ -544,7 +572,11 @@
    "sellEstimate": {
     "low": 2300,
     "high": 2900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1428.8,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006783113365": {
    "titleAr": "حامل تصوير بذراع شفط للسيارة",
@@ -570,7 +602,11 @@
    "sellEstimate": {
     "low": 1500,
     "high": 1900
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1032.33,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008248153317": {
    "titleAr": "محطة شحن USB بستة مخارج",
@@ -622,7 +658,11 @@
    "sellEstimate": {
     "low": 1000,
     "high": 1400
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 207,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005013266218211": {
    "titleAr": "لعبة تغذية تفاعلية للقطط 2 في 1",
@@ -674,7 +714,11 @@
    "sellEstimate": {
     "low": 300,
     "high": 450
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 369.68,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007344735747": {
    "titleAr": "لوح رسم بإضاءة 3 درجات",
@@ -960,7 +1004,11 @@
    "sellEstimate": {
     "low": 1600,
     "high": 2100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1008.93,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005010242196069": {
    "titleAr": "حامل موبايل للسفر والطيران",
@@ -986,7 +1034,11 @@
    "sellEstimate": {
     "low": 450,
     "high": 650
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 535.39,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005011654082041": {
    "titleAr": "بَاد خربشة للقطط يحمي الكنب",
@@ -1012,7 +1064,11 @@
    "sellEstimate": {
     "low": 800,
     "high": 1100
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 651.52,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007344771659": {
    "titleAr": "لعبة الضفدع النطّاط للتوازن",
@@ -1090,7 +1146,11 @@
    "sellEstimate": {
     "low": 1200,
     "high": 1600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 584.96,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005012993837869": {
    "titleAr": "منظّم شنطة السيارة القابل للطي",
@@ -1116,7 +1176,11 @@
    "sellEstimate": {
     "low": 1000,
     "high": 1400
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 713.37,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009116552279": {
    "titleAr": "سلّة شبك قابلة للطي للألعاب والغسيل",
@@ -1142,7 +1206,11 @@
    "sellEstimate": {
     "low": 500,
     "high": 700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 481.82,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005013266160086": {
    "titleAr": "رف تصفية ستانلس قابل للف والتطبيق",
@@ -1168,7 +1236,11 @@
    "sellEstimate": {
     "low": 1000,
     "high": 1350
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 629.01,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005009234545399": {
    "titleAr": "حامل فرش أسنان باللزق بدون مسامير",
@@ -1194,7 +1266,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 367.54,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007476910337": {
    "titleAr": "فرشاة إزالة ضباب الزجاج بذراع طويل",
@@ -1246,7 +1322,11 @@
    "sellEstimate": {
     "low": 1300,
     "high": 1700
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 630.08,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006995272203": {
    "titleAr": "مشاية يوغا مانعة للانزلاق",
@@ -1272,7 +1352,11 @@
    "sellEstimate": {
     "low": 950,
     "high": 1300
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 695.22,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005006904753022": {
    "titleAr": "ساعة حائط بدون إطار — لاصقة",
@@ -1298,7 +1382,11 @@
    "sellEstimate": {
     "low": 400,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 391.75,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008144855522": {
    "titleAr": "ستاند لابتوب قابل للطي",
@@ -1324,7 +1412,9 @@
    "sellEstimate": {
     "low": 1200,
     "high": 1600
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005010155238697": {
    "titleAr": "بَاد تدفيق ذاتي للحيوانات",
@@ -1376,7 +1466,11 @@
    "sellEstimate": {
     "low": 950,
     "high": 1300
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 711.5,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005008108618534": {
    "titleAr": "ستاند تصوير علوي بذراع 1.44 متر",
@@ -1402,7 +1496,11 @@
    "sellEstimate": {
     "low": 3000,
     "high": 3800
-   }
+   },
+   "available": true,
+   "recheckedAt": "2026-12-29",
+   "priceOverride": 1446.57,
+   "priceOverrideAt": "2026-12-29"
   },
   "1005007306638591": {
    "titleAr": "سلّة غسيل شبكية قابلة للطي",
