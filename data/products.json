@@ -752,7 +752,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008144855522.html",
    "addedAt": "2026-12-18",
-   "verifiedAt": "2026-12-18T08:50:58.624Z",
+   "verifiedAt": "2026-12-29T12:00:00.000Z",
    "scores": {
     "demand": 66,
     "value": 60,
@@ -785,7 +785,8 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005008144855522-1.webp",
    "available": false,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-29",
+   "lastPriceAt": "2026-12-18"
   },
   {
    "id": "1005008660285500",

@@ -39,7 +39,13 @@ for (const line of lines) {
   let r; try { r = JSON.parse(line); } catch { continue; }
   const p = byId.get(r.id);
   if (!p) continue;
-  if (r.noLonger) { p.available = false; p.recheckedAt = r.checkedAt || checkedAt; continue; }
+  if (r.noLonger) {
+    p.available = false;
+    p.lastPriceAt = (p.verifiedAt || '').slice(0, 10) || null;   // when the price was actually last read
+    p.verifiedAt = new Date((r.checkedAt || checkedAt) + 'T12:00:00Z').toISOString();
+    p.recheckedAt = r.checkedAt || checkedAt;
+    continue;
+  }
   if (r.price == null || !(r.price > 0)) continue;
   p.available = true;
   p.price = Math.round(r.price);

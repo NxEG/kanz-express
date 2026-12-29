@@ -159,7 +159,7 @@ ${HEAD_NAV}
 <h1>${esc(p.titleAr)}</h1>
 <p class="pdp-lede">${esc(lede(p))}</p>
 <p class="pdp-desc">${esc(p.desc)}</p>
-${p.updatedAt ? `<p class="updated">آخر تحديث لبيانات الصفحة: ${stamp(p.updatedAt)}</p>` : ''}${p.available === false ? `<p class="warn"><b>المنتج ده مش متاح على علي إكسبريس دلوقتي.</b> آخر سعر مرصود ${money(p.price)} جنيه بتاريخ ${dateStr}، وممكن يرجع تاني أو يكون اتباع. شوف البدائل تحت.</p>` : ''}
+${p.updatedAt ? `<p class="updated">آخر تحديث لبيانات الصفحة: ${stamp(p.updatedAt)}</p>` : ''}${p.available === false ? `<p class="warn"><b>المنتج ده مش متاح على علي إكسبريس دلوقتي.</b> آخر سعر مرصود ${money(p.price)} جنيه بتاريخ ${p.lastPriceAt || dateStr}، وممكن يرجع تاني أو يكون اتباع. شوف البدائل تحت.</p>` : ''}
 <div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">السعر بتاريخ ${dateStr} — العملة جنيه مصري (EGP)</span></div>
 <a class="btn btn-primary" href="${esc(p.url)}" target="_blank" rel="noopener nofollow">افتح المنتج على علي إكسبريس</a>
 <p class="fine">آخر تحقق من السعر: ${esc((p.verifiedAt || '').slice(0, 10))} · ${p.freeShip ? 'شحن مجاني' : 'الشحن حسب البائع'} · ${p.choice ? 'علي إكسبريس Choice' : 'بائع عادي'}</p>
