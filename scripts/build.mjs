@@ -120,6 +120,13 @@ async function main() {
     const safe = stamp && stamp > DAY ? DAY : stamp;
     if (safe) prod.updatedAt = safe; else delete prod.updatedAt;
   }
+  // every product must belong to a real category page, otherwise pages.mjs dies later
+  const known = new Set(curation.categories.map(c => c.id));
+  const orphans = products.filter(p => !known.has(p.cat));
+  if (orphans.length) {
+    console.error(`[build] FAIL: ${orphans.length} product(s) in an unknown category: ${[...new Set(orphans.map(p => p.cat))].join(', ')} - add the category to data/curation.json first`);
+    process.exit(1);
+  }
   products.sort((a, b) => b.scores.total - a.scores.total);
   const cats = curation.categories.map(c => ({ ...c, count: products.filter(p => p.cat === c.id).length }));
   const days = [...new Set(products.map(p => p.addedAt))].sort().reverse();

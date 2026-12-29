@@ -161,8 +161,15 @@ async function main() {
   for (const { q, cat } of queue.slice(retryOnly ? 0 : failing.length)) {
     for (let page = 1; page <= pages; page++) jobs.push({ q, cat, page });
   }
-  const CONC = 6;
-  const worker = async () => { while (jobs.length) await take(jobs.shift()); };
+  // a burst of parallel requests gets the tail of the list blocked; two at a time with a pause
+  // keeps every query in the run instead of losing the last five every day
+  const CONC = 2;
+  const worker = async () => {
+    while (jobs.length) {
+      await take(jobs.shift());
+      await new Promise(r => setTimeout(r, 900));
+    }
+  };
   await Promise.all(Array.from({ length: CONC }, worker));
 
   // 3. record which queries failed, and for how many days running

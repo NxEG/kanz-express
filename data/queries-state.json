@@ -40,33 +40,38 @@
   "days": []
  },
  "home fitness equipment": {
-  "failCount": 1,
+  "failCount": 2,
   "days": [
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29-retry"
   ]
  },
  "kids educational toy": {
-  "failCount": 1,
+  "failCount": 2,
   "days": [
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29-retry"
   ]
  },
  "cleaning tool brush": {
-  "failCount": 1,
+  "failCount": 2,
   "days": [
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29-retry"
   ]
  },
  "camping outdoor gear": {
-  "failCount": 1,
+  "failCount": 2,
   "days": [
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29-retry"
   ]
  },
  "cable organizer": {
-  "failCount": 1,
+  "failCount": 2,
   "days": [
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29-retry"
   ]
  }
 }
