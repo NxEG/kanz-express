@@ -101,7 +101,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 449.42,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005009278061695": {
    "titleAr": "مكعب نجوم ثلاثي الأبعاد لتفريغ التوتر",
@@ -161,7 +162,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 543.4,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008932750769": {
    "titleAr": "بخّاخة وموزّع زيت 2 في 1",
@@ -247,7 +249,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 1095.34,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010228874323": {
    "titleAr": "علاقة بناطيل متعددة الطبقات",
@@ -515,7 +518,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 95.4,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005010089228157": {
    "titleAr": "لمبة غروب الشمس للإضاءة الجوية",
@@ -662,7 +666,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 207,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013266218211": {
    "titleAr": "لعبة تغذية تفاعلية للقطط 2 في 1",
@@ -718,7 +723,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 369.68,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007344735747": {
    "titleAr": "لوح رسم بإضاءة 3 درجات",
@@ -1038,7 +1044,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 535.39,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005011654082041": {
    "titleAr": "بَاد خربشة للقطط يحمي الكنب",
@@ -1180,7 +1187,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 713.37,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005009116552279": {
    "titleAr": "سلّة شبك قابلة للطي للألعاب والغسيل",
@@ -1210,7 +1218,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 481.82,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005013266160086": {
    "titleAr": "رف تصفية ستانلس قابل للف والتطبيق",
@@ -1270,7 +1279,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 367.54,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005007476910337": {
    "titleAr": "فرشاة إزالة ضباب الزجاج بذراع طويل",
@@ -1356,7 +1366,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 695.22,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005006904753022": {
    "titleAr": "ساعة حائط بدون إطار — لاصقة",
@@ -1386,7 +1397,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 391.75,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008144855522": {
    "titleAr": "ستاند لابتوب قابل للطي",
@@ -1470,7 +1482,8 @@
    "available": true,
    "recheckedAt": "2026-12-29",
    "priceOverride": 711.5,
-   "priceOverrideAt": "2026-12-29"
+   "priceOverrideAt": "2026-12-29",
+   "recheckConfirmBy": "2026-12-30"
   },
   "1005008108618534": {
    "titleAr": "ستاند تصوير علوي بذراع 1.44 متر",
@@ -2723,7 +2736,9 @@
    "sellEstimate": {
     "low": 500,
     "high": 600
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005011717805580": {
    "titleAr": "سجادة صيد متحركة للقطط",
@@ -3087,7 +3102,9 @@
    "sellEstimate": {
     "low": 450,
     "high": 550
-   }
+   },
+   "available": false,
+   "recheckedAt": "2026-12-29"
   },
   "1005009414721195": {
    "titleAr": "صندوق تخزين جوخ للعربية",
