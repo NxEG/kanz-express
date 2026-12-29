@@ -173,7 +173,9 @@ async function main() {
   await Promise.all(Array.from({ length: CONC }, worker));
 
   // 3. record which queries failed, and for how many days running
-  const today = day;
+  // a retry run is labelled "<date>-retry" in argv; the failure count must be in DAYS, so a retry
+  // on the same calendar date must not count as a second day (that would fake a 3-day block after 2 runs)
+  const today = day.slice(0, 10);
   const failedNow = [];
   const attempted = new Set([...perQuery.keys()]);
   for (const { q } of QUERIES) {
