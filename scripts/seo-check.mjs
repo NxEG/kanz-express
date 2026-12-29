@@ -104,6 +104,12 @@ while (queue.length) {
 }
 for (const f of files) if (!reach.has(f)) fail.push(`${f}: orphan (not linked from anywhere crawlable)`);
 
+// every category page must be linked straight from the home page's HTML, not only reachable through other pages
+const homeHrefs = [...home.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+for (const c of cats) {
+  if (!homeHrefs.some(h => localTarget('index.html', h) === `c/${c.id}.html`)) fail.push(`c/${c.id}.html: not linked from the home page HTML`);
+}
+
 // sitemap coverage
 const sm = await read('sitemap.xml');
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
