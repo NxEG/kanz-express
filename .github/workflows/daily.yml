@@ -24,9 +24,9 @@ jobs:
       - name: Refresh catalog + queue candidates
         run: node scripts/daily.mjs "$(date -u +%F)"
       - name: Build static product + category pages
-        run: node scripts/pages.mjs
+        run: BUILD_DAY="$(date -u +%F)" node scripts/pages.mjs "$(date -u +%F)"
       - name: SEO gate
-        run: node scripts/seo-check.mjs
+        run: BUILD_DAY="$(date -u +%F)" node scripts/seo-check.mjs
       - name: Quality gate
         run: node scripts/validate.mjs
       - name: Commit

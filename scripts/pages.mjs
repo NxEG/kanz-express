@@ -117,6 +117,14 @@ function page(p, title, desc) {
   const marginLow = Math.round((1 - p.price / se.low) * 100);
   const marginHigh = Math.round((1 - p.price / se.high) * 100);
   const listPrice = p.listPrice && p.listPrice > p.price ? p.listPrice : (p.disc ? Math.round(p.price / (1 - p.disc / 100)) : null);
+  
+// a price older than 3 days is not shown as if it were current: the page says when it was read
+const BUILD_DAY = process.argv[2] || new Date().toISOString().slice(0, 10);
+function priceAgeDays(p) {
+  const d = (p.verifiedAt || '').slice(0, 10);
+  if (!d) return 999;
+  return Math.floor((Date.parse(BUILD_DAY) - Date.parse(d)) / 86400000);
+}
   const dateStr = stamp(p.verifiedAt);
   const tags = (p.tags || []).join('، ');
   const jsonld = {
@@ -161,6 +169,7 @@ ${HEAD_NAV}
 <p class="pdp-desc">${esc(p.desc)}</p>
 ${p.updatedAt ? `<p class="updated">آخر تحديث لبيانات الصفحة: ${stamp(p.updatedAt)}</p>` : ''}${p.available === false ? `<p class="warn"><b>المنتج ده مش متاح على علي إكسبريس دلوقتي.</b> آخر سعر مرصود ${money(p.price)} جنيه بتاريخ ${p.lastPriceAt || dateStr}، وممكن يرجع تاني أو يكون اتباع. شوف البدائل تحت.</p>` : ''}
 <div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">السعر بتاريخ ${dateStr} — العملة جنيه مصري (EGP)</span></div>
+${priceAgeDays(p) > 3 ? `<p class="stale-price">آخر رصد للسعر: ${dateStr} — السعر ممكن يكون اتغير من ساعتها.</p>` : ''}
 <a class="btn btn-primary" href="${esc(p.url)}" target="_blank" rel="noopener nofollow">افتح المنتج على علي إكسبريس</a>
 <p class="fine">آخر تحقق من السعر: ${esc((p.verifiedAt || '').slice(0, 10))} · ${p.freeShip ? 'شحن مجاني' : 'الشحن حسب البائع'} · ${p.choice ? 'علي إكسبريس Choice' : 'بائع عادي'}</p>
 </div></article>

@@ -104,6 +104,19 @@ while (queue.length) {
 }
 for (const f of files) if (!reach.has(f)) fail.push(`${f}: orphan (not linked from anywhere crawlable)`);
 
+// no page may show an old price as if it were current: older than 3 days needs the explicit line
+const BUILD_DAY = process.env.BUILD_DAY || new Date().toISOString().slice(0, 10);
+const stalePages = [];
+for (const p of P) {
+  const d = (p.verifiedAt || '').slice(0, 10);
+  const age = d ? Math.floor((Date.parse(BUILD_DAY) - Date.parse(d)) / 86400000) : 999;
+  if (age <= 3) continue;
+  const h = html[`p/${p.id}.html`] || '';
+  if (!h.includes('stale-price')) fail.push(`p/${p.id}.html: price ${d} is ${age} days old and the page does not say so (missing stale-price line)`);
+  else stalePages.push(p.id);
+}
+note.push(`stale-price line on ${stalePages.length} page(s)`);
+
 // every category page must be linked straight from the home page's HTML, not only reachable through other pages
 const homeHrefs = [...home.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
 for (const c of cats) {
