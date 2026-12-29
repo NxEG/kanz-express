@@ -151,7 +151,7 @@ ${HEAD_NAV}
 <article class="pdp">
 <div class="pdp-media">
 <img class="pdp-main" src="/kanz-express/${esc(p.image)}" alt="${esc(p.titleAr)} — صورة المنتج على علي إكسبريس" width="800" height="800">
-<div class="pdp-thumbs">${(p.gallery || []).filter(g => g !== p.image).map((g, i) => `<img src="/kanz-express/${esc(g)}" alt="${esc(p.titleAr)} — صورة ${i + 2}" width="120" height="120" loading="lazy">`).join('')}</div>
+<div class="pdp-thumbs">${(p.gallery || []).filter(g => g !== p.image).map((g, i) => `<img src="/kanz-express/assets/img/t/${esc(g.split('/').pop().replace(/\.[^.]+$/, ''))}.webp" alt="${esc(p.titleAr)} — صورة ${i + 2}" width="120" height="120" loading="eager">`).join('')}</div>
 </div>
 <div class="pdp-body">
 <span class="pdp-cat"><a href="/kanz-express/c/${p.cat}.html">${esc(cat?.emoji || '')} ${esc(cat?.name || p.cat)}</a> · سكور <b>${p.scores.total}</b>/100</span>
