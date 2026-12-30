@@ -1,8 +1,8 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-29T08:40:27.719Z",
-  "day": "2026-12-29",
+  "updatedAt": "2026-12-30T09:25:10.878Z",
+  "day": "2026-12-30",
   "currency": "EGP",
   "source": "AliExpress",
   "poolSize": 9690,
@@ -16,7 +16,7 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 15
+   "count": 16
   },
   {
    "id": "innovative",
@@ -30,7 +30,7 @@
    "name": "تنظيم المنزل",
    "emoji": "🏠",
    "desc": "منتجات بتوفر مساحة ووقت. جمهورها نساء البيت والعروسة الجديدة، وتكرار الشراء عالي.",
-   "count": 30
+   "count": 32
   },
   {
    "id": "auto",
@@ -44,7 +44,7 @@
    "name": "رياضة ولياقة",
    "emoji": "🏋️",
    "desc": "طلب مستمر طول السنة، وذروته في يناير ورمضان. فيديو التمرين بيبيع نفسه.",
-   "count": 15
+   "count": 16
   },
   {
    "id": "decor",
@@ -58,7 +58,7 @@
    "name": "تقنية يومية",
    "emoji": "🔌",
    "desc": "أدوات صغيرة بتُستخدم كل يوم. العميل بيدفع مقابل حل مشكلة متكررة.",
-   "count": 20
+   "count": 21
   },
   {
    "id": "pets",
@@ -79,14 +79,14 @@
    "name": "مكتب ومدرسة",
    "emoji": "🗂️",
    "desc": "أدوات بتنظّم المكتب وتريّح الشغل والدراسة. جمهورها الموظف والطالب، وقرار الشراء سريع ورخيص.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "care",
    "name": "عناية شخصية",
    "emoji": "🧴",
    "desc": "أدوات عناية بالوش والشعر والجسم. سوق كبير في مصر، والطلب بيرتفع قبل المناسبات.",
-   "count": 2
+   "count": 3
   }
  ],
  "days": [
@@ -151,7 +151,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005009278061695.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 57,
     "value": 50,
@@ -184,7 +184,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005009278061695-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007540128142",
@@ -386,7 +386,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006678178216.html",
    "addedAt": "2026-12-23",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 86,
     "value": 65,
@@ -412,7 +412,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005006678178216-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005009054923417",
@@ -541,7 +541,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005010706758523.html",
    "addedAt": "2026-12-23",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 72,
     "value": 50,
@@ -567,7 +567,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005010706758523-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005010242196069",
@@ -698,7 +698,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005011782666674.html",
    "addedAt": "2026-12-24",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 75,
     "value": 50,
@@ -716,7 +716,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005011782666674-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005008144855522",
@@ -1769,7 +1769,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005009116552279.html",
    "addedAt": "2026-12-18",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 70,
     "value": 82,
@@ -1802,8 +1802,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005009116552279-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005013266160086",
@@ -2789,6 +2788,66 @@
    "recheckedAt": "2026-12-29"
   },
   {
+   "id": "1005013194999986",
+   "cat": "care",
+   "catMedian": 0,
+   "titleAr": "جهاز مساج للرقبة 6 أنماط",
+   "titleEn": "6 Modes Neck Massager Portable Smart Electric Rechargeable Body Shoulder Massage Patch Set",
+   "hook": "مساج للرقبة في البيت",
+   "desc": "جهاز مساج كهربائي بيتلزق على الرقبة أو الكتف، بست أنماط وشدات مختلفة، بيتشحن بالـUSB، لتخفيف شد العضلات بعد يوم شغل طويل.",
+   "why": [
+    "288 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 2,000 مبيعة و566 جنيه.",
+    "وجع الرقبة شكوى يومية عند اللي بيشتغلوا على لابتوب."
+   ],
+   "sellIdea": "يتباع 1,150–1,350 جنيه.",
+   "videoIdea": "فيديو: تركيبه على الرقبة وتغيير النمط.",
+   "risks": [
+    "جهاز كهربائي: لازم يتباع بتعليمات أمان واضحة.",
+    "ممنوع ادعاء علاج طبي: استخدم كلمة تخفيف بس."
+   ],
+   "tags": [
+    "عناية",
+    "صحة",
+    "مساج"
+   ],
+   "type": "innovative",
+   "price": 566,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 2000,
+   "soldFloor": "2,000+",
+   "rating": 4.9,
+   "reviews": 288,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005013194999986-1.jpg",
+   "gallery": [
+    "assets/img/1005013194999986-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013194999986-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013194999986.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 1150,
+    "high": 1350
+   },
+   "scores": {
+    "total": 61
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 566,
+   "priceOverrideAt": "2026-12-30"
+  },
+  {
    "id": "1005006783113365",
    "cat": "tech",
    "catMedian": 485,
@@ -3071,7 +3130,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005012588753711.html",
    "addedAt": "2026-12-20",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 32,
     "value": 60,
@@ -3103,9 +3162,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005012588753711-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005011717805580",
@@ -3154,7 +3212,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005011717805580.html",
    "addedAt": "2026-12-23",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 60,
     "value": 50,
@@ -3186,9 +3244,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005011717805580-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005006860686853",
@@ -3811,7 +3868,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006904753022.html",
    "addedAt": "2026-12-18",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 72,
     "value": 91,
@@ -3844,8 +3901,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005006904753022-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007345221749",
@@ -3893,7 +3949,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007345221749.html",
    "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 62,
     "value": 82,
@@ -3925,9 +3981,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005007345221749-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007306593908",
@@ -4226,7 +4281,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007635993157.html",
    "addedAt": "2026-12-22",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 48,
     "value": 59,
@@ -4243,9 +4298,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005007635993157-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005006904575506",
@@ -4613,7 +4667,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013266022200.html",
    "addedAt": "2026-12-21",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 69,
     "value": 69,
@@ -4646,7 +4700,7 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005013266022200-1.webp",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005009582433499",
@@ -5304,6 +5358,66 @@
    "cardImage": "assets/img/t/1005013380875738-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005010279757904",
+   "cat": "office",
+   "catMedian": 0,
+   "titleAr": "حاملة أقلام دوّارة للمكتب",
+   "titleEn": "قطعة واحدة، حامل أقلام دوار بزاوية 360 درجة، تصميم لطيف، سعة كبيرة، صندوق تخزين متعدد الاس",
+   "hook": "المكتب بيتلم في لفة",
+   "desc": "حاملة أقلام بتلف 360 درجة بعدة أقسام، بتشيل الأقلام والمساطر والمقص في مكان واحد، وبتحط كل حاجة قدام إيدك بلفة واحدة.",
+   "why": [
+    "397 تقييم و4.8★ — من صفحة المنتج.",
+    "أكثر من 3,000 مبيعة و721 جنيه.",
+    "مكتب البيت والمذاكرة: كل حد عنده كركبة أقلام محتاجها."
+   ],
+   "sellIdea": "يتباع 1,450–1,700 جنيه.",
+   "videoIdea": "فيديو: المكتب المكركب واللفة الواحدة.",
+   "risks": [
+    "القاعدة لازم تكون على سطح مستوي.",
+    "الأقسام مش لكل أحجام الأدوات."
+   ],
+   "tags": [
+    "مكتب",
+    "تنظيم",
+    "دراسة"
+   ],
+   "type": "value",
+   "price": 721,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 3000,
+   "soldFloor": "3,000+",
+   "rating": 4.8,
+   "reviews": 397,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005010279757904-1.jpg",
+   "gallery": [
+    "assets/img/1005010279757904-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005010279757904-1.webp",
+   "url": "https://www.aliexpress.com/item/1005010279757904.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 1450,
+    "high": 1700
+   },
+   "scores": {
+    "total": 56
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 721,
+   "priceOverrideAt": "2026-12-30"
   },
   {
    "id": "1005007857204088",
@@ -6143,6 +6257,126 @@
    "recheckedAt": "2026-12-29"
   },
   {
+   "id": "1005006967519359",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "رولّة إزالة الوبر من الهدوم",
+   "titleEn": "1pc Portable Mini Lint Rollers Carpet Hair Remover Brush For Sweater Wool Coat Clothes Bru",
+   "hook": "الهدوم بترجع جديدة في ثانية",
+   "desc": "رولّة صغيرة بشريط لاصق بتشيل الوبر والشعر من الكنزة والكوتشي والكنبة، بحجم يدخل الشنطة، بتنضّف من غير ما تشيل الهدوم وتغسلها.",
+   "why": [
+    "4,121 تقييم و4.9★ — الأرقام من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و298 جنيه.",
+    "استخدام أسبوعي لكل بيت فيه كنبات أو حيوان: بيتشترى تاني."
+   ],
+   "sellIdea": "يتباع 650–800 جنيه.",
+   "videoIdea": "فيديو: كنزة مليانة وبر ونصها التاني نضيف.",
+   "risks": [
+    "الشريط بيخلص: بيع معاه رول شريط زيادة.",
+    "مش بيشيل الوبر المتلبد القديم."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيف",
+    "ملابس"
+   ],
+   "type": "value",
+   "price": 298,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 4121,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005006967519359-1.jpg",
+   "gallery": [
+    "assets/img/1005006967519359-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006967519359-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006967519359.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 650,
+    "high": 800
+   },
+   "scores": {
+    "total": 55
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 298,
+   "priceOverrideAt": "2026-12-30"
+  },
+  {
+   "id": "1005007344853621",
+   "cat": "viral",
+   "catMedian": 0,
+   "titleAr": "سكيت بورد صباع خشب",
+   "titleEn": "Puzzle Toy Finger Skateboard Maple Wood Fingerboard Hobbies Novelty Anti Stress Sensory To",
+   "hook": "سكيت بورد بحجم صباعك",
+   "desc": "سكيت بورد خشبي صغير بعجل بيلف، لعبة مهارات للصباع، بتتحط على المكتب أو تتشال في الجيب، وبتتعلّم عليها حركات.",
+   "why": [
+    "723 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و287 جنيه.",
+    "لعبة مهارة بتتصوّر في فيديو قصير: محتوى جاهز."
+   ],
+   "sellIdea": "يتباع 600–750 جنيه.",
+   "videoIdea": "فيديو: حركة على الصباع من أول محاولة.",
+   "risks": [
+    "صغيرة جدًا: مش للأطفال تحت 3 سنين.",
+    "العجل بيعلق مع التراب."
+   ],
+   "tags": [
+    "ألعاب",
+    "مكتب",
+    "مهارات"
+   ],
+   "type": "viral",
+   "price": 287,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 723,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005007344853621-1.jpg",
+   "gallery": [
+    "assets/img/1005007344853621-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007344853621-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007344853621.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 600,
+    "high": 750
+   },
+   "scores": {
+    "total": 55
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 287,
+   "priceOverrideAt": "2026-12-30"
+  },
+  {
    "id": "1005006904551476",
    "cat": "decor",
    "catMedian": 327,
@@ -6887,6 +7121,66 @@
    "recheckedAt": "2026-12-29"
   },
   {
+   "id": "1005009874159979",
+   "cat": "office",
+   "catMedian": 0,
+   "titleAr": "منظّم مكتب 5 أقسام بمقبض",
+   "titleEn": "سلة تخزين بلاستيكية بخمسة أقسام مع مقبض، منظم مكتب محمول للأقلام والأدوات المكتبية، بألوان",
+   "hook": "كل الأدوات في سلة واحدة",
+   "desc": "سلة بلاستيك بخمسة أقسام ومقبض، بتشيل الأقلام والمقص والمشابك في مكتب أو درج، وبتتنقل من مكان لمكان بإيد واحدة.",
+   "why": [
+    "220 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 3,000 مبيعة و1,227 جنيه.",
+    "حل لتكديس أدوات المكتب في البيت والمدرسة."
+   ],
+   "sellIdea": "يتباع 2,200–2,600 جنيه.",
+   "videoIdea": "فيديو: الدرج المكركب وبعده.",
+   "risks": [
+    "حجمها كبير: اكتب المقاسات.",
+    "البلاستيك بيتخدش مع الوقت."
+   ],
+   "tags": [
+    "مكتب",
+    "تنظيم",
+    "دراسة"
+   ],
+   "type": "value",
+   "price": 1227,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 3000,
+   "soldFloor": "3,000+",
+   "rating": 4.9,
+   "reviews": 220,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005009874159979-1.jpg",
+   "gallery": [
+    "assets/img/1005009874159979-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005009874159979-1.webp",
+   "url": "https://www.aliexpress.com/item/1005009874159979.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 2200,
+    "high": 2600
+   },
+   "scores": {
+    "total": 54
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 1227,
+   "priceOverrideAt": "2026-12-30"
+  },
+  {
    "id": "1005006861978045",
    "cat": "kids",
    "catMedian": 589,
@@ -7275,6 +7569,126 @@
    "cardImage": "assets/img/t/1005010707045108-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005012993963343",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "منظّم مكياج دوّار 5 أقسام",
+   "titleEn": "360° Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-",
+   "hook": "كل حاجة بتلف لحد إيدك",
+   "desc": "منظّم بلاستيك بخمسة أقسام بيلف 360 درجة، بيشيل الفرش والأقلام والكريمات على تسريحة واحدة، وبيوفر مساحة على التسريحة.",
+   "why": [
+    "6,206 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و684 جنيه.",
+    "هدية تسريحة جاهزة: بيتشترى للعرايس والأعياد."
+   ],
+   "sellIdea": "يتباع 1,400–1,650 جنيه.",
+   "videoIdea": "فيديو: التسريحة المكركبة وبعد الترتيب.",
+   "risks": [
+    "البلاستيك خفيف: اكتب إنه للاستخدام الثابت.",
+    "الأقسام مش لكل أحجام الفرش."
+   ],
+   "tags": [
+    "تجميل",
+    "تنظيم",
+    "تسريحة"
+   ],
+   "type": "value",
+   "price": 684,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 6206,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005012993963343-1.jpg",
+   "gallery": [
+    "assets/img/1005012993963343-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012993963343-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012993963343.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 1400,
+    "high": 1650
+   },
+   "scores": {
+    "total": 53
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 684,
+   "priceOverrideAt": "2026-12-30"
+  },
+  {
+   "id": "1005010332393432",
+   "cat": "tech",
+   "catMedian": 0,
+   "titleAr": "حامل موبايل بشكل أرنب",
+   "titleEn": "Cute Cartoon Bunny Phone Holder Adjustable Lazy Desktop Mobile Phone Stand Universal Smart",
+   "hook": "موبايل على المكتب بشكل أرنب",
+   "desc": "حامل موبايل بذراع قابلة للسحب وقاعدة بتلزق أو تتثبت على المكتب، بشكل أرنب، بيرفع الموبايل لمستوى النظر للمشاهدة أو المكالمات.",
+   "why": [
+    "5,514 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و364 جنيه.",
+    "شكل لطيف بيتصوّر: بيتباع كهدية صغيرة للطلبة."
+   ],
+   "sellIdea": "يتباع 800–950 جنيه.",
+   "videoIdea": "فيديو: سحب الذراع ووضع الموبايل بزاوية.",
+   "risks": [
+    "الذراع بيتلخلخل مع الموبايلات التقيلة.",
+    "اللاصق بيضعف على الخشب الدهني."
+   ],
+   "tags": [
+    "مكتب",
+    "موبايل",
+    "هدايا"
+   ],
+   "type": "value",
+   "price": 364,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 5514,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005010332393432-1.jpg",
+   "gallery": [
+    "assets/img/1005010332393432-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005010332393432-1.webp",
+   "url": "https://www.aliexpress.com/item/1005010332393432.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 800,
+    "high": 950
+   },
+   "scores": {
+    "total": 53
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 364,
+   "priceOverrideAt": "2026-12-30"
   },
   {
    "id": "1005010228874323",
@@ -8033,7 +8447,7 @@
     "مدرسة",
     "شنط"
    ],
-   "price": 742,
+   "price": 716,
    "listPrice": 1484,
    "disc": 50,
    "currency": "EGP",
@@ -8051,7 +8465,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006966158760.html",
    "addedAt": "2026-12-25",
-   "verifiedAt": "2026-12-25T09:22:46.022Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 49,
     "value": 50,
@@ -8075,7 +8489,9 @@
     "high": 1900
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005006966158760-1.webp"
+   "cardImage": "assets/img/t/1005006966158760-1.webp",
+   "available": true,
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005006995257180",
@@ -8114,9 +8530,9 @@
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 48512,
+   "sold": "48413",
    "rating": 4.9,
-   "reviews": 3000,
+   "reviews": "3K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006995257180-1.jpg",
@@ -8128,7 +8544,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995257180.html",
    "addedAt": "2026-12-26",
-   "verifiedAt": "2026-12-26T09:41:00.638Z",
+   "verifiedAt": "2026-12-30T09:25:10.878Z",
    "scores": {
     "demand": 86,
     "value": 0,
@@ -8213,7 +8629,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006982664881.html",
    "addedAt": "2026-12-27",
-   "verifiedAt": "2026-12-27T09:32:12.838Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 76,
     "value": 0,
@@ -8244,7 +8660,9 @@
     "high": 900
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005006982664881-1.webp"
+   "cardImage": "assets/img/t/1005006982664881-1.webp",
+   "available": true,
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005013255439924",
@@ -9462,7 +9880,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995164472.html",
    "addedAt": "2026-12-19",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 56,
     "value": 80,
@@ -9494,9 +9912,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005006995164472-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005010439340502",
@@ -9786,9 +10203,9 @@
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 20962,
+   "sold": "21010",
    "rating": 4.9,
-   "reviews": 2000,
+   "reviews": "2K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005008932750769-1.webp",
@@ -9800,7 +10217,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008932750769.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-22T09:21:25.652Z",
+   "verifiedAt": "2026-12-30T09:25:10.878Z",
    "scores": {
     "demand": 75,
     "value": 0,
@@ -10378,7 +10795,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008248123260.html",
    "addedAt": "2026-12-26",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 78,
     "value": 0,
@@ -10411,9 +10828,8 @@
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "updatedAt": "2026-12-26",
    "cardImage": "assets/img/t/1005008248123260-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005011806798322",
@@ -10706,7 +11122,7 @@
     "حمام",
     "تنظيف"
    ],
-   "price": 405,
+   "price": 406,
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
@@ -10724,7 +11140,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005012011199109.html",
    "addedAt": "2026-12-28",
-   "verifiedAt": "2026-12-28T08:22:57.506Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 56,
     "value": 0,
@@ -10755,7 +11171,9 @@
     "high": 1000
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005012011199109-1.webp"
+   "cardImage": "assets/img/t/1005012011199109-1.webp",
+   "available": true,
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007476351473",
@@ -10808,7 +11226,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007476351473.html",
    "addedAt": "2026-12-29",
-   "verifiedAt": "2026-12-29T08:39:07.830Z",
+   "verifiedAt": "2026-12-29T12:00:00.000Z",
    "scores": {
     "demand": 66,
     "value": 21,
@@ -10839,7 +11257,68 @@
     "high": 550
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005007476351473-1.webp"
+   "cardImage": "assets/img/t/1005007476351473-1.webp",
+   "available": true
+  },
+  {
+   "id": "1005012986658635",
+   "cat": "fitness",
+   "catMedian": 0,
+   "titleAr": "أستيك مطاطي للتمرين 5 مستويات",
+   "titleEn": "Strength Heavy Duty Resistance Stretch Loop Bands for Powerlifting Workout Exercise and As",
+   "hook": "جيم كامل في جيبك",
+   "desc": "طقم أستيك مقاومة بخمس شدات، بيتثبت في الباب أو بيتلف على الإيد، للتمرين في البيت أو السفر بدل الأجهزة.",
+   "why": [
+    "8,776 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و347 جنيه.",
+    "رياضة البيت سوق ثابت: منتج بيتشترى مع بداية السنة."
+   ],
+   "sellIdea": "يتباع 800–950 جنيه.",
+   "videoIdea": "فيديو: 5 تمارين مختلفة بالأستيك في غرفة صغيرة.",
+   "risks": [
+    "الأستيك بيتقطع مع الاستخدام الطويل: وضّح الحذر.",
+    "الشدة المكتوبة مش دايمًا دقيقة."
+   ],
+   "tags": [
+    "رياضة",
+    "بيت",
+    "لياقة"
+   ],
+   "type": "value",
+   "price": 347,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 8776,
+   "freeShip": true,
+   "choice": false,
+   "image": "assets/img/1005012986658635-1.jpg",
+   "gallery": [
+    "assets/img/1005012986658635-1.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012986658635-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012986658635.html",
+   "addedAt": "2026-12-30",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-30",
+   "sellEstimate": {
+    "low": 800,
+    "high": 950
+   },
+   "scores": {
+    "total": 49
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصورة الرئيسية.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 347,
+   "priceOverrideAt": "2026-12-30"
   },
   {
    "id": "1005008660420186",
@@ -11135,7 +11614,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007938041673.html",
    "addedAt": "2026-12-24",
-   "verifiedAt": "2026-12-24T09:16:10.734Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 94,
     "value": 0,
@@ -11167,7 +11646,9 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "updatedAt": "2026-12-29",
-   "cardImage": "assets/img/t/1005007938041673-1.webp"
+   "cardImage": "assets/img/t/1005007938041673-1.webp",
+   "available": true,
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007539844578",
@@ -11479,7 +11960,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007345365223.html",
    "addedAt": "2026-12-27",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 66,
     "value": 21,
@@ -11513,7 +11994,7 @@
    "cardImage": "assets/img/t/1005007345365223-1.webp",
    "available": false,
    "lastPriceAt": "2026-12-27",
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005012986804011",
@@ -12636,9 +13117,9 @@
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 48406,
+   "sold": "47807",
    "rating": 4.9,
-   "reviews": 7000,
+   "reviews": "7K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005007476910337-1.webp",
@@ -12650,7 +13131,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007476910337.html",
    "addedAt": "2026-12-18",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T09:25:10.878Z",
    "scores": {
     "demand": 87,
     "value": 0,
@@ -13138,7 +13619,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007188863125.html",
    "addedAt": "2026-12-28",
-   "verifiedAt": "2026-12-28T08:22:57.506Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 73,
     "value": 7,
@@ -13169,7 +13650,9 @@
     "high": 750
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
-   "cardImage": "assets/img/t/1005007188863125-1.webp"
+   "cardImage": "assets/img/t/1005007188863125-1.webp",
+   "available": true,
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005006860856850",
@@ -14320,7 +14803,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007676370440.html",
    "addedAt": "2026-12-21",
-   "verifiedAt": "2026-12-29T12:00:00.000Z",
+   "verifiedAt": "2026-12-30T12:00:00.000Z",
    "scores": {
     "demand": 45,
     "value": 91,
@@ -14352,9 +14835,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "cardImage": "assets/img/t/1005007676370440-1.webp",
-   "recheckConfirmBy": "2026-12-30",
    "available": true,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2026-12-30"
   },
   {
    "id": "1005007802183944",
@@ -14728,9 +15210,9 @@
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 6190,
+   "sold": "6167",
    "rating": 4.9,
-   "reviews": 561,
+   "reviews": "558",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005008248086576-1.jpg",
@@ -14742,7 +15224,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005008248086576.html",
    "addedAt": "2026-12-23",
-   "verifiedAt": "2026-12-23T09:18:44.781Z",
+   "verifiedAt": "2026-12-30T09:25:10.878Z",
    "scores": {
     "demand": 59,
     "value": 2,
@@ -14805,13 +15287,13 @@
     "تمرين منزلي",
     "رخيص"
    ],
-   "price": 555,
+   "price": 556,
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 15418,
+   "sold": "15367",
    "rating": 4.9,
-   "reviews": 1000,
+   "reviews": "1K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005006863735741-1.webp",
@@ -14823,7 +15305,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006863735741.html",
    "addedAt": "2026-12-17",
-   "verifiedAt": "2026-12-22T09:21:25.652Z",
+   "verifiedAt": "2026-12-30T09:25:10.878Z",
    "scores": {
     "demand": 71,
     "value": 2,
@@ -14855,7 +15337,8 @@
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "updatedAt": "2026-12-27",
-   "cardImage": "assets/img/t/1005006863735741-1.webp"
+   "cardImage": "assets/img/t/1005006863735741-1.webp",
+   "priceChangedAt": "2026-12-30T09:25:10.878Z"
   },
   {
    "id": "1005007344771659",

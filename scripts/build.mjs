@@ -61,7 +61,8 @@ async function main() {
         url: `https://www.aliexpress.com/item/${x.q.id}.html`,
       }));
 
-    const gallery = [p.img, ...(p.gallery || []).filter(u => u && u !== p.img)].filter(Boolean).slice(0, 4);
+    // a curated image wins: some products are picked from the older pool and are not in today's feed
+    const gallery = [c.image, p.img, ...(p.gallery || []).filter(u => u && u !== p.img)].filter(Boolean).filter((u, i, a) => a.indexOf(u) === i).slice(0, 4);
     products.push({
       id,
       cat: c.cat || p.cat,
