@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "كنز إكسبريس",
-  "updatedAt": "2026-12-30T09:25:10.878Z",
+  "updatedAt": "2026-12-30T11:09:33.196Z",
   "day": "2026-12-30",
   "currency": "EGP",
   "source": "AliExpress",
@@ -8544,7 +8544,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005006995257180.html",
    "addedAt": "2026-12-26",
-   "verifiedAt": "2026-12-30T09:25:10.878Z",
+   "verifiedAt": "2026-12-30T11:09:33.196Z",
    "scores": {
     "demand": 86,
     "value": 0,
@@ -11960,7 +11960,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005007345365223.html",
    "addedAt": "2026-12-27",
-   "verifiedAt": "2026-12-30T12:00:00.000Z",
+   "verifiedAt": "2026-12-27T12:00:00.000Z",
    "scores": {
     "demand": 66,
     "value": 21,
@@ -15125,13 +15125,13 @@
     "عناية",
     "رخيص"
    ],
-   "price": 357,
+   "price": 391,
    "listPrice": null,
    "disc": 0,
    "currency": "EGP",
-   "sold": 48995,
+   "sold": "48917",
    "rating": 4.9,
-   "reviews": 5000,
+   "reviews": "5K+",
    "freeShip": true,
    "choice": false,
    "image": "assets/img/1005013135685503-1.webp",
@@ -15143,7 +15143,7 @@
    ],
    "url": "https://www.aliexpress.com/item/1005013135685503.html",
    "addedAt": "2026-12-21",
-   "verifiedAt": "2026-12-21T08:29:46.883Z",
+   "verifiedAt": "2026-12-30T11:09:33.196Z",
    "scores": {
     "demand": 87,
     "value": 0,
@@ -15170,12 +15170,13 @@
    ],
    "retail": null,
    "sellEstimate": {
-    "low": 571,
-    "high": 771
+    "low": 626,
+    "high": 845
    },
    "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — مراجعة يدوية على العنوان والصور.",
    "updatedAt": "2026-12-29",
-   "cardImage": "assets/img/t/1005013135685503-1.webp"
+   "cardImage": "assets/img/t/1005013135685503-1.webp",
+   "priceChangedAt": "2026-12-30T11:09:33.196Z"
   },
   {
    "id": "1005008248086576",
