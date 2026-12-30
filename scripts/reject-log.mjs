@@ -34,7 +34,8 @@ if (manualIdx > -1) {
 } else {
   let raw;
   try { raw = JSON.parse(await fs.readFile(`data/raw/${day}.json`, 'utf8')); } catch { console.error(`no harvest for ${day}`); process.exit(0); }
-  const items = raw.items.filter(p => p.titleEn && Number(p.price) > 0 && !p.ad);
+  // the harvest does not always carry an English title; the search title is English anyway, so fall back to it
+  const items = raw.items.map(p => ({ ...p, titleEn: p.titleEn || p.title || '' })).filter(p => p.titleEn && Number(p.price) > 0 && !p.ad);
   for (const p of items) {
     const t = (p.titleEn + ' ' + (p.title || '')).toLowerCase();
     const h = HALAL_BLOCK.find(w => t.includes(w));
