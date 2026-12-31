@@ -16,28 +16,28 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 16
+   "count": 18
   },
   {
    "id": "innovative",
    "name": "حلول مبتكرة",
    "emoji": "💡",
    "desc": "مشكلة يومية صغيرة وحل خارج الصندوق. أقوى نوع للفيديو التوضيحي قبل/بعد.",
-   "count": 27
+   "count": 28
   },
   {
    "id": "home",
    "name": "تنظيم المنزل",
    "emoji": "🏠",
    "desc": "منتجات بتوفر مساحة ووقت. جمهورها نساء البيت والعروسة الجديدة، وتكرار الشراء عالي.",
-   "count": 32
+   "count": 34
   },
   {
    "id": "auto",
    "name": "مستلزمات السيارة",
    "emoji": "🚗",
    "desc": "سوق ضخم في مصر والخليج، وقرار شراء سريع لأن المشكلة يومية وواضحة.",
-   "count": 22
+   "count": 23
   },
   {
    "id": "fitness",
@@ -51,21 +51,21 @@
    "name": "إضاءة وديكور",
    "emoji": "✨",
    "desc": "أعلى منتجات فيروالية بصريًا. صورة واحدة حلوة توقف السكرول.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "tech",
    "name": "تقنية يومية",
    "emoji": "🔌",
    "desc": "أدوات صغيرة بتُستخدم كل يوم. العميل بيدفع مقابل حل مشكلة متكررة.",
-   "count": 21
+   "count": 22
   },
   {
    "id": "pets",
    "name": "مستلزمات الحيوانات",
    "emoji": "🐾",
    "desc": "أصحاب الحيوانات بيصرفوا بسرعة وبحب. منافسة أقل من الموضة.",
-   "count": 20
+   "count": 22
   },
   {
    "id": "kids",
@@ -5420,6 +5420,69 @@
    "priceOverrideAt": "2026-12-30"
   },
   {
+   "id": "1005013278015026",
+   "cat": "viral",
+   "catMedian": 0,
+   "titleAr": "موتوسيكل ميني معدني 1:8",
+   "titleEn": "1:8 New Mini Alloy Bicycle Diecast Model Simulation Finger Mountain Metal Bikes ",
+   "hook": "دراجة بحجم الكف بكل تفاصيلها",
+   "desc": "موديل معدني بمقياس 1:8 لدراجة جبلية، بعجل بيلف ومقود وفرامل مفصّلة، بيتحط على المكتب أو الرف كديكور للعاشقين، ومش لعبة أطفال.",
+   "why": [
+    "126 تقييم و4.9★ — الأرقام من صفحة المنتج.",
+    "أكثر من 1,000 مبيعة و872 جنيه.",
+    "ديكور مكتب بيتصوّر: تفاصيله تبان في الفيديو القريب."
+   ],
+   "sellIdea": "يتباع 1,750–2,000 جنيه.",
+   "videoIdea": "فيديو ماكرو: العجل بيلف والتفاصيل المعدنية.",
+   "risks": [
+    "مش لعبة: قطع صغيرة وحواف معدنية.",
+    "بيتكسر لو وقع من مكان عالي."
+   ],
+   "tags": [
+    "ديكور",
+    "مكتب",
+    "هدايا"
+   ],
+   "type": "viral",
+   "price": 872,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 1000,
+   "soldFloor": "1,000+",
+   "rating": 4.9,
+   "reviews": 126,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013278015026-1.jpg",
+   "gallery": [
+    "assets/img/1005013278015026-1.jpg",
+    "assets/img/1005013278015026-2.jpg",
+    "assets/img/1005013278015026-3.jpg",
+    "assets/img/1005013278015026-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013278015026-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013278015026.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 1750,
+    "high": 2000
+   },
+   "scores": {
+    "total": 56
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 872,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
    "id": "1005007857204088",
    "cat": "auto",
    "catMedian": 419,
@@ -6377,6 +6440,69 @@
    "priceOverrideAt": "2026-12-30"
   },
   {
+   "id": "1005013040458577",
+   "cat": "tech",
+   "catMedian": 0,
+   "titleAr": "حامل موبايل مكتبي قابل للطي",
+   "titleEn": "1-Pack Portable Phone Stand – Adjustable Desktop Holder for iPhone, Smartphones ",
+   "hook": "حامل بيدخل الجيب",
+   "desc": "حامل موبايل بلاستيكي بيتطبق على شكل قوس، بيتحط على المكتب أو السرير بزوايا مختلفة، وبيتشال في الجيب أو الشنطة.",
+   "why": [
+    "3,713 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و262 جنيه.",
+    "حاجة رخيصة بتتحل كل يوم: المشاهدة والمكالمات على المكتب."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: طي الحامل وفتحه ووضع الموبايل بزاوية.",
+   "risks": [
+    "بيتحرك مع الموبايلات التقيلة.",
+    "المفصل بيلين مع كثرة الفتح والقفل."
+   ],
+   "tags": [
+    "موبايل",
+    "مكتب",
+    "تقنية"
+   ],
+   "type": "value",
+   "price": 262,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3713,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013040458577-1.jpg",
+   "gallery": [
+    "assets/img/1005013040458577-1.jpg",
+    "assets/img/1005013040458577-2.jpg",
+    "assets/img/1005013040458577-3.jpg",
+    "assets/img/1005013040458577-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013040458577-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013040458577.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 55
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 262,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
    "id": "1005006904551476",
    "cat": "decor",
    "catMedian": 327,
@@ -7179,6 +7305,69 @@
    "retail": null,
    "priceOverride": 1227,
    "priceOverrideAt": "2026-12-30"
+  },
+  {
+   "id": "1005006995283063",
+   "cat": "innovative",
+   "catMedian": 0,
+   "titleAr": "مبشرة توم بضغطة",
+   "titleEn": "Garlic Masher Mini Garlic Ginger Peeler Grinder Multifunctional Kitchen Food Pro",
+   "hook": "توم مفروم في ثانية من غير سكينة",
+   "desc": "أداة بلاستيكية بتضغط التوم أو الزنجبيل وتفرمه على الطبق مباشرة، بتوفر الوقت وتخلي الريحة على الأداة مش على الإيد.",
+   "why": [
+    "3,608 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و261 جنيه.",
+    "المطبخ المصري بيستخدم التوم كل يوم: استخدام متكرر."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: ضغطة واحدة والتوم في الطبق.",
+   "risks": [
+    "البلاستيك بيتخدش مع الوقت.",
+    "مش بيتعامل مع التوم الكبير من غير تقطيع."
+   ],
+   "tags": [
+    "مطبخ",
+    "أدوات",
+    "توفير وقت"
+   ],
+   "type": "innovative",
+   "price": 261,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3608,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005006995283063-1.jpg",
+   "gallery": [
+    "assets/img/1005006995283063-1.jpg",
+    "assets/img/1005006995283063-2.jpg",
+    "assets/img/1005006995283063-3.jpg",
+    "assets/img/1005006995283063-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006995283063-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006995283063.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 54
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 261,
+   "priceOverrideAt": "2026-12-31"
   },
   {
    "id": "1005006861978045",
@@ -9009,6 +9198,195 @@
    "recheckedAt": "2026-12-29"
   },
   {
+   "id": "1005007306624933",
+   "cat": "pets",
+   "catMedian": 0,
+   "titleAr": "طقم طبعة كفوف بدون حبر",
+   "titleEn": "Safe Non-toxic Baby Footprints Handprint No Touch Skin Inkless Ink Pads Kits for",
+   "hook": "طبعة كف كلبك على الحيطة",
+   "desc": "أوراق حساسة للضغط بتاخد طبعة كف أو إيد من غير حبر ولا بقع، للكلاب والقطط أو لطبعة إيد المولود، وبتتحط في برواز.",
+   "why": [
+    "5,248 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و264 جنيه.",
+    "ذكرى عاطفية: بيتباع كهدية وبيتصوّر في فيديو."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: الكف على الورقة والطبعة بتظهر.",
+   "risks": [
+    "النتيجة بتعتمد على ثبات الحيوان.",
+    "الورق بيخلص: بيع أوراق زيادة معاه."
+   ],
+   "tags": [
+    "حيوانات",
+    "هدايا",
+    "ذكرى"
+   ],
+   "type": "value",
+   "price": 264,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 5248,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007306624933-1.jpg",
+   "gallery": [
+    "assets/img/1005007306624933-1.jpg",
+    "assets/img/1005007306624933-2.jpg",
+    "assets/img/1005007306624933-3.jpg",
+    "assets/img/1005007306624933-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007306624933-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007306624933.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 52
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 264,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
+   "id": "1005007170003074",
+   "cat": "auto",
+   "catMedian": 0,
+   "titleAr": "سلة زبالة صغيرة للعربية",
+   "titleEn": "1pc Car Trash Can - Mini Garbage Bin and Organizer for Clean and Tidy Car Interi",
+   "hook": "العربية نضيفة من غير أكياس",
+   "desc": "سلة بلاستيك بغطاء بتتحط في الكونسول أو على الباب، بتشيل المناديل والأكياس الصغيرة وبتمنع الزبالة تتنطر في العربية.",
+   "why": [
+    "4,277 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و561 جنيه.",
+    "كل عربية محتاجة واحدة: منتج أساسي مش موسمي."
+   ],
+   "sellIdea": "يتباع 1,150–1,350 جنيه.",
+   "videoIdea": "فيديو: العربية المكركبة وبعد تركيب السلة.",
+   "risks": [
+    "المقاس مش لكل الكونسولات: اكتب المقاسات.",
+    "الغطاء ممكن ما يقفلش لو مليان."
+   ],
+   "tags": [
+    "سيارات",
+    "تنظيم",
+    "نظافة"
+   ],
+   "type": "value",
+   "price": 561,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 4277,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007170003074-1.jpg",
+   "gallery": [
+    "assets/img/1005007170003074-1.jpg",
+    "assets/img/1005007170003074-2.jpg",
+    "assets/img/1005007170003074-3.jpg",
+    "assets/img/1005007170003074-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007170003074-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007170003074.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 1150,
+    "high": 1350
+   },
+   "scores": {
+    "total": 52
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 561,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
+   "id": "1005006715977858",
+   "cat": "decor",
+   "catMedian": 0,
+   "titleAr": "إضاءة USB صغيرة للعربية",
+   "titleEn": "Car Mini USB LED Atmosphere Lights Car Interior Neon Decorative Lamp Emergency L",
+   "hook": "نور نيون جوّه العربية",
+   "desc": "لمبة USB صغيرة بتتحط في الولاعة أو مدخل USB وبتدي إضاءة ملونة للتابلوه أو الأرضية، بألوان مختلفة وبتتظبط بالضغط.",
+   "why": [
+    "1,920 تقييم و4.8★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و228 جنيه.",
+    "ديكور سيارة بيتصوّر بالليل: فيديو جاهز."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو ليلي: الإضاءة بتتفتح جوّه العربية.",
+   "risks": [
+    "الإضاءة ضعيفة: للديكور مش للقراءة.",
+    "بتسخن لو سايبة شغالة وقت طويل."
+   ],
+   "tags": [
+    "سيارات",
+    "إضاءة",
+    "ديكور"
+   ],
+   "type": "viral",
+   "price": 228,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.8,
+   "reviews": 1920,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005006715977858-1.jpg",
+   "gallery": [
+    "assets/img/1005006715977858-1.jpg",
+    "assets/img/1005006715977858-2.jpg",
+    "assets/img/1005006715977858-3.jpg",
+    "assets/img/1005006715977858-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006715977858-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006715977858.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 52
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 228,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
    "id": "1005013255559567",
    "cat": "fitness",
    "catMedian": 734,
@@ -9759,6 +10137,132 @@
    "recheckedAt": "2026-12-29"
   },
   {
+   "id": "1005010044175401",
+   "cat": "pets",
+   "catMedian": 0,
+   "titleAr": "لعبة توزيع أكل للكلاب",
+   "titleEn": "2-in-1 Interactive Dog Toy Pet Automatic Food Treat Dispenser Cartoon Duck Desig",
+   "hook": "الكلب بيلعب وهو بياكل",
+   "desc": "لعبة على شكل بطة بتطلع أكل لما الكلب يلفها أو يدفعها، بتشغل الكلب وقت طويل وبتخلي الأكل مكافأة مش طبق جاهز.",
+   "why": [
+    "664 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و915 جنيه.",
+    "الكلاب اللي لوحدها في البيت: مشكلة حقيقية لأصحابها."
+   ],
+   "sellIdea": "يتباع 1,850–2,150 جنيه.",
+   "videoIdea": "فيديو: الكلب بيلف اللعبة والأكل بيطلع.",
+   "risks": [
+    "الأكل الصغير بس هو اللي بيطلع.",
+    "البلاستيك بيتخدش مع العض."
+   ],
+   "tags": [
+    "حيوانات",
+    "ألعاب",
+    "تدريب"
+   ],
+   "type": "innovative",
+   "price": 915,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 664,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005010044175401-1.jpg",
+   "gallery": [
+    "assets/img/1005010044175401-1.jpg",
+    "assets/img/1005010044175401-2.jpg",
+    "assets/img/1005010044175401-3.jpg",
+    "assets/img/1005010044175401-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005010044175401-1.webp",
+   "url": "https://www.aliexpress.com/item/1005010044175401.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 1850,
+    "high": 2150
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 915,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
+   "id": "1005007791641620",
+   "cat": "viral",
+   "catMedian": 0,
+   "titleAr": "سيرف بورد للصباع",
+   "titleEn": "Fingers Surf Skateboard Creative Mini Air Pressure Press Cool Tech Fun Funky You",
+   "hook": "سيرف على الصباع",
+   "desc": "لوح صغير بحبل بيتلبس في الصباع، بيتحرك مع حركة الإيد كأنه على موجة، لعبة مهارة بتتصوّر في فيديو قصير.",
+   "why": [
+    "164 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 1,000 مبيعة و242 جنيه.",
+    "لعبة مهارة بتتحدى: محتوى تيك توك جاهز."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: محاولات لحد ما الحركة تظبط.",
+   "risks": [
+    "صغيرة: مش للأطفال تحت 3 سنين.",
+    "رقم المبيعات أقل من غيره: منتج ناشئ مش مثبت."
+   ],
+   "tags": [
+    "ألعاب",
+    "مهارات",
+    "ترند"
+   ],
+   "type": "viral",
+   "price": 242,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 1000,
+   "soldFloor": "1,000+",
+   "rating": 4.9,
+   "reviews": 164,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007791641620-1.jpg",
+   "gallery": [
+    "assets/img/1005007791641620-1.jpg",
+    "assets/img/1005007791641620-2.jpg",
+    "assets/img/1005007791641620-3.jpg",
+    "assets/img/1005007791641620-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007791641620-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007791641620.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 242,
+   "priceOverrideAt": "2026-12-31"
+  },
+  {
    "id": "1005012986576941",
    "cat": "fitness",
    "catMedian": 577,
@@ -10169,6 +10673,69 @@
    "cardImage": "assets/img/t/1005009425311548-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005013266104319",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "صندوق تخزين مقسّم للمكتب",
+   "titleEn": "multifunctional storage box durable large-capacity desktop storage box underwear",
+   "hook": "الدرج بقت كل حاجة باينة",
+   "desc": "صناديق بلاستيك مقسّمة بمقاسات مختلفة بتترتب جوّه الدرج، بتفصل الأقلام والشواحن والأدوات وبتخلي إيدك توصل لأي حاجة.",
+   "why": [
+    "2,878 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و625 جنيه.",
+    "ترتيب الدرج حاجة كل بيت بيعاني منها."
+   ],
+   "sellIdea": "يتباع 1,300–1,550 جنيه.",
+   "videoIdea": "فيديو: الدرج المكركب وبعده.",
+   "risks": [
+    "المقاسات لازم تتظبط على الدرج: اكتبها.",
+    "البلاستيك رقيق نسبيًا."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيم",
+    "مكتب"
+   ],
+   "type": "value",
+   "price": 625,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 2878,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013266104319-1.jpg",
+   "gallery": [
+    "assets/img/1005013266104319-1.jpg",
+    "assets/img/1005013266104319-2.jpg",
+    "assets/img/1005013266104319-3.jpg",
+    "assets/img/1005013266104319-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013266104319-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013266104319.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 1300,
+    "high": 1550
+   },
+   "scores": {
+    "total": 50
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 625,
+   "priceOverrideAt": "2026-12-31"
   },
   {
    "id": "1005008932750769",
@@ -13083,6 +13650,69 @@
    "cardImage": "assets/img/t/1005010439303643-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005009234811513",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "كيس غسيل أحذية في الغسالة",
+   "titleEn": "Fluffy Fiber 360° Surround Cleaning Shoe Washing Bag, Reusable Durable Machine-W",
+   "hook": "الكوتشي بيتغسل من غير ما يتخرب",
+   "desc": "كيس مبطن بطبقة فايبر بيحط فيه الكوتشي ويتغسل في الغسالة، بيحمي الحذاء والغسالة وبيطلع نضيف من غير فرش.",
+   "why": [
+    "4,630 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و440 جنيه.",
+    "حل لمشكلة يومية: غسيل الكوتشي بالفرش بيتعب."
+   ],
+   "sellIdea": "يتباع 950–1,150 جنيه.",
+   "videoIdea": "فيديو: الكوتشي المتوسخ قبل وبعد الغسلة.",
+   "risks": [
+    "مقاس الكوتشي لازم يدخل الكيس: اكتب المقاس.",
+    "مش لكل أنواع الغسالات."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيف",
+    "أحذية"
+   ],
+   "type": "value",
+   "price": 440,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 4630,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005009234811513-1.jpg",
+   "gallery": [
+    "assets/img/1005009234811513-1.jpg",
+    "assets/img/1005009234811513-2.jpg",
+    "assets/img/1005009234811513-3.jpg",
+    "assets/img/1005009234811513-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005009234811513-1.webp",
+   "url": "https://www.aliexpress.com/item/1005009234811513.html",
+   "addedAt": "2026-12-31",
+   "verifiedAt": "2026-12-31T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2026-12-31",
+   "sellEstimate": {
+    "low": 950,
+    "high": 1150
+   },
+   "scores": {
+    "total": 47
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 440,
+   "priceOverrideAt": "2026-12-31"
   },
   {
    "id": "1005007476910337",
