@@ -1,0 +1,31 @@
+name: stale guard
+
+# The cron is not a source of trust: measured over the fortnight to 1 Jan 2027, the daily
+# job's median start was hours late (kanz 7.3h, prayer times 8.7h, deploy check 7.5h).
+# This guard asks the output instead of the schedule - the price data is older than 24 hours -
+# and dispatches "daily-refresh" when the answer is no. It never dispatches while a run of
+# "daily-refresh" is queued or in progress, so it cannot pile runs on top of each other.
+
+on:
+  schedule:
+    - cron: '35 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: the guard's own cases
+        run: python3 scripts/stale_guard.py --selftest
+      - name: dispatch when the output is stale
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/stale_guard.py --dispatch
