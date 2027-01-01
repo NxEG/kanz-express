@@ -95,8 +95,10 @@ async function main() {
       gallery,
       url: `https://www.aliexpress.com/item/${id}.html`,
       addedAt: prev[id]?.addedAt || DAY,
-      // a re-check (browser read of the product page) is the newest verification there is
-      verifiedAt: c.recheckedAt ? new Date(c.recheckedAt).toISOString() : (prev[id]?.verifiedAt || new Date().toISOString()),
+      // a re-check (browser read of the product page) is the newest verification there is.
+      // No re-check and no earlier read means no date: the page says nothing rather than
+      // stamping the build's own clock as if a human had read the product that day.
+      verifiedAt: c.recheckedAt ? new Date(c.recheckedAt).toISOString() : (prev[id]?.verifiedAt || null),
       available: c.available !== false,
       recheckedAt: c.recheckedAt || null,
       scores: p.scores,
@@ -138,7 +140,9 @@ async function main() {
   const out = {
     meta: {
       site: 'كنز إكسبريس',
-      updatedAt: new Date().toISOString(),
+      // the newest real read in the catalogue, never the build's clock: the footer's
+      // "last updated" must move when the data moves and stay put otherwise
+      updatedAt: products.map(x => x.verifiedAt).filter(Boolean).sort().pop() || null,
       day: DAY,
       currency: 'EGP',
       source: 'AliExpress',

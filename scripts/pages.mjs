@@ -19,7 +19,17 @@ const pUrl = p => `${SITE}/p/${p.id}.html`;
 const cUrl = c => `${SITE}/c/${c.id}.html`;
 
 const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-const stamp = iso => { const d = new Date(iso || Date.now()); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+// The offer's validity runs from the last recorded read of the price (or, for a product
+// never re-read, the day it entered the catalogue). Both are facts in the data; the build's
+// clock is not one.
+function offerValidUntil(p) {
+  const base = p.verifiedAt || p.addedAt;
+  const d = base ? new Date(base) : null;
+  if (!d || isNaN(d)) return null;
+  return new Date(d.getTime() + 7 * 864e5).toISOString().slice(0, 10);
+}
+// No clock fallback: a page with no recorded read date prints no date at all.
+const stamp = iso => { if (!iso) return ''; const d = new Date(iso); if (isNaN(d)) return ''; return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 
 const CSS = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -134,7 +144,9 @@ function priceAgeDays(p) {
     brand: { '@type': 'Brand', name: (p.titleEn || '').split(' ').slice(0, 2).join(' ') || 'AliExpress' },
     offers: { '@type': 'Offer', price: String(Math.round(p.price)), priceCurrency: 'EGP',
       availability: 'https://schema.org/InStock', url: pUrl(p),
-      priceValidUntil: new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10) },
+      // Seven days from the last real read of the price, not from the build's clock: an
+      // untouched product keeps the same date, so its page's bytes do not move on every run.
+      priceValidUntil: offerValidUntil(p) },
   };
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'كنز إكسبريس', item: `${SITE}/` },
@@ -168,10 +180,10 @@ ${HEAD_NAV}
 <p class="pdp-lede">${esc(lede(p))}</p>
 <p class="pdp-desc">${esc(p.desc)}</p>
 ${p.updatedAt ? `<p class="updated">آخر تحديث لبيانات الصفحة: ${stamp(p.updatedAt)}</p>` : ''}${p.available === false ? `<p class="warn"><b>المنتج ده مش متاح على علي إكسبريس دلوقتي.</b> آخر سعر مرصود ${money(p.price)} جنيه بتاريخ ${p.lastPriceAt || dateStr}، وممكن يرجع تاني أو يكون اتباع. شوف البدائل تحت.</p>` : ''}
-<div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">السعر بتاريخ ${dateStr} — العملة جنيه مصري (EGP)</span></div>
-${priceAgeDays(p) > 3 ? `<p class="stale-price">آخر رصد للسعر: ${dateStr} — السعر ممكن يكون اتغير من ساعتها.</p>` : ''}
+<div class="pdp-price"><span class="now">${money(p.price)} ج</span>${listPrice ? `<span class="was">${money(listPrice)} ج</span><span class="off">خصم ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%</span>` : ''}<span class="cur">${dateStr ? `السعر بتاريخ ${dateStr} — ` : ''}العملة جنيه مصري (EGP)</span></div>
+${dateStr && priceAgeDays(p) > 3 ? `<p class="stale-price">آخر رصد للسعر: ${dateStr} — السعر ممكن يكون اتغير من ساعتها.</p>` : ''}${!dateStr ? `<p class="stale-price">تاريخ آخر رصد مش مسجّل للمنتج ده — راجع السعر النهائي على صفحة المنتج قبل الشراء.</p>` : ''}
 <a class="btn btn-primary" href="${esc(p.url)}" target="_blank" rel="noopener nofollow">افتح المنتج على علي إكسبريس</a>
-<p class="fine">آخر تحقق من السعر: ${esc((p.verifiedAt || '').slice(0, 10))} · ${p.freeShip ? 'شحن مجاني' : 'الشحن حسب البائع'} · ${p.choice ? 'علي إكسبريس Choice' : 'بائع عادي'}</p>
+<p class="fine">${p.verifiedAt ? `آخر تحقق من السعر: ${esc(String(p.verifiedAt).slice(0, 10))} · ` : ''}${p.freeShip ? 'شحن مجاني' : 'الشحن حسب البائع'} · ${p.choice ? 'علي إكسبريس Choice' : 'بائع عادي'}</p>
 </div></article>
 
 <section class="blk"><h2>مواصفات ${esc(p.titleAr)}</h2>
@@ -188,7 +200,7 @@ ${priceAgeDays(p) > 3 ? `<p class="stale-price">آخر رصد للسعر: ${date
 <section class="blk"><h2>السعر والتوفر</h2>
 <p>سعر المنتج على علي إكسبريس ${money(p.price)} جنيه مصري بتاريخ ${dateStr}${listPrice ? `، وده أقل من السعر قبل الخصم (${money(listPrice)} جنيه) بنسبة ${p.disc || Math.round((1 - p.price / listPrice) * 100)}%` : ''}. متوسط سعر الفئة وقت الرصد ${money(p.catMedian)} جنيه، فالفرق عن المتوسط ${p.price <= p.catMedian ? `لصالح المشتري بمقدار ${money(p.catMedian - p.price)} جنيه` : `أعلى بمقدار ${money(p.price - p.catMedian)} جنيه، وده مقبول لو المنتج أعلى جودة`}.</p>
 <p>${p.freeShip ? 'الشحن مجاني على العرض الحالي.' : 'الشحن بيتحدد حسب البائع والكمية.'} السعر بيتغير يوميًا على علي إكسبريس، والتوفر بيعتمد على البائع — راجع السعر النهائي على صفحة المنتج قبل أي قرار شراء.</p>
-<p class="fine">الأرقام دي مسجّلة وقت الرصد (${esc((p.verifiedAt || '').slice(0, 10))}) من صفحة المنتج على علي إكسبريس.</p></section>
+<p class="fine">${p.verifiedAt ? `الأرقام دي مسجّلة وقت الرصد (${esc(String(p.verifiedAt).slice(0, 10))}) من صفحة المنتج على علي إكسبريس.` : 'الأرقام دي من آخر رصد مسجّل للمنتج على علي إكسبريس.'}</p></section>
 
 <section class="blk"><h2>ليه اخترناه</h2><ul class="why">${(p.why || []).map(w => `<li>${esc(w)}</li>`).join('')}</ul></section>
 

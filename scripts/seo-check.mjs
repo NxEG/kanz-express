@@ -67,7 +67,8 @@ for (const [f, h] of Object.entries(html)) {
       const visNum = visible ? Number(visible[1].replace(/,/g, '')) : null;
       if (visNum !== null && Number(off.price) !== visNum) fail.push(`${f}: JSON-LD price ${off.price} != visible ${visNum}`);
       if (product.name !== p.titleAr) fail.push(`${f}: JSON-LD name mismatch`);
-      if (!/السعر بتاريخ \d{1,2} [\u0600-\u06FF]+ \d{4}/.test(h)) fail.push(`${f}: no price date`);
+      const hasReadDate = /السعر بتاريخ \d{1,2} [\u0600-\u06FF]+ \d{4}/.test(h);
+      if (!hasReadDate && !h.includes('تاريخ آخر رصد مش مسجّل')) fail.push(`${f}: no price date and no line saying the read date is unknown`);
     }
   }
 
@@ -109,9 +110,14 @@ const BUILD_DAY = process.env.BUILD_DAY || new Date().toISOString().slice(0, 10)
 const stalePages = [];
 for (const p of P) {
   const d = (p.verifiedAt || '').slice(0, 10);
-  const age = d ? Math.floor((Date.parse(BUILD_DAY) - Date.parse(d)) / 86400000) : 999;
-  if (age <= 3) continue;
   const h = html[`p/${p.id}.html`] || '';
+  if (!d) {
+    // no recorded read date: the page must say so instead of printing a date of its own
+    if (!h.includes('stale-price')) fail.push(`p/${p.id}.html: no recorded read date and the page does not say so`);
+    continue;
+  }
+  const age = Math.floor((Date.parse(BUILD_DAY) - Date.parse(d)) / 86400000);
+  if (age <= 3) continue;
   if (!h.includes('stale-price')) fail.push(`p/${p.id}.html: price ${d} is ${age} days old and the page does not say so (missing stale-price line)`);
   else stalePages.push(p.id);
 }
@@ -130,6 +136,29 @@ for (const f of files) if (!locs.includes(`${SITE}/${f}`)) fail.push(`${f}: not 
 if (!locs.includes(`${SITE}/`)) fail.push('sitemap missing home');
 const robots = await read('robots.txt');
 if (!robots.includes('Sitemap:')) fail.push('robots.txt has no sitemap');
+
+// A page may print a read date only when the data holds that date. The build used to fall
+// back to its own clock, so a product nobody had re-read claimed "آخر تحقق من السعر" with
+// today's date. Both directions are failures: a claim with no date behind it, and a date
+// in the data that the page silently drops.
+const AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const arDate = iso => { const d = new Date(iso); return `${d.getUTCDate()} ${AR_MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+for (const p of P) {
+  const h = html[`p/${p.id}.html`] || '';
+  const claim = (h.match(/آخر تحقق من السعر:\s*([0-9]{4}-[0-9]{2}-[0-9]{2})/) || [])[1] || null;
+  const real = p.verifiedAt ? String(p.verifiedAt).slice(0, 10) : null;
+  if (claim && !real) fail.push(`p/${p.id}.html: claims a read on ${claim} but data/products.json has no verifiedAt`);
+  else if (claim && claim !== real) fail.push(`p/${p.id}.html: claims a read on ${claim}, the data says ${real}`);
+  else if (!claim && real) fail.push(`p/${p.id}.html: data has a read date ${real} but the page prints none`);
+  // the price line carries its own date: it must be the data's date, and with no date in the
+  // data there must be no date on the page (the build used to stamp its own clock here).
+  if (!real) {
+    if (/السعر بتاريخ/.test(h)) fail.push(`p/${p.id}.html: dates the price but data/products.json has no verifiedAt`);
+  } else if (!h.includes(`السعر بتاريخ ${arDate(real)}`)) {
+    fail.push(`p/${p.id}.html: the price date is not the data's read date ${arDate(real)}`);
+  }
+}
+note.push(`read-date claims match the data on ${P.length} page(s)`);
 
 note.push(`pages ${files.length} (${P.length} products + ${cats.length} categories), sitemap ${locs.length} urls`);
 if (fail.length) { console.error('SEO GATE FAILED:\n' + fail.slice(0, 40).join('\n')); process.exit(1); }

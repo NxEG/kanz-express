@@ -207,7 +207,7 @@
         <div class="d-price">
           <span class="big">${money(p.price)} <small style="font-size:13px;font-weight:600;color:var(--muted)">جنيه</small></span>
           ${p.listPrice ? `<span class="price-old">${money(p.listPrice)} جنيه</span><span class="badge deal">خصم ${fmt(p.disc)}%</span>` : ''}
-          <span style="font-size:12px;color:var(--muted)">وقت الرصد: ${new Intl.DateTimeFormat('ar-EG-u-nu-latn', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(new Date(p.verifiedAt))}</span>
+          <span style="font-size:12px;color:var(--muted)">${p.verifiedAt ? `وقت الرصد: ${new Intl.DateTimeFormat('ar-EG-u-nu-latn', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Africa/Cairo' }).format(new Date(p.verifiedAt))}` : ''}</span>
         </div>
 
         <div class="section"><h4>المنتج في سطر</h4><p>${ESC(p.desc)}</p></div>
