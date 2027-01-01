@@ -1,21 +1,15 @@
 {
  "led decor light": {
-  "failCount": 1,
-  "days": [
-   "2026-12-31"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "desk organizer office": {
-  "failCount": 1,
-  "days": [
-   "2026-12-31"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "beauty tool massager": {
-  "failCount": 1,
-  "days": [
-   "2026-12-31"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "funny gag gift": {
   "failCount": 0,
@@ -38,35 +32,41 @@
   "days": []
  },
  "pet supplies dog cat": {
-  "failCount": 1,
-  "days": [
-   "2026-12-31"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "car accessories interior": {
-  "failCount": 1,
-  "days": [
-   "2026-12-31"
-  ]
+  "failCount": 0,
+  "days": []
  },
  "home fitness equipment": {
-  "failCount": 0,
-  "days": []
+  "failCount": 1,
+  "days": [
+   "2027-01-01"
+  ]
  },
  "kids educational toy": {
-  "failCount": 0,
-  "days": []
+  "failCount": 1,
+  "days": [
+   "2027-01-01"
+  ]
  },
  "cleaning tool brush": {
-  "failCount": 0,
-  "days": []
+  "failCount": 1,
+  "days": [
+   "2027-01-01"
+  ]
  },
  "camping outdoor gear": {
-  "failCount": 0,
-  "days": []
+  "failCount": 1,
+  "days": [
+   "2027-01-01"
+  ]
  },
  "cable organizer": {
-  "failCount": 0,
-  "days": []
+  "failCount": 1,
+  "days": [
+   "2027-01-01"
+  ]
  }
 }
