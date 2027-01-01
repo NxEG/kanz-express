@@ -216,9 +216,9 @@
     "high": 1600
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 471.23,
-   "priceOverrideAt": "2026-12-29"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 394.04,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005006904663351": {
    "titleAr": "سلّاقة بيض كهربائية بـ7 بيضات",
@@ -484,10 +484,9 @@
     "high": 1700
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 440.96,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 374.65,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005006863735741": {
    "titleAr": "حبل مقاومة بدوّاسة 4 أنابيب",
@@ -696,10 +695,9 @@
     "high": 1400
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 207,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 173.09,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005013266218211": {
    "titleAr": "لعبة تغذية تفاعلية للقطط 2 في 1",
@@ -1503,7 +1501,7 @@
     "high": 1600
    },
    "available": false,
-   "recheckedAt": "2026-12-29"
+   "recheckedAt": "2027-01-01"
   },
   "1005010155238697": {
    "titleAr": "بَاد تدفيق ذاتي للحيوانات",
@@ -1561,10 +1559,9 @@
     "high": 1300
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 711.5,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 595.18,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005008108618534": {
    "titleAr": "ستاند تصوير علوي بذراع 1.44 متر",
@@ -1592,9 +1589,9 @@
     "high": 3800
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 1446.57,
-   "priceOverrideAt": "2026-12-29"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 1308.46,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005007306638591": {
    "titleAr": "سلّة غسيل شبكية قابلة للطي",
@@ -2190,10 +2187,9 @@
     "high": 550
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 901.07,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 819.29,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005006966266745": {
    "titleAr": "خيمة شاطئ للأطفال 2 في 1",
@@ -2397,10 +2393,9 @@
     "high": 550
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 405.46,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 350.87,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005010729111986": {
    "titleAr": "مشاية شنطة السيارة مقاومة للماء",
@@ -2455,8 +2450,8 @@
     "low": 650,
     "high": 850
    },
-   "available": true,
-   "recheckedAt": "2026-12-29",
+   "available": false,
+   "recheckedAt": "2027-01-01",
    "priceOverride": 546.34,
    "priceOverrideAt": "2026-12-29",
    "recheckConfirmBy": "2026-12-30"
@@ -2547,10 +2542,9 @@
     "high": 2500
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 168.46,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 138.62,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005008660285500": {
    "titleAr": "كور سيليكون مغناطيسية للتركيز وتخفيف التوتر",
@@ -2666,7 +2660,12 @@
    "sellEstimate": {
     "low": 1300,
     "high": 1600
-   }
+   },
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 360.49,
+   "priceOverrideAt": "2027-01-01",
+   "recheckConfirmBy": "2027-01-02"
   },
   "1005010044109112": {
    "titleAr": "حبل مقاومة 6 سوستة بالدوسة",
@@ -2724,10 +2723,9 @@
     "high": 400
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 213.68,
-   "priceOverrideAt": "2026-12-29",
-   "recheckConfirmBy": "2026-12-30"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 175.81,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005007163005028": {
    "titleAr": "ماسكة سيليكون 2 في 1 للمقلاة",
@@ -2813,7 +2811,11 @@
    "sellEstimate": {
     "low": 450,
     "high": 550
-   }
+   },
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 375.13,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005007635758247": {
    "titleAr": "فرشاة تنظيف شبابيك وشعر حيوانات 2 في 1",
@@ -2991,8 +2993,10 @@
     "low": 500,
     "high": 600
    },
-   "available": false,
-   "recheckedAt": "2026-12-29"
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 207.85,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005011717805580": {
    "titleAr": "سجادة صيد متحركة للقطط",
@@ -3050,9 +3054,9 @@
     "high": 1000
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 422.36,
-   "priceOverrideAt": "2026-12-29"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 358.85,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005009116401599": {
    "titleAr": "شنطة حمام شبك بحمّالة",
@@ -3080,9 +3084,9 @@
     "high": 1100
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 524.88,
-   "priceOverrideAt": "2026-12-29"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 439.07,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005006678178216": {
    "titleAr": "زجاجة رياضية BPA Free 560 مل",
@@ -3344,9 +3348,9 @@
     "high": 2200
    },
    "available": true,
-   "recheckedAt": "2026-12-29",
-   "priceOverride": 887.09,
-   "priceOverrideAt": "2026-12-29"
+   "recheckedAt": "2027-01-01",
+   "priceOverride": 766.25,
+   "priceOverrideAt": "2027-01-01"
   },
   "1005006860686853": {
    "titleAr": "سلّاقة بيض 7 بيضات أوتوماتيك",
@@ -5028,7 +5032,7 @@
    "priceOverride": 305,
    "priceOverrideAt": "2026-12-27",
    "available": false,
-   "recheckedAt": "2026-12-30"
+   "recheckedAt": "2027-01-01"
   },
   "1005007345241318": {
    "titleAr": "فرشاة تنظيف جنوط العربية",
