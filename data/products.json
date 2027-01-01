@@ -16,21 +16,21 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 18
+   "count": 19
   },
   {
    "id": "innovative",
    "name": "حلول مبتكرة",
    "emoji": "💡",
    "desc": "مشكلة يومية صغيرة وحل خارج الصندوق. أقوى نوع للفيديو التوضيحي قبل/بعد.",
-   "count": 28
+   "count": 29
   },
   {
    "id": "home",
    "name": "تنظيم المنزل",
    "emoji": "🏠",
    "desc": "منتجات بتوفر مساحة ووقت. جمهورها نساء البيت والعروسة الجديدة، وتكرار الشراء عالي.",
-   "count": 34
+   "count": 39
   },
   {
    "id": "auto",
@@ -44,7 +44,7 @@
    "name": "رياضة ولياقة",
    "emoji": "🏋️",
    "desc": "طلب مستمر طول السنة، وذروته في يناير ورمضان. فيديو التمرين بيبيع نفسه.",
-   "count": 16
+   "count": 19
   },
   {
    "id": "decor",
@@ -58,7 +58,7 @@
    "name": "تقنية يومية",
    "emoji": "🔌",
    "desc": "أدوات صغيرة بتُستخدم كل يوم. العميل بيدفع مقابل حل مشكلة متكررة.",
-   "count": 22
+   "count": 23
   },
   {
    "id": "pets",
@@ -79,7 +79,7 @@
    "name": "مكتب ومدرسة",
    "emoji": "🗂️",
    "desc": "أدوات بتنظّم المكتب وتريّح الشغل والدراسة. جمهورها الموظف والطالب، وقرار الشراء سريع ورخيص.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "care",
@@ -4140,6 +4140,69 @@
    "recheckedAt": "2026-12-31"
   },
   {
+   "id": "1005013255237870",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "كرسي تخييم قابل للطي",
+   "titleEn": "Portable Folding Camping Stool Loadbearing Lightweight Foldable Mini Chair For O",
+   "hook": "كرسي في الشنطة",
+   "desc": "كرسي معدني بيتطبق على شكل قضيب رفيع وبيتحمل 120 كيلو، بيتفتح في ثانية، للرحلات والبحر والمخيم والشغل الميداني.",
+   "why": [
+    "3,355 تقييم و4.9★ — الأرقام من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و1,100 جنيه.",
+    "أعلى سكور في الدفعة: استخدام متكرر ووزن خفيف وسعر مقبول."
+   ],
+   "sellIdea": "يتباع 2,200–2,500 جنيه.",
+   "videoIdea": "فيديو: فتح الكرسي في ثانية وحد قاعد عليه.",
+   "risks": [
+    "المفاصل بتبوظ مع الوزن الزيادة عن 120 كيلو.",
+    "القماش بيتقطع مع الشمس لو سايبه بره."
+   ],
+   "tags": [
+    "رحلات",
+    "بحر",
+    "تخييم"
+   ],
+   "type": "value",
+   "price": 1100,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 3355,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013255237870-1.jpg",
+   "gallery": [
+    "assets/img/1005013255237870-1.jpg",
+    "assets/img/1005013255237870-2.jpg",
+    "assets/img/1005013255237870-3.jpg",
+    "assets/img/1005013255237870-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013255237870-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013255237870.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 2200,
+    "high": 2500
+   },
+   "scores": {
+    "total": 59
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 1100,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
    "id": "1005013393552147",
    "cat": "innovative",
    "catMedian": 461,
@@ -7341,6 +7404,69 @@
    "priceOverrideAt": "2026-12-31"
   },
   {
+   "id": "1005007010701071",
+   "cat": "innovative",
+   "catMedian": 0,
+   "titleAr": "مفرمة توم بكبسة",
+   "titleEn": "Garlic Press Roll Crusher Chopper Home Appliance Kitchen Gadgets Accessori New K",
+   "hook": "التوم مفروم في الكبسة",
+   "desc": "علبة بلاستيك فيها شفرات، بتحط فيها فصوص التوم وتكبس، بتطلع توم مفروم جاهز من غير سكينة ولا لوح تقطيع ولا ريحة على الإيد.",
+   "why": [
+    "3,331 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و253 جنيه.",
+    "المطبخ بيستخدم التوم كل يوم: تكرار استخدام عالي."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: فصوص توم وكبسة والتوم جاهز.",
+   "risks": [
+    "البلاستيك بيتشقق مع الكبس القوي.",
+    "مش للكميات الكبيرة."
+   ],
+   "tags": [
+    "مطبخ",
+    "أدوات",
+    "توفير وقت"
+   ],
+   "type": "innovative",
+   "price": 253,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3331,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007010701071-1.jpg",
+   "gallery": [
+    "assets/img/1005007010701071-1.jpg",
+    "assets/img/1005007010701071-2.jpg",
+    "assets/img/1005007010701071-3.jpg",
+    "assets/img/1005007010701071-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007010701071-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007010701071.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 54
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 253,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
    "id": "1005006861978045",
    "cat": "kids",
    "catMedian": 589,
@@ -7849,6 +7975,132 @@
    "retail": null,
    "priceOverride": 364,
    "priceOverrideAt": "2026-12-30"
+  },
+  {
+   "id": "1005012986634622",
+   "cat": "fitness",
+   "catMedian": 0,
+   "titleAr": "جهاز ضغط لكف اليد",
+   "titleEn": "5-60/100/150kg Grip Strength Gym Wrist Expander Hand Strengthener Adjustable Mus",
+   "hook": "قوة الكف في عدّاد",
+   "desc": "جهاز بضغط قابل للتعديل من 5 لـ100 كيلو، فيه عدّاد بيسجل عدد الكبسات، لتقوية الكف والساعد للرياضيين وأصحاب المكتب.",
+   "why": [
+    "7,497 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و428 جنيه.",
+    "الرياضة في البيت سوق ثابت، والجهاز صغير يتشال في الشنطة."
+   ],
+   "sellIdea": "يتباع 900–1,100 جنيه.",
+   "videoIdea": "فيديو: تعديل الشدة والعدّاد بيزيد.",
+   "risks": [
+    "السلك ممكن يقطع مع الشدة العالية.",
+    "العدّاد بيهنج أحيانًا — اقرا الشكاوى."
+   ],
+   "tags": [
+    "رياضة",
+    "قوة",
+    "بيت"
+   ],
+   "type": "value",
+   "price": 428,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 7497,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005012986634622-1.jpg",
+   "gallery": [
+    "assets/img/1005012986634622-1.jpg",
+    "assets/img/1005012986634622-2.jpg",
+    "assets/img/1005012986634622-3.jpg",
+    "assets/img/1005012986634622-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012986634622-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012986634622.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 900,
+    "high": 1100
+   },
+   "scores": {
+    "total": 53
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 428,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005006863844640",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "فرشاة تنظيف الأكواب الدوارة",
+   "titleEn": "Kitchen Multifunctional Rotating Cup Brush Pot Household Long Handle Cup Brush S",
+   "hook": "الكوباية نضيفة من جوّه",
+   "desc": "فرشاة بمقبض طويل وراس دوارة بتوصل لقاع الكوباية والترمس من غير ما تدخل إيدك، بتشيل بقع الشاي والقهوة.",
+   "why": [
+    "7,496 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و229 جنيه.",
+    "حاجة بسيطة بتتحل كل يوم في المطبخ."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: كوباية متبقعة وبعد الفرشاة.",
+   "risks": [
+    "الشعيرات بتلين مع الوقت.",
+    "مش للكوبايات الضيقة جدًا."
+   ],
+   "tags": [
+    "مطبخ",
+    "تنظيف",
+    "أدوات"
+   ],
+   "type": "value",
+   "price": 229,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 7496,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005006863844640-1.jpg",
+   "gallery": [
+    "assets/img/1005006863844640-1.jpg",
+    "assets/img/1005006863844640-2.jpg",
+    "assets/img/1005006863844640-3.jpg",
+    "assets/img/1005006863844640-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006863844640-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006863844640.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 53
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 229,
+   "priceOverrideAt": "2027-01-01"
   },
   {
    "id": "1005010228874323",
@@ -9359,6 +9611,69 @@
    "priceOverrideAt": "2026-12-31"
   },
   {
+   "id": "1005007805704052",
+   "cat": "office",
+   "catMedian": 0,
+   "titleAr": "حافظة ملفات 5 جيوب",
+   "titleEn": "Expanding File Folder,5 Pocket Folders for Documents,Portable Paper Organizer fo",
+   "hook": "الورق مش بيتلخبط",
+   "desc": "حافظة ملفات بلاستيك بخمسة جيوب وجيب يتوسع لـ250 ورقة، للفواتير والأوراق المهمة في المكتب أو البيت.",
+   "why": [
+    "683 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و443 جنيه.",
+    "مكتب البيت والطلبة: ترتيب الأوراق مشكلة يومية."
+   ],
+   "sellIdea": "يتباع 950–1,150 جنيه.",
+   "videoIdea": "فيديو: ورق مكركب وبيترتب في الحافظة.",
+   "risks": [
+    "الجيوب بتبوظ مع الحشو الزيادة.",
+    "المقاس A4 بس."
+   ],
+   "tags": [
+    "مكتب",
+    "تنظيم",
+    "دراسة"
+   ],
+   "type": "value",
+   "price": 443,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 683,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007805704052-1.jpg",
+   "gallery": [
+    "assets/img/1005007805704052-1.jpg",
+    "assets/img/1005007805704052-2.jpg",
+    "assets/img/1005007805704052-3.jpg",
+    "assets/img/1005007805704052-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007805704052-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007805704052.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 950,
+    "high": 1150
+   },
+   "scores": {
+    "total": 52
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 443,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
    "id": "1005013255559567",
    "cat": "fitness",
    "catMedian": 734,
@@ -10235,6 +10550,132 @@
    "priceOverrideAt": "2026-12-31"
   },
   {
+   "id": "1005012374584163",
+   "cat": "viral",
+   "catMedian": 0,
+   "titleAr": "تعبان بلاستيك متحرك 30 سم",
+   "titleEn": "30CM New 3D Printed Snake Realistic Snake Statue Movable Joint Fidget Toys Simul",
+   "hook": "تعبان بيتحرك ويلف",
+   "desc": "تعبان مطبوع 3D بمفاصل بتخليه يتلوّى ويقف، بيتحط على المكتب أو في الشنطة كمقلب، بألوان مختلفة.",
+   "why": [
+    "703 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و232 جنيه.",
+    "المقلب بيتصوّر: فيديو رد الفعل هو المنتج."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: التعبان بيتحرك على المكتب ورد فعل حد.",
+   "risks": [
+    "ممكن يخض أطفال صغيرين.",
+    "المفاصل بتفك مع اللعب الكتير."
+   ],
+   "tags": [
+    "مقالب",
+    "ألعاب",
+    "مكتب"
+   ],
+   "type": "viral",
+   "price": 232,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 703,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005012374584163-1.jpg",
+   "gallery": [
+    "assets/img/1005012374584163-1.jpg",
+    "assets/img/1005012374584163-2.jpg",
+    "assets/img/1005012374584163-3.jpg",
+    "assets/img/1005012374584163-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012374584163-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012374584163.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 232,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005006994916265",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "فرشاة زوايا الشبابيك 3 في 1",
+   "titleEn": "Window Cleaning Brush Windowsill Groove Deadend Cabinet Crevice Brush with Repla",
+   "hook": "الزاوية الضيقة بتنضف",
+   "desc": "فرشاة براس قابلة للفك بثلاث أشكال، بتوصل لزوايا الشباك ومجرى الباب والحواف الضيقة اللي الإسفنجة مش بتوصلها.",
+   "why": [
+    "3,816 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و226 جنيه.",
+    "تنظيف الشقة قبل العيد/الضيوف: موسم متكرر."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: مجرى شباك مليان تراب وبعد التنضيف.",
+   "risks": [
+    "الشعيرات بتتفرش مع الاستخدام القوي.",
+    "الراس الصغير بيتكسر لو اتضغط."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيف",
+    "أدوات"
+   ],
+   "type": "value",
+   "price": 226,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3816,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005006994916265-1.jpg",
+   "gallery": [
+    "assets/img/1005006994916265-1.jpg",
+    "assets/img/1005006994916265-2.jpg",
+    "assets/img/1005006994916265-3.jpg",
+    "assets/img/1005006994916265-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006994916265-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006994916265.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 226,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
    "id": "1005012986576941",
    "cat": "fitness",
    "catMedian": 577,
@@ -10708,6 +11149,132 @@
    "retail": null,
    "priceOverride": 625,
    "priceOverrideAt": "2026-12-31"
+  },
+  {
+   "id": "1005007344901643",
+   "cat": "fitness",
+   "catMedian": 0,
+   "titleAr": "جهاز تمرين الفك",
+   "titleEn": "U Shape Jaw Exerciser New Facial Pop N Go Mouth Jawline Face Fitness Muscle Chew",
+   "hook": "تمرين للفك في جيبك",
+   "desc": "قضمة سيليكون بتتحط بين الأسنان لتمرين عضلات الفك، بثلاث شدات، للتمرين في أي مكان من غير أجهزة.",
+   "why": [
+    "843 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و218 جنيه.",
+    "ترند تمارين الوش على السوشيال: طلب جاي من الفيديو."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: القضمة والتمرين في 30 ثانية.",
+   "risks": [
+    "ممنوع أي وعد بشكل الوش أو شد الجلد: ده تمرين مش علاج.",
+    "مش للفك اللي فيه مشكلة مفصل."
+   ],
+   "tags": [
+    "رياضة",
+    "وش",
+    "ترند"
+   ],
+   "type": "viral",
+   "price": 218,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 843,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007344901643-1.jpg",
+   "gallery": [
+    "assets/img/1005007344901643-1.jpg",
+    "assets/img/1005007344901643-2.jpg",
+    "assets/img/1005007344901643-3.jpg",
+    "assets/img/1005007344901643-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007344901643-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007344901643.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 50
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 218,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005013266132851",
+   "cat": "tech",
+   "catMedian": 0,
+   "titleAr": "مشابك كابلات لاصقة",
+   "titleEn": "iLMH Non-magnetic Strong ​Cable Clips Adjustable Cord Holder, Adhesive Under Des",
+   "hook": "الكابل في مكانه",
+   "desc": "مشابك سيليكون لاصقة بتمسك كابل الشحن والسماعة على المكتب أو الحيطة، بتشيل الكابلات من على الأرض وبتنظمها.",
+   "why": [
+    "6,029 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و207 جنيه.",
+    "سعر دخول منخفض وبيتشترى بالطقم: هامش كويس."
+   ],
+   "sellIdea": "يتباع 450–600 جنيه.",
+   "videoIdea": "فيديو: كابلات متشابكة وبعد المشابك.",
+   "risks": [
+    "اللاصق بيضعف على الحيطة المدهونة.",
+    "مقاس الكابل لازم يظبط."
+   ],
+   "tags": [
+    "تقنية",
+    "تنظيم",
+    "مكتب"
+   ],
+   "type": "value",
+   "price": 207,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 6029,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013266132851-1.jpg",
+   "gallery": [
+    "assets/img/1005013266132851-1.jpg",
+    "assets/img/1005013266132851-2.jpg",
+    "assets/img/1005013266132851-3.jpg",
+    "assets/img/1005013266132851-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013266132851-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013266132851.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 450,
+    "high": 600
+   },
+   "scores": {
+    "total": 50
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 207,
+   "priceOverrideAt": "2027-01-01"
   },
   {
    "id": "1005008932750769",
@@ -11859,6 +12426,195 @@
    "retail": null,
    "priceOverride": 347,
    "priceOverrideAt": "2026-12-30"
+  },
+  {
+   "id": "1005012986766056",
+   "cat": "fitness",
+   "catMedian": 0,
+   "titleAr": "كورة جيروسكوب لتقوية الرسغ",
+   "titleEn": "Self-Starting Wrist Gyro Ball White King-No LED Autostart Forearm Exerciser Gyro",
+   "hook": "كورة بتلف في إيدك",
+   "desc": "كورة جيروسكوب بتتشغل بحركة الإيد وبتلف بسرعة، بتقوي الرسغ والساعد، بشاشة بتقرا السرعة، للرياضيين ولاعبي التنس.",
+   "why": [
+    "2,207 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و762 جنيه.",
+    "منتج إحساسه غريب: بيتصوّر بسرعة وبيتباع للرياضيين."
+   ],
+   "sellIdea": "يتباع 1,600–1,900 جنيه.",
+   "videoIdea": "فيديو: الإيد بتلف والكورة بتزود سرعة.",
+   "risks": [
+    "صوتها عالي شوية.",
+    "محتاجة تعلم في الأول: فيديو شرح ضروري."
+   ],
+   "tags": [
+    "رياضة",
+    "قوة",
+    "تقنية"
+   ],
+   "type": "innovative",
+   "price": 762,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 2207,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005012986766056-1.jpg",
+   "gallery": [
+    "assets/img/1005012986766056-1.jpg",
+    "assets/img/1005012986766056-2.jpg",
+    "assets/img/1005012986766056-3.jpg",
+    "assets/img/1005012986766056-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012986766056-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012986766056.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 1600,
+    "high": 1900
+   },
+   "scores": {
+    "total": 49
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 762,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005012519445355",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "كروت عقد الحبال 27 عقدة",
+   "titleEn": "7PCS/SET Outdoor Knot Essentials Cards 27 Classic Knots Guide with Mini Carabine",
+   "hook": "27 عقدة في كارت",
+   "desc": "طقم كروت بلاستيك مكتوب عليها 27 عقدة أساسية برسومات، بحلقة تتحط في الشنطة، للرحلات والصيد والتخييم.",
+   "why": [
+    "2,569 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و234 جنيه.",
+    "منتج تعليمي بيتشترى هدية للكشافة والمخيمين."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: عقدة بتتعمل خطوة بخطوة من الكارت.",
+   "risks": [
+    "الطباعة صغيرة.",
+    "مش بديل عن تدريب عملي."
+   ],
+   "tags": [
+    "رحلات",
+    "تعليم",
+    "تخييم"
+   ],
+   "type": "value",
+   "price": 234,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 2569,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005012519445355-1.jpg",
+   "gallery": [
+    "assets/img/1005012519445355-1.jpg",
+    "assets/img/1005012519445355-2.jpg",
+    "assets/img/1005012519445355-3.jpg",
+    "assets/img/1005012519445355-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012519445355-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012519445355.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 49
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 234,
+   "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005012847614465",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "إسفنجة سحرية لإزالة الترسبات",
+   "titleEn": "6 PCS Glass Scale Magic Cleaning Brush, Powerful Water Scale Water Stain Remover",
+   "hook": "الزجاج بيرجع شفاف",
+   "desc": "قطع إسفنجية بتشيل ترسبات الكلس من زجاج الحمام والخلاط من غير كيماويات، بتتغسل وتترجع تستخدم تاني.",
+   "why": [
+    "3,219 تقييم و4.6★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و272 جنيه.",
+    "مشكلة ترسبات الحمام يومية في مصر: طلب متكرر."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: زجاج مليان ترسبات وبعد المسحة.",
+   "risks": [
+    "4.6 نجمة: بتتفتت مع الوقت — اكتب إنها قطعة استهلاكية.",
+    "مش بتشيل الترسبات القديمة جدًا."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيف",
+    "حمام"
+   ],
+   "type": "value",
+   "price": 272,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.6,
+   "reviews": 3219,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005012847614465-1.jpg",
+   "gallery": [
+    "assets/img/1005012847614465-1.jpg",
+    "assets/img/1005012847614465-2.jpg",
+    "assets/img/1005012847614465-3.jpg",
+    "assets/img/1005012847614465-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005012847614465-1.webp",
+   "url": "https://www.aliexpress.com/item/1005012847614465.html",
+   "addedAt": "2027-01-01",
+   "verifiedAt": "2027-01-01T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-01",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 49
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 272,
+   "priceOverrideAt": "2027-01-01"
   },
   {
    "id": "1005008660420186",
