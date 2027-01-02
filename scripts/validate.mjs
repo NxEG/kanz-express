@@ -73,6 +73,16 @@ for (const r of results) {
 }
 if (soft.length) console.warn(`unverified (source pushed back, not a defect): ${soft.length}\n` + soft.slice(0, 10).join('\n'));
 
+// the sitemap must date every page it lists: an undated URL tells Google nothing changed
+const sm = await fs.readFile('sitemap.xml', 'utf8');
+const smEntries = [...sm.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]);
+const undated = smEntries.filter(e => !/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(e));
+if (undated.length) {
+  const locs = undated.map(e => (e.match(/<loc>([^<]+)<\/loc>/) || [])[1] || '?');
+  console.error(`QUALITY GATE FAILED: ${undated.length} sitemap URL(s) without lastmod: ${locs.slice(0, 10).join(', ')}`);
+  process.exit(1);
+}
+
 // every gallery image and its small webp thumb must exist on disk: a missing file
 // shows up as an empty square on the product page, and a lazy full-size image is what caused that before
 const fsSync = (await import('node:fs')).default;

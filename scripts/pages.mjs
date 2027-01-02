@@ -345,7 +345,20 @@ const today = new Date().toISOString().slice(0, 10);
 const urls = [`${SITE}/`, ...cats.map(c => cUrl(c)), ...P.map(p => pUrl(p))];
 // lastmod only for product pages whose own data changed (data/products.json updatedAt);
 // home and category pages get no lastmod rather than a build-date stamp that says nothing.
-const lm = new Map(P.filter(p => p.updatedAt).map(p => [pUrl(p), p.updatedAt]));
+// every product page carries its own real last change: the date its price or copy was read,
+// never the build clock. A page whose data was read today says today; one read on 29 Dec says that.
+const lastModOf = p => {
+  const cands = [p.verifiedAt, p.updatedAt].filter(Boolean).map(v => String(v).slice(0, 10)).filter(v => /^\d{4}-\d{2}-\d{2}$/.test(v));
+  return cands.sort().pop() || null;
+};
+const lm = new Map(P.map(p => [pUrl(p), lastModOf(p)]).filter(([, d]) => d));
+// the home page is the day's pick: it changes every build and shows that date on itself
+lm.set(`${SITE}/`, process.argv[2] || new Date().toISOString().slice(0, 10));
+// a category page changes when the newest of its own products changes
+for (const c of cats) {
+  const newest = P.filter(p => p.cat === c.id).map(lastModOf).filter(Boolean).sort().pop();
+  if (newest) lm.set(cUrl(c), newest);
+}
 await fs.writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `<url><loc>${u}</loc>${lm.has(u) ? `<lastmod>${lm.get(u)}</lastmod>` : ''}<changefreq>${u === SITE + '/' ? 'daily' : 'weekly'}</changefreq></url>`).join('\n')}
