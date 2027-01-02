@@ -16,7 +16,7 @@
    "name": "فيروسي وكوميدي",
    "emoji": "🎯",
    "desc": "منتجات تتفرّج على نفسها. فيديو واحد قصير يخليها تنتشر، والطلب يجي لوحده.",
-   "count": 19
+   "count": 20
   },
   {
    "id": "innovative",
@@ -30,14 +30,14 @@
    "name": "تنظيم المنزل",
    "emoji": "🏠",
    "desc": "منتجات بتوفر مساحة ووقت. جمهورها نساء البيت والعروسة الجديدة، وتكرار الشراء عالي.",
-   "count": 39
+   "count": 42
   },
   {
    "id": "auto",
    "name": "مستلزمات السيارة",
    "emoji": "🚗",
    "desc": "سوق ضخم في مصر والخليج، وقرار شراء سريع لأن المشكلة يومية وواضحة.",
-   "count": 23
+   "count": 25
   },
   {
    "id": "fitness",
@@ -65,7 +65,7 @@
    "name": "مستلزمات الحيوانات",
    "emoji": "🐾",
    "desc": "أصحاب الحيوانات بيصرفوا بسرعة وبحب. منافسة أقل من الموضة.",
-   "count": 22
+   "count": 25
   },
   {
    "id": "kids",
@@ -86,7 +86,7 @@
    "name": "عناية شخصية",
    "emoji": "🧴",
    "desc": "أدوات عناية بالوش والشعر والجسم. سوق كبير في مصر، والطلب بيرتفع قبل المناسبات.",
-   "count": 3
+   "count": 6
   }
  ],
  "days": [
@@ -7470,6 +7470,69 @@
    "priceOverrideAt": "2027-01-01"
   },
   {
+   "id": "1005013135733322",
+   "cat": "care",
+   "catMedian": 0,
+   "titleAr": "فرشاة غسيل الشعر السيليكون",
+   "titleEn": "Hair Wash Brush, Silicone Scalp Massage Comb, Soft Body Massage Brush, Beauty an",
+   "hook": "فروة الراس بتتنفس",
+   "desc": "فرشاة سيليكون بشعيرات طرية بتدلّك فروة الراس وقت الشامبو، بتشيل القشرة والدهون وتحرّك الدورة من غير خدش ولا تقصف.",
+   "why": [
+    "9,952 تقييم و4.9★ — الأرقام من صفحة المنتج.",
+    "أكثر من 100,000 مبيعة و295 جنيه — أعلى مبيعات في الدفعة.",
+    "بتتباع مع الشامبو: تكرار شراء وسعر دخول منخفض."
+   ],
+   "sellIdea": "يتباع 650–800 جنيه.",
+   "videoIdea": "فيديو: الاستخدام في الحمام والرغاوي.",
+   "risks": [
+    "الشعيرات بتتكسر مع الحرارة العالية.",
+    "مش مناسبة للفروة المتهيجة جدًا — اكتب ده."
+   ],
+   "tags": [
+    "عناية",
+    "شعر",
+    "أدوات"
+   ],
+   "type": "value",
+   "price": 295,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 100000,
+   "soldFloor": "100,000+",
+   "rating": 4.9,
+   "reviews": 9952,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013135733322-1.jpg",
+   "gallery": [
+    "assets/img/1005013135733322-1.jpg",
+    "assets/img/1005013135733322-2.jpg",
+    "assets/img/1005013135733322-3.jpg",
+    "assets/img/1005013135733322-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013135733322-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013135733322.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 650,
+    "high": 800
+   },
+   "scores": {
+    "total": 54
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 295,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
    "id": "1005006861978045",
    "cat": "kids",
    "catMedian": 589,
@@ -10676,6 +10739,321 @@
    "priceOverrideAt": "2027-01-01"
   },
   {
+   "id": "1005013255479273",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "سلة غسيل شبكية بتتطبق",
+   "titleEn": "Portable Mesh Pop Up Laundry Hamper Wide Opening Breathable Collapsible Space-Sa",
+   "hook": "سلة الغسيل بتختفي",
+   "desc": "سلة غسيل شبكية بتتفتح وبتتطبق على شكل دايرة صغيرة، بتشيل الغسيل وتتهوي، وبتتشال في الدولاب لما تخلص.",
+   "why": [
+    "3,398 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و421 جنيه.",
+    "الحمامات الصغيرة في مصر: توفير مساحة حقيقي."
+   ],
+   "sellIdea": "يتباع 900–1,100 جنيه.",
+   "videoIdea": "فيديو: فتح السلة وطيّها في ثانية.",
+   "risks": [
+    "الشبكة بتتمزق لو مليانة زيادة.",
+    "مش للغسيل التقيل جدًا."
+   ],
+   "tags": [
+    "منزل",
+    "غسيل",
+    "تنظيم"
+   ],
+   "type": "value",
+   "price": 421,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3398,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013255479273-1.jpg",
+   "gallery": [
+    "assets/img/1005013255479273-1.jpg",
+    "assets/img/1005013255479273-2.jpg",
+    "assets/img/1005013255479273-3.jpg",
+    "assets/img/1005013255479273-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013255479273-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013255479273.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 900,
+    "high": 1100
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 421,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005013092440353",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "مشابك لاصقة للحيطة",
+   "titleEn": "Transparent Self Adhesive Wall Hooks Hangers Key Holder Towel Holder Bathroom Or",
+   "hook": "من غير مسامير ولا خرم",
+   "desc": "مشابك شفافة لاصقة للحيطة بحمولة مناسبة للمفاتيح والمناشف والأدوات الخفيفة، بتتشال من غير ما تخرّم الحيطة.",
+   "why": [
+    "5,591 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و218 جنيه.",
+    "بيتباع بالطقم وسعر دخول منخفض: هامش كويس."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: تركيب المشبك وتعليق المفاتيح.",
+   "risks": [
+    "اللاصق بيضعف على الحيطة المدهونة.",
+    "الحمولة أقل من المكتوب على الحيطة الخشنة."
+   ],
+   "tags": [
+    "منزل",
+    "تنظيم",
+    "أدوات"
+   ],
+   "type": "value",
+   "price": 218,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 5591,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013092440353-1.jpg",
+   "gallery": [
+    "assets/img/1005013092440353-1.jpg",
+    "assets/img/1005013092440353-2.jpg",
+    "assets/img/1005013092440353-3.jpg",
+    "assets/img/1005013092440353-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013092440353-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013092440353.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 218,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005010088941659",
+   "cat": "auto",
+   "catMedian": 0,
+   "titleAr": "حاملة نضارة للشمسية",
+   "titleEn": "Car Sun Visor Sunglasses Clip Holder Multifunction Eyeglasses Hanger Ticket Card",
+   "hook": "النضارة في مكانها",
+   "desc": "كليبس بيتثبت على الشمسية ويمسك النضارة بضغطة واحدة، بيمنع الخدش وبيسيب النضارة في متناول إيدك.",
+   "why": [
+    "6,364 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 50,000 مبيعة و239 جنيه.",
+    "حاجة رخيصة بتتحل كل يوم في العربية."
+   ],
+   "sellIdea": "يتباع 550–700 جنيه.",
+   "videoIdea": "فيديو: تركيب الكليبس ووضع النضارة.",
+   "risks": [
+    "الكليبس بيلين مع الحرارة في الصيف.",
+    "مش لكل أشكال النضارات."
+   ],
+   "tags": [
+    "سيارات",
+    "تنظيم",
+    "سفر"
+   ],
+   "type": "value",
+   "price": 239,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 50000,
+   "soldFloor": "50,000+",
+   "rating": 4.9,
+   "reviews": 6364,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005010088941659-1.jpg",
+   "gallery": [
+    "assets/img/1005010088941659-1.jpg",
+    "assets/img/1005010088941659-2.jpg",
+    "assets/img/1005010088941659-3.jpg",
+    "assets/img/1005010088941659-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005010088941659-1.webp",
+   "url": "https://www.aliexpress.com/item/1005010088941659.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 550,
+    "high": 700
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 239,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005013380851822",
+   "cat": "auto",
+   "catMedian": 0,
+   "titleAr": "بط بلاستيك لديكور العربية",
+   "titleEn": "5Pcs Cute Mini Ducks Car Interior Decoration Auto Rearview Mirror Dashboard Orna",
+   "hook": "بط صغير على التابلوه",
+   "desc": "خمس بطات بلاستيك صغيرة بتتلزق على التابلوه أو المراية، ديكور خفيف بيدي شكل مرح للعربية، وبيتصوّر بسهولة.",
+   "why": [
+    "1,459 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و201 جنيه — أرخص منتج في الدفعة.",
+    "ديكور رخيص بيتشترى بالطقم وبيتباع كهدية."
+   ],
+   "sellIdea": "يتباع 450–600 جنيه.",
+   "videoIdea": "فيديو: لزق البط على التابلوه.",
+   "risks": [
+    "اللاصق بيسيب أثر مع الشمس.",
+    "حجم صغير: مش هيبان من بعيد."
+   ],
+   "tags": [
+    "سيارات",
+    "ديكور",
+    "هدايا"
+   ],
+   "type": "viral",
+   "price": 201,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 1459,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013380851822-1.jpg",
+   "gallery": [
+    "assets/img/1005013380851822-1.jpg",
+    "assets/img/1005013380851822-2.jpg",
+    "assets/img/1005013380851822-3.jpg",
+    "assets/img/1005013380851822-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013380851822-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013380851822.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 450,
+    "high": 600
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 201,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005007223767839",
+   "cat": "viral",
+   "catMedian": 0,
+   "titleAr": "لعبة صباع مرن للأطفال",
+   "titleEn": "Children Noveltyfunny Mini Hand Creative Finger Fingertip Toys Teasing Cat Massa",
+   "hook": "صباع بيتحرك لوحده",
+   "desc": "لعبة صغيرة بتتلبس على الصباع وبتتحرك مع حركة الإيد كأنها كائن حي، للمقالب والضحك بين الأطفال والزملاء.",
+   "why": [
+    "92 تقييم و4.7★ — من صفحة المنتج.",
+    "أكثر من 900 مبيعة و229 جنيه.",
+    "رد الفعل هو الفيديو: محتوى جاهز للتصوير."
+   ],
+   "sellIdea": "يتباع 500–650 جنيه.",
+   "videoIdea": "فيديو: اللعبة على الصباع ورد الفعل.",
+   "risks": [
+    "4.7 نجمة وعدد تقييمات قليل: منتج جديد — اقرا الشكاوى.",
+    "قطعة صغيرة: مش للأطفال تحت 3 سنين."
+   ],
+   "tags": [
+    "ألعاب",
+    "مقالب",
+    "ترند"
+   ],
+   "type": "viral",
+   "price": 229,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 900,
+   "soldFloor": "900+",
+   "rating": 4.7,
+   "reviews": 92,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007223767839-1.jpg",
+   "gallery": [
+    "assets/img/1005007223767839-1.jpg",
+    "assets/img/1005007223767839-2.jpg",
+    "assets/img/1005007223767839-3.jpg",
+    "assets/img/1005007223767839-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007223767839-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007223767839.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 500,
+    "high": 650
+   },
+   "scores": {
+    "total": 51
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 229,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
    "id": "1005012986576941",
    "cat": "fitness",
    "catMedian": 577,
@@ -11275,6 +11653,132 @@
    "retail": null,
    "priceOverride": 207,
    "priceOverrideAt": "2027-01-01"
+  },
+  {
+   "id": "1005010155191971",
+   "cat": "care",
+   "catMedian": 0,
+   "titleAr": "رولّة مساج للقدم",
+   "titleEn": "Foot Massager Massage Roller Yoga Massage Ball Plantar Fascia Roller Muscle Rela",
+   "hook": "القدم بترتاح بعد يوم طويل",
+   "desc": "رولّة بلاستيك بنتوءات بتتحرك تحت القدم أو على السمانة، بتفك شد العضلات بعد الوقوف الطويل، بحجم يدخل الشنطة.",
+   "why": [
+    "4,824 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و324 جنيه.",
+    "وجع القدم شكوى يومية عند اللي بيقفوا كتير."
+   ],
+   "sellIdea": "يتباع 700–850 جنيه.",
+   "videoIdea": "فيديو: الاستخدام تحت المكتب أو بعد المشي.",
+   "risks": [
+    "النتوءات بتوجع في الأول: اكتب إنها تدريجية.",
+    "مش علاج طبي: بلاش وعود."
+   ],
+   "tags": [
+    "عناية",
+    "مساج",
+    "رياضة"
+   ],
+   "type": "value",
+   "price": 324,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 4824,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005010155191971-1.jpg",
+   "gallery": [
+    "assets/img/1005010155191971-1.jpg",
+    "assets/img/1005010155191971-2.jpg",
+    "assets/img/1005010155191971-3.jpg",
+    "assets/img/1005010155191971-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005010155191971-1.webp",
+   "url": "https://www.aliexpress.com/item/1005010155191971.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 700,
+    "high": 850
+   },
+   "scores": {
+    "total": 50
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 324,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005007168432926",
+   "cat": "pets",
+   "catMedian": 0,
+   "titleAr": "بيت قطط على شكل خيمة",
+   "titleEn": "H Tent Cave Bed for Cats Small Dogs Self-Warming Cat Tent Bed Cat Hut Comfortabl",
+   "hook": "القطة عندها أوضة",
+   "desc": "بيت مبطن على شكل خيمة بحجم متوسط، بيدفي القطة أو الكلب الصغير، بحبل وكرة معلقة للعب، وبيتحمل الغسيل.",
+   "why": [
+    "720 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 5,000 مبيعة و1,145 جنيه — أعلى سعر في الدفعة.",
+    "منتج شكله حلو في البيت: بيتصوّر وبيتباع كهدية."
+   ],
+   "sellIdea": "يتباع 2,300–2,700 جنيه.",
+   "videoIdea": "فيديو: القطة بتدخل وتنام جوّه.",
+   "risks": [
+    "الحجم مش لكل الكلاب: اكتب المقاسات.",
+    "المخدة بتتفرش مع الغسيل الكتير."
+   ],
+   "tags": [
+    "حيوانات",
+    "بيت",
+    "تدفئة"
+   ],
+   "type": "value",
+   "price": 1145,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 5000,
+   "soldFloor": "5,000+",
+   "rating": 4.9,
+   "reviews": 720,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007168432926-1.jpg",
+   "gallery": [
+    "assets/img/1005007168432926-1.jpg",
+    "assets/img/1005007168432926-2.jpg",
+    "assets/img/1005007168432926-3.jpg",
+    "assets/img/1005007168432926-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007168432926-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007168432926.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 2300,
+    "high": 2700
+   },
+   "scores": {
+    "total": 50
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 1145,
+   "priceOverrideAt": "2027-01-02"
   },
   {
    "id": "1005008932750769",
@@ -12618,6 +13122,69 @@
    "priceOverrideAt": "2027-01-01"
   },
   {
+   "id": "1005006678024780",
+   "cat": "care",
+   "catMedian": 0,
+   "titleAr": "رولّة مساج للوش بحجمين",
+   "titleEn": "Dual Size Facial Massage Kit Dual End Roller Heart Shape Gua Sha Board Skin Lift",
+   "hook": "وش مرتاح في دقيقتين",
+   "desc": "رولّة مساج بحجمين (كبيرة وصغيرة) للخدود وخط الفك، بتتحرك على الوش لفك الشد وتنشيط الدورة، من غير كهرباء.",
+   "why": [
+    "3,317 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و286 جنيه.",
+    "العناية بالوش سوق كبير وبيتباع كهدية."
+   ],
+   "sellIdea": "يتباع 600–750 جنيه.",
+   "videoIdea": "فيديو: الحركة على خط الفك والنتيجة.",
+   "risks": [
+    "بلاش أي ادعاء طبي أو نتيجة مضمونة.",
+    "الحجر بيتكسر لو وقع."
+   ],
+   "tags": [
+    "عناية",
+    "وش",
+    "أدوات"
+   ],
+   "type": "value",
+   "price": 286,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 3317,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005006678024780-1.jpg",
+   "gallery": [
+    "assets/img/1005006678024780-1.jpg",
+    "assets/img/1005006678024780-2.jpg",
+    "assets/img/1005006678024780-3.jpg",
+    "assets/img/1005006678024780-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005006678024780-1.webp",
+   "url": "https://www.aliexpress.com/item/1005006678024780.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 600,
+    "high": 750
+   },
+   "scores": {
+    "total": 49
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 286,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
    "id": "1005008660420186",
    "cat": "auto",
    "catMedian": 322,
@@ -13466,6 +14033,132 @@
    "cardImage": "assets/img/t/1005013255385720-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005007168657495",
+   "cat": "pets",
+   "catMedian": 0,
+   "titleAr": "زجاجة مية للكلاب في المشي",
+   "titleEn": "Portable Dog Water Bottle For Small Large Dogs Cat Outdoor Leakproof Walking Dri",
+   "hook": "مية للكلب على الطريق",
+   "desc": "زجاجة بلاستيك بمخزن مية وكباية مدمجة، بتفتح بضغطة والكلب بيشرب والزيادة بترجع للزجاجة، للحمل في المشي والسفر.",
+   "why": [
+    "1,735 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و442 جنيه.",
+    "الحر في مصر: كلب محتاج مية معاه طول الطريق."
+   ],
+   "sellIdea": "يتباع 950–1,150 جنيه.",
+   "videoIdea": "فيديو: الكلب بيشرب من الزجاجة في الشارع.",
+   "risks": [
+    "البلاستيك بيتخدش ويتنضف بصعوبة.",
+    "المية الساقعة مش مضمونة في الشمس."
+   ],
+   "tags": [
+    "حيوانات",
+    "مشي",
+    "سفر"
+   ],
+   "type": "value",
+   "price": 442,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 1735,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007168657495-1.jpg",
+   "gallery": [
+    "assets/img/1005007168657495-1.jpg",
+    "assets/img/1005007168657495-2.jpg",
+    "assets/img/1005007168657495-3.jpg",
+    "assets/img/1005007168657495-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007168657495-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007168657495.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 950,
+    "high": 1150
+   },
+   "scores": {
+    "total": 48
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 442,
+   "priceOverrideAt": "2027-01-02"
+  },
+  {
+   "id": "1005007038393428",
+   "cat": "pets",
+   "catMedian": 0,
+   "titleAr": "لعبة كلاب محشوة بصوت",
+   "titleEn": "New 45cm Simulated Animal Holster No Stuffing with Squeakers Dog Chew Toy Durabl",
+   "hook": "الكلب بيعض ويلعب",
+   "desc": "لعبة على شكل سنجاب أو راكون بمقاس 45 سم، من غير حشو قطني فمش بتتقطع بسرعة، فيها صفارة وبتتغسل في الغسالة.",
+   "why": [
+    "1,506 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و329 جنيه.",
+    "الكلاب بتخرب اللعب بسرعة: لعبة من غير حشو حل عملي."
+   ],
+   "sellIdea": "يتباع 700–850 جنيه.",
+   "videoIdea": "فيديو: الكلب بيهز اللعبة والصوت.",
+   "risks": [
+    "الصوت ممكن يضايق في البيت.",
+    "المقاس 45 سم كبير لبعض الكلاب."
+   ],
+   "tags": [
+    "حيوانات",
+    "ألعاب",
+    "تدريب"
+   ],
+   "type": "value",
+   "price": 329,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 1506,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005007038393428-1.jpg",
+   "gallery": [
+    "assets/img/1005007038393428-1.jpg",
+    "assets/img/1005007038393428-2.jpg",
+    "assets/img/1005007038393428-3.jpg",
+    "assets/img/1005007038393428-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005007038393428-1.webp",
+   "url": "https://www.aliexpress.com/item/1005007038393428.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 700,
+    "high": 850
+   },
+   "scores": {
+    "total": 48
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 329,
+   "priceOverrideAt": "2027-01-02"
   },
   {
    "id": "1005008529747643",
@@ -15191,6 +15884,69 @@
    "cardImage": "assets/img/t/1005012588737829-1.webp",
    "available": true,
    "recheckedAt": "2026-12-29"
+  },
+  {
+   "id": "1005013942366416",
+   "cat": "home",
+   "catMedian": 0,
+   "titleAr": "منظّم بيض بثلاث أدوار للتلاجة",
+   "titleEn": "3-Tier Rolling Egg Storage Container for Refrigerator Holds 24 Eggs Organizer Ra",
+   "hook": "البيض بيرول لحد إيدك",
+   "desc": "منظّم بيض بثلاث أدوار بيتحط في التلاجة، البيض بينزل بالرول لما تاخد واحدة، بيوفر مساحة وبيمنع التكسير.",
+   "why": [
+    "4,340 تقييم و4.9★ — من صفحة المنتج.",
+    "أكثر من 10,000 مبيعة و935 جنيه.",
+    "مشكلة البيض في التلاجة يومية وكل بيت بيعاني منها."
+   ],
+   "sellIdea": "يتباع 1,900–2,200 جنيه.",
+   "videoIdea": "فيديو: تعبئة البيض والرول.",
+   "risks": [
+    "حجمه كبير: قيس رف التلاجة.",
+    "البيض الكبير ممكن يتزنق في المسار."
+   ],
+   "tags": [
+    "مطبخ",
+    "تنظيم",
+    "تلاجة"
+   ],
+   "type": "innovative",
+   "price": 935,
+   "listPrice": null,
+   "disc": 0,
+   "currency": "EGP",
+   "sold": 10000,
+   "soldFloor": "10,000+",
+   "rating": 4.9,
+   "reviews": 4340,
+   "freeShip": false,
+   "choice": false,
+   "image": "assets/img/1005013942366416-1.jpg",
+   "gallery": [
+    "assets/img/1005013942366416-1.jpg",
+    "assets/img/1005013942366416-2.jpg",
+    "assets/img/1005013942366416-3.jpg",
+    "assets/img/1005013942366416-4.jpg"
+   ],
+   "cardImage": "assets/img/t/1005013942366416-1.webp",
+   "url": "https://www.aliexpress.com/item/1005013942366416.html",
+   "addedAt": "2027-01-02",
+   "verifiedAt": "2027-01-02T12:00:00.000Z",
+   "statsVerified": true,
+   "ratingVerified": true,
+   "available": true,
+   "recheckedAt": "2027-01-02",
+   "sellEstimate": {
+    "low": 1900,
+    "high": 2200
+   },
+   "scores": {
+    "total": 46
+   },
+   "halal": "لا مخالفات: لا كحول ولا تبغ ولا قمار ولا محتوى غير لائق — راجعت الأربع صور يدويًا.",
+   "comparables": [],
+   "retail": null,
+   "priceOverride": 935,
+   "priceOverrideAt": "2027-01-02"
   },
   {
    "id": "1005006995323368",
